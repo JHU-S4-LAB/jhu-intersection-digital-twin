@@ -1,0 +1,19 @@
+<routes>
+  <vType id="car" vClass="passenger" length="4.5" maxSpeed="20" color="1,0,0"/>
+  <vehicle id="NE" type="car" depart="0" departLane="best"><route edges="1029214256#0 468896140#1"/></vehicle>
+  <vehicle id="NS" type="car" depart="10" departLane="best"><route edges="1029214256#0 695890297#1"/></vehicle>
+  <vehicle id="NW" type="car" depart="20" departLane="best"><route edges="1029214256#0 468896139#1"/></vehicle>
+  <vehicle id="NN" type="car" depart="30" departLane="best"><route edges="1029214256#0 695890295#1"/></vehicle>
+  <vehicle id="ES" type="car" depart="40" departLane="best"><route edges="468896135 695890297#1"/></vehicle>
+  <vehicle id="EW" type="car" depart="50" departLane="best"><route edges="468896135 468896139#1"/></vehicle>
+  <vehicle id="EN" type="car" depart="60" departLane="best"><route edges="468896135 695890295#1"/></vehicle>
+  <vehicle id="EE" type="car" depart="70" departLane="best"><route edges="468896135 468896140#1"/></vehicle>
+  <vehicle id="SW" type="car" depart="80" departLane="best"><route edges="1442266056#0 468896139#1"/></vehicle>
+  <vehicle id="SN" type="car" depart="90" departLane="best"><route edges="1442266056#0 695890295#1"/></vehicle>
+  <vehicle id="SE" type="car" depart="100" departLane="best"><route edges="1442266056#0 468896140#1"/></vehicle>
+  <vehicle id="SS" type="car" depart="110" departLane="best"><route edges="1442266056#0 695890297#1"/></vehicle>
+  <vehicle id="WN" type="car" depart="120" departLane="best"><route edges="1039310126#1 695890295#1"/></vehicle>
+  <vehicle id="WE" type="car" depart="130" departLane="best"><route edges="1039310126#1 468896140#1"/></vehicle>
+  <vehicle id="WS" type="car" depart="140" departLane="best"><route edges="1039310126#1 695890297#1"/></vehicle>
+  <vehicle id="WW" type="car" depart="150" departLane="best"><route edges="1039310126#1 468896139#1"/></vehicle>
+</routes>

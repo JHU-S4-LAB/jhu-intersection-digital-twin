@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Open this in sumo-gui (File > Open Simulation) to look at the network with detectors and 16 test vehicles. -->
+<configuration>
+    <input>
+        <net-file value="lottsford.net.xml"/>
+        <route-files value="view/all_movements.rou.xml"/>
+        <additional-files value="detectors.add.xml"/>
+    </input>
+    <time>
+        <begin value="0"/>
+        <end value="600"/>
+    </time>
+    <gui_only>
+        <gui-settings-file value="view/gui.settings.xml"/>
+        <start value="true"/>
+        <delay value="150"/>
+    </gui_only>
+</configuration>

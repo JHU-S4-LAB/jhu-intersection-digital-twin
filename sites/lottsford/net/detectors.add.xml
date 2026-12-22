@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<additional>
+  <!-- Stop bar lane area detectors, one per approach vehicle lane; ids carry the BlueCity lane zone label and approach letter. -->
+  <laneAreaDetector id="SB_LT_N" lane="1029214256#0_4" pos="53.2" period="3600" file="detectors_e2.out.xml" friendlyPos="true">
+    <param key="approach" value="N"/>
+    <param key="zone" value="SB-LT"/>
+    <param key="movements" value="NE NN"/>
+  </laneAreaDetector>
+  <laneAreaDetector id="SB_L1_N" lane="1029214256#0_3" pos="53.2" period="3600" file="detectors_e2.out.xml" friendlyPos="true">
+    <param key="approach" value="N"/>
+    <param key="zone" value="SB-L1"/>
+    <param key="movements" value="NS"/>
+  </laneAreaDetector>
+  <laneAreaDetector id="SB_L2_N" lane="1029214256#0_2" pos="53.2" period="3600" file="detectors_e2.out.xml" friendlyPos="true">
+    <param key="approach" value="N"/>
+    <param key="zone" value="SB-L2"/>
+    <param key="movements" value="NS NW"/>
+  </laneAreaDetector>
+  <laneAreaDetector id="SB_RT_N" lane="1029214256#0_1" pos="53.2" period="3600" file="detectors_e2.out.xml" friendlyPos="true">
+    <param key="approach" value="N"/>
+    <param key="zone" value="SB-RT"/>
+    <param key="movements" value="NW"/>
+  </laneAreaDetector>
+  <laneAreaDetector id="WB_LT_E" lane="468896135_4" pos="70.8" period="3600" file="detectors_e2.out.xml" friendlyPos="true">
+    <param key="approach" value="E"/>
+    <param key="zone" value="WB-LT"/>
+    <param key="movements" value="EE ES"/>
+  </laneAreaDetector>
+  <laneAreaDetector id="WB_L1_E" lane="468896135_3" pos="70.8" period="3600" file="detectors_e2.out.xml" friendlyPos="true">
+    <param key="approach" value="E"/>
+    <param key="zone" value="WB-L1"/>
+    <param key="movements" value="ES EW"/>
+  </laneAreaDetector>
+  <laneAreaDetector id="WB_L2_E" lane="468896135_2" pos="70.8" period="3600" file="detectors_e2.out.xml" friendlyPos="true">
+    <param key="approach" value="E"/>
+    <param key="zone" value="WB-L2"/>
+    <param key="movements" value="EW"/>
+  </laneAreaDetector>
+  <laneAreaDetector id="WB_RT_E" lane="468896135_1" pos="70.8" period="3600" file="detectors_e2.out.xml" friendlyPos="true">
+    <param key="approach" value="E"/>
+    <param key="zone" value="WB-RT"/>
+    <param key="movements" value="EN EW"/>
+  </laneAreaDetector>
+  <laneAreaDetector id="NB_LT_S" lane="1442266056#0_4" pos="36.5" period="3600" file="detectors_e2.out.xml" friendlyPos="true">
+    <param key="approach" value="S"/>
+    <param key="zone" value="NB-LT"/>
+    <param key="movements" value="SS SW"/>
+  </laneAreaDetector>
+  <laneAreaDetector id="NB_L1_S" lane="1442266056#0_3" pos="36.5" period="3600" file="detectors_e2.out.xml" friendlyPos="true">
+    <param key="approach" value="S"/>
+    <param key="zone" value="NB-L1"/>
+    <param key="movements" value="SN"/>
+  </laneAreaDetector>
+  <laneAreaDetector id="NB_L2_S" lane="1442266056#0_2" pos="36.5" period="3600" file="detectors_e2.out.xml" friendlyPos="true">
+    <param key="approach" value="S"/>
+    <param key="zone" value="NB-L2"/>
+    <param key="movements" value="SN"/>
+  </laneAreaDetector>
+  <laneAreaDetector id="NB_RT_S" lane="1442266056#0_1" pos="36.5" period="3600" file="detectors_e2.out.xml" friendlyPos="true">
+    <param key="approach" value="S"/>
+    <param key="zone" value="NB-RT"/>
+    <param key="movements" value="SE SN"/>
+  </laneAreaDetector>
+  <laneAreaDetector id="EB_LT_W" lane="1039310126#1_4" pos="144.2" period="3600" file="detectors_e2.out.xml" friendlyPos="true">
+    <param key="approach" value="W"/>
+    <param key="zone" value="EB-LT"/>
+    <param key="movements" value="WN WW"/>
+  </laneAreaDetector>
+  <laneAreaDetector id="EB_LTS_W" lane="1039310126#1_3" pos="144.2" period="3600" file="detectors_e2.out.xml" friendlyPos="true">
+    <param key="approach" value="W"/>
+    <param key="zone" value="EB-LTS"/>
+    <param key="movements" value="WE WN"/>
+  </laneAreaDetector>
+  <laneAreaDetector id="EB_L1_W" lane="1039310126#1_2" pos="144.2" period="3600" file="detectors_e2.out.xml" friendlyPos="true">
+    <param key="approach" value="W"/>
+    <param key="zone" value="EB-L1"/>
+    <param key="movements" value="WE"/>
+  </laneAreaDetector>
+  <laneAreaDetector id="EB_L2_W" lane="1039310126#1_1" pos="144.2" period="3600" file="detectors_e2.out.xml" friendlyPos="true">
+    <param key="approach" value="W"/>
+    <param key="zone" value="EB-L2"/>
+    <param key="movements" value="WE WS"/>
+  </laneAreaDetector>
+  <!-- Edge based traffic measures on every approach and exit edge (hourly). -->
+  <edgeData id="approach_exit_edges" file="edgedata.out.xml" period="3600" edges="1029214256#0 468896135 1442266056#0 1039310126#1 695890295#1 468896140#1 695890297#1 468896139#1" excludeEmpty="false"/>
+</additional>

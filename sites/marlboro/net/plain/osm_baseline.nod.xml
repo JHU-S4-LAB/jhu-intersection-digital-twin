@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-14T20:36:24.675349-05:00 by Eclipse SUMO netconvert 1.27.1
+<netconvertConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
+
+    <input>
+        <sumo-net-file value="net/marlboro_merged.net.xml"/>
+    </input>
+
+    <output>
+        <plain-output-prefix value="net/plain/osm_baseline"/>
+        <output.street-names value="true"/>
+    </output>
+
+    <processing>
+        <geometry.min-radius.fix.railways value="false"/>
+        <geometry.avoid-overlap value="false"/>
+        <geometry.max-grade.fix value="false"/>
+        <offset.disable-normalization value="true"/>
+    </processing>
+
+    <junctions>
+        <no-turnarounds value="true"/>
+    </junctions>
+
+</netconvertConfiguration>
+-->
+
+<nodes version="1.20" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/nodes_file.xsd">
+    <location netOffset="-333662.15,-4303214.52" convBoundary="0.00,0.00,400.38,650.45" origBoundary="-76.922813,38.859306,-76.907328,38.868819" projParameter="+proj=utm +zone=18 +ellps=WGS84 +datum=WGS84 +units=m +no_defs"/>
+
+    <node id="1415594166" x="255.50" y="431.59" type="dead_end"/>
+    <node id="4633456417" x="0.00" y="650.45" type="dead_end"/>
+    <node id="50277381" x="209.28" y="408.68" type="priority"/>
+    <node id="50277382" x="199.54" y="428.53" type="dead_end"/>
+    <node id="50384832" x="28.29" y="539.17" type="priority"/>
+    <node id="50546246" x="37.89" y="187.99" type="dead_end"/>
+    <node id="50546337" x="38.46" y="0.00" type="dead_end"/>
+    <node id="8908325243" x="400.38" y="17.29" type="dead_end"/>
+    <node id="cluster_50546261_50546284" x="117.79" y="330.28" type="traffic_light" tl="cluster_50546261_50546284"/>
+    <node id="cluster_5453375006_9028378337" x="253.14" y="172.98" type="priority"/>
+</nodes>

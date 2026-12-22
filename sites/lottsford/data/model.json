@@ -1,0 +1,410 @@
+{
+ "name": "model of record",
+ "adopted": "2026-12-13",
+ "history_name": "candidate 9 with its own go curves",
+ "run_folder": "candidate_9",
+ "previous": "candidate 8, kept as data/model_candidate8.json (sha256 734d25d65b7d49c4...)",
+ "site_id": "OBC-AG-SA-C034936",
+ "about": "The model of record as the run function reads it (twin/model.py). `base_params`: driver and detector values every scenario starts from. `spec`: the settings of this model, put on top. A what-if is a change merged into `spec`. `run_folder`: where this model's runs and what-if runs are kept, so that they never mix with those of the model before it. `site`: everything that is of this intersection and not of the method: its name and the sensor's ids, which movement runs on which phase, the rings, the default timers, the zones of each phase, the lanes.",
+ "site": {
+  "name": "Lottsford Rd & Medical Center Dr",
+  "sensor": {
+   "lat": 38.903851,
+   "lon": -76.841685
+  },
+  "files": {
+   "osm": "lottsford.osm",
+   "net": "lottsford.net.xml",
+   "net_raw": "lottsford_raw.net.xml"
+  },
+  "evidence_folder": "outputs/cold_h1_final_timing_20260807/api_evidence/obc_ag_sa_c034936_2026-01-01_to_2026-06-30",
+  "analysis_folder": "outputs/cold_h1_final_timing_20260807/analysis/OBC-AG-SA-C034936_2026-01-01_to_2026-06-30",
+  "phase_ids": {
+   "1367": "1",
+   "1375": "2",
+   "1374": "3",
+   "1369": "4",
+   "1368": "7",
+   "1373": "8"
+  },
+  "phase_order": [
+   "1",
+   "2",
+   "3",
+   "7",
+   "4",
+   "8"
+  ],
+  "ring_groups": [
+   [
+    [
+     "1",
+     "2"
+    ]
+   ],
+   [
+    [
+     "3",
+     "4"
+    ],
+    [
+     "7",
+     "8"
+    ]
+   ]
+  ],
+  "ring_together": [
+   [
+    "4",
+    "8"
+   ]
+  ],
+  "protected": {
+   "WN": "1",
+   "WE": "1",
+   "WS": "1",
+   "WW": "1",
+   "ES": "2",
+   "EW": "2",
+   "EN": "2",
+   "EE": "2",
+   "SW": "3",
+   "SS": "3",
+   "SN": "8",
+   "SE": "8",
+   "NE": "7",
+   "NN": "7",
+   "NS": "4",
+   "NW": "4"
+  },
+  "permissive": {
+   "SW": "8",
+   "SS": "8",
+   "NE": "4",
+   "NN": "4"
+  },
+  "right_on_red": [
+   "EN",
+   "NW",
+   "SE",
+   "WS"
+  ],
+  "signal_defaults": {
+   "min": {
+    "1": 10,
+    "2": 10,
+    "3": 5,
+    "7": 5,
+    "4": 7,
+    "8": 7
+   },
+   "max": {
+    "1": 30,
+    "2": 20,
+    "3": 10,
+    "7": 10,
+    "4": 34,
+    "8": 34
+   },
+   "yellow": 4.0,
+   "red": 2.0,
+   "vehext": {
+    "1": 2.0,
+    "2": 2.0,
+    "3": 2.0,
+    "7": 2.0,
+    "4": 2.0,
+    "8": 2.0
+   },
+   "detector_length": 20,
+   "detector_length_left": 10,
+   "min_recall": "1,2",
+   "max_recall": ""
+  },
+  "phase_zones": {
+   "1": [
+    "EB_LT_",
+    "EB_LTS_",
+    "EB_L1_",
+    "EB_L2_"
+   ],
+   "2": [
+    "WB_LT_",
+    "WB_L1_",
+    "WB_L2_",
+    "WB_RT_"
+   ],
+   "3": [
+    "NB_LT_"
+   ],
+   "7": [
+    "SB_LT_"
+   ],
+   "4": [
+    "SB_L1_",
+    "SB_L2_",
+    "SB_RT_"
+   ],
+   "8": [
+    "NB_L1_",
+    "NB_L2_",
+    "NB_RT_"
+   ]
+  },
+  "lane_order": {
+   "EB": [
+    "LT",
+    "LTS",
+    "L1",
+    "L2"
+   ],
+   "WB": [
+    "LT",
+    "L1",
+    "L2",
+    "RT"
+   ],
+   "NB": [
+    "LT",
+    "L1",
+    "L2",
+    "RT"
+   ],
+   "SB": [
+    "LT",
+    "L1",
+    "L2",
+    "RT"
+   ]
+  },
+  "phase_names": {
+   "1": "eastbound",
+   "2": "westbound",
+   "3": "northbound left arrow",
+   "7": "southbound left arrow",
+   "4": "southbound through",
+   "8": "northbound through"
+  },
+  "approach_lanes": {
+   "W": [
+    "1039310126#1",
+    [
+     1,
+     2,
+     3,
+     4
+    ]
+   ],
+   "E": [
+    "468896135",
+    [
+     1,
+     2,
+     3,
+     4
+    ]
+   ],
+   "N": [
+    "1029214256#0",
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   "S": [
+    "1442266056#0",
+    [
+     1,
+     2,
+     3
+    ]
+   ]
+  },
+  "left_pockets": {
+   "S": [
+    "1442266056#0",
+    4
+   ],
+   "N": [
+    "1029214256#0",
+    4
+   ]
+  },
+  "main_street_approaches": [
+   "W",
+   "E"
+  ],
+  "permitted_lefts": {
+   "SW": [
+    "NS",
+    "NW"
+   ],
+   "NE": [
+    "SN",
+    "SE"
+   ]
+  },
+  "split_approach": {
+   "feeder_edge": "1034073243#0",
+   "exit_group": {
+    "695890295#1": "left",
+    "468896140#1": "through",
+    "695890297#1": "through"
+   }
+  },
+  "red_running_movements": {
+   "WE": "1",
+   "WN": "1",
+   "EW": "2",
+   "ES": "2",
+   "SW": "3",
+   "NS": "4",
+   "NE": "7",
+   "SN": "8"
+  },
+  "companion_phase": {
+   "SW": "8",
+   "NE": "4"
+  },
+  "field_zones": {
+   "1": [
+    "EB_L1_"
+   ]
+  },
+  "phase_link_movement": {
+   "1": "WE",
+   "2": "EW",
+   "3": "SW",
+   "7": "NE",
+   "4": "NS",
+   "8": "SN"
+  },
+  "nema_program": {
+   "ring1": "1,2,3,4",
+   "ring2": "1,2,7,8",
+   "barrierPhases": "2,2",
+   "barrier2Phases": "4,8"
+  },
+  "cycle_phase": "1"
+ },
+ "base_params": {
+  "tau": 1.1641865964156346,
+  "startup_delay": 0.5002123837062997,
+  "accel": 2.6325536608188678,
+  "min_gap": 2.5,
+  "speed_mean": 1.06,
+  "startup_delay_heavy": 0.5720941301218543,
+  "tau_eb_left": 2.498972432429208,
+  "tau_eb_through": 1.0,
+  "vehext": 3.2603630240051316,
+  "detector_length": 38.30713792412027,
+  "eb_exit_factor": 1.0,
+  "startup_delay_eb": 2.2766404436137924
+ },
+ "spec": {
+  "net": {
+   "nij": true,
+   "vis": 40.0
+  },
+  "red": {
+   "default": 2.0,
+   "3": 0.5,
+   "7": 0.5
+  },
+  "drivers": {
+   "turner": {
+    "attrs": {
+     "accel": 1.35
+    },
+    "share": 0.0,
+    "share_attrs": {}
+   },
+   "stop_or_go": "week8",
+   "stop_or_go_moves": [
+    "SW",
+    "NE"
+   ]
+  },
+  "sog": "fit6c9",
+  "vehext_phase": {
+   "1": 4.5,
+   "2": 5.0,
+   "3": 1.5,
+   "7": 3.0,
+   "4": 3.5,
+   "8": 2.0
+  },
+  "eb_delay": 0.0,
+  "eb_tau": {
+   "left": 0.9,
+   "through": 0.9
+  },
+  "sog_exclude": [
+   "SW",
+   "NE"
+  ],
+  "params": {
+   "startup_delay": 0.5,
+   "startup_delay_heavy": 0.5,
+   "accel": 1.35,
+   "tau": 0.9
+  },
+  "sumo_args": [
+   "--ignore-junction-blocker",
+   "20"
+  ],
+  "ring": {
+   "detectors": {
+    "main": 20.0,
+    "side": 32.0,
+    "left": 30.0
+   },
+   "right_delay": 10.0,
+   "rest_in_red": false,
+   "left_delay": {
+    "3": 12.0,
+    "7": 10.0
+   },
+   "max": {
+    "4": 20,
+    "8": 20
+   },
+   "min": {
+    "4": 5,
+    "8": 5
+   },
+   "ped_service": {
+    "time": {
+     "2": 30,
+     "4": 34
+    },
+    "legs": {
+     "2": [
+      "N"
+     ],
+     "4": [
+      "W",
+      "E"
+     ]
+    },
+    "per_crossing": {
+     "N": 0.6,
+     "W": 0.68,
+     "E": 0.25
+    }
+   }
+  },
+  "gap_entry": {
+   "critical": [
+    4.5,
+    0.8
+   ],
+   "lag": [
+    2.0,
+    0.2
+   ],
+   "accel": 2.06
+  }
+ }
+}

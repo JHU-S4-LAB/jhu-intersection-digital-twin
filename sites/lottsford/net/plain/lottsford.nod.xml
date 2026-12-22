@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<nodes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.20" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/nodes_file.xsd">
+    <location netOffset="-339882.31,-4307007.24" convBoundary="0.00,0.00,817.08,1244.05" origBoundary="-76.846606,38.897423,-76.837143,38.908596" projParameter="+proj=utm +zone=18 +ellps=WGS84 +datum=WGS84 +units=m +no_defs" />
+    <node id="13233906034" x="419.74" y="585.59" type="priority" />
+    <node id="4385189832" x="94.27" y="816.45" type="dead_end" />
+    <node id="4633505333" x="531.11" y="679.31" type="priority" />
+    <node id="50250959" x="542.37" y="675.54" type="priority" />
+    <node id="50571264" x="774.59" y="595.98" type="dead_end" />
+    <node id="50777434" x="416.42" y="631.44" type="priority" />
+    <node id="9488824325" x="441.56" y="800.89" type="priority" />
+    <node id="9620168243" x="667.81" y="610.14" type="priority" />
+    <node id="cluster_10315611476_10466828536_10466828537_50777241_#1more" x="455.33" y="915.20" type="priority" />
+    <node id="cluster_10321741301_50203702" x="460.95" y="793.56" type="priority" />
+    <node id="cluster_11135032257_11135135119_11135135120_11135135122_#6more" x="234.63" y="776.08" type="priority" />
+    <node id="cluster_3809458395_3809458396_3809458397_3809458398_#8more" x="420.64" y="708.52" type="traffic_light" tl="cluster_3809458395_3809458396_3809458397_3809458398_#8more" />
+    <node id="cluster_50695935_50695938" x="430.13" y="476.79" type="priority" />
+    <node id="cluster_8383527518_8731638276" x="394.46" y="632.61" type="priority" />
+</nodes>

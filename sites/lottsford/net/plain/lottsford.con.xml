@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<connections xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.20" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/connections_file.xsd">
+    <connection from="469105458#0" to="469105458#1" fromLane="0" toLane="0" />
+    <connection from="469105458#0" to="469105458#1" fromLane="1" toLane="1" />
+    <connection from="469105458#0" to="469105458#1" fromLane="2" toLane="2" />
+    <connection from="1029214256#0" to="468896140#1" fromLane="4" toLane="3" />
+    <connection from="1029214256#0" to="695890295#1" fromLane="4" toLane="3" uncontrolled="false" />
+    <connection from="1029214256#0" to="695890297#1" fromLane="3" toLane="3" />
+    <connection from="1029214256#0" to="695890297#1" fromLane="2" toLane="2" />
+    <connection from="1029214256#0" to="468896139#1" fromLane="2" toLane="2" />
+    <connection from="1029214256#0" to="468896139#1" fromLane="1" toLane="1" />
+    <connection from="468896135" to="695890297#1" fromLane="4" toLane="3" />
+    <connection from="468896135" to="468896140#1" fromLane="4" toLane="3" uncontrolled="false" />
+    <connection from="468896135" to="695890297#1" fromLane="3" toLane="2" />
+    <connection from="468896135" to="468896139#1" fromLane="3" toLane="3" />
+    <connection from="468896135" to="468896139#1" fromLane="2" toLane="2" />
+    <connection from="468896135" to="468896139#1" fromLane="1" toLane="1" />
+    <connection from="468896135" to="695890295#1" fromLane="1" toLane="1" />
+    <connection from="1442266056#0" to="468896139#1" fromLane="4" toLane="3" />
+    <connection from="1442266056#0" to="695890297#1" fromLane="4" toLane="3" uncontrolled="false" />
+    <connection from="1442266056#0" to="695890295#1" fromLane="3" toLane="3" />
+    <connection from="1442266056#0" to="695890295#1" fromLane="2" toLane="2" />
+    <connection from="1442266056#0" to="695890295#1" fromLane="1" toLane="1" />
+    <connection from="1442266056#0" to="468896140#1" fromLane="1" toLane="1" />
+    <connection from="1039310126#1" to="695890295#1" fromLane="4" toLane="3" />
+    <connection from="1039310126#1" to="468896139#1" fromLane="4" toLane="3" uncontrolled="false" />
+    <connection from="1039310126#1" to="695890295#1" fromLane="3" toLane="2" />
+    <connection from="1039310126#1" to="468896140#1" fromLane="3" toLane="3" />
+    <connection from="1039310126#1" to="468896140#1" fromLane="2" toLane="2" />
+    <connection from="1039310126#1" to="468896140#1" fromLane="1" toLane="1" />
+    <connection from="1039310126#1" to="695890297#1" fromLane="1" toLane="1" />
+    <connection from="1034073243#0" to="1039310126#1" fromLane="0" toLane="1" />
+    <connection from="1034073243#0" to="1039310126#1" fromLane="1" toLane="2" />
+    <connection from="1034073243#0" to="1039310126#1" fromLane="2" toLane="3" />
+    <connection from="1034073243#0" to="1039310126#1" fromLane="3" toLane="4" />
+    <connection from="695890300#5" to="1442266057" fromLane="0" toLane="0" />
+    <connection from="695890300#5" to="1442266057" fromLane="1" toLane="1" />
+    <connection from="695890300#5" to="1442266057" fromLane="2" toLane="2" />
+    <connection from="695890300#5" to="1442266057" fromLane="2" toLane="3" />
+    <crossing node="cluster_3809458395_3809458396_3809458397_3809458398_#8more" edges="1029214256#0 695890295#1" priority="1" width="3.5" />
+    <crossing node="cluster_3809458395_3809458396_3809458397_3809458398_#8more" edges="468896135 468896140#1" priority="1" width="3.5" />
+    <crossing node="cluster_3809458395_3809458396_3809458397_3809458398_#8more" edges="1442266056#0 695890297#1" priority="1" width="3.5" />
+    <crossing node="cluster_3809458395_3809458396_3809458397_3809458398_#8more" edges="1039310126#1 468896139#1" priority="1" width="3.5" />
+</connections>

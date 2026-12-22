@@ -1,0 +1,204 @@
+{
+ "about": "The key results of Marlboro Pike & Brooks Dr, the second intersection. Same layout as the first site's file: `sets`, `results`, `expected`. The tests are in `twin/results.py`. Only signal and traffic are tested here. Near misses and red light running were not tested at this site.",
+ "site": "Marlboro Pike & Brooks Dr",
+ "yardstick": "data/day_spread_actuated.json",
+ "sd_floor": {
+  "median green s": 0.25
+ },
+ "margins": "data/final_read_margins.json",
+ "signal_measures": [
+  "median green s",
+  "served in % of cycles"
+ ],
+ "response_measures": [
+  "green occupancy",
+  "start of red occupancy",
+  "split failure %",
+  "greens occupied throughout %",
+  "occupied seconds of the green, median",
+  "served in % of cycles"
+ ],
+ "moved_by": 2,
+ "sets": {
+  "check_days": {
+   "view": [
+    "2026-01-05",
+    "2026-02-06"
+   ],
+   "seeds": [
+    42,
+    43,
+    44
+   ],
+   "tables": [
+    "measures"
+   ],
+   "what": "the four check weekdays of January, signal as it usually runs, the calibrated model",
+   "days": [
+    "2026-01-20",
+    "2026-01-21",
+    "2026-01-22",
+    "2026-01-23"
+   ]
+  },
+  "fixed_weekend": {
+   "view": [
+    "2026-01-05",
+    "2026-02-06"
+   ],
+   "seeds": [
+    42,
+    43,
+    44
+   ],
+   "tables": [
+    "measures"
+   ],
+   "what": "the weekend of January 10, when the signal served both side street phases in every cycle: the calibrated model with that plan",
+   "days": [
+    "2026-01-10",
+    "2026-01-11"
+   ],
+   "change": {
+    "ring": {
+     "ped_service": {
+      "recall": [
+       "3",
+       "4"
+      ],
+      "time": {
+       "3": 21,
+       "4": 22
+      }
+     }
+    }
+   }
+  },
+  "normal_weekend": {
+   "view": [
+    "2026-01-05",
+    "2026-02-06"
+   ],
+   "seeds": [
+    42,
+    43,
+    44
+   ],
+   "tables": [
+    "measures"
+   ],
+   "what": "the weekend of January 17, signal as it usually runs, the calibrated model",
+   "days": [
+    "2026-01-17",
+    "2026-01-18"
+   ]
+  },
+  "fixed_weekend_earlier_model": {
+   "view": [
+    "2026-01-05",
+    "2026-02-06"
+   ],
+   "seeds": [
+    42,
+    43,
+    44
+   ],
+   "tables": [
+    "measures"
+   ],
+   "what": "the same fixed weekend on the version of the model before the last one, as run in December 2026",
+   "model": "data/model_calibrated_no_loss.json",
+   "days": [
+    "2026-01-10",
+    "2026-01-11"
+   ],
+   "change": {
+    "ring": {
+     "ped_service": {
+      "recall": [
+       "3",
+       "4"
+      ],
+      "time": {
+       "3": 21,
+       "4": 22
+      }
+     }
+    }
+   }
+  },
+  "normal_weekend_earlier_model": {
+   "view": [
+    "2026-01-05",
+    "2026-02-06"
+   ],
+   "seeds": [
+    42,
+    43,
+    44
+   ],
+   "tables": [
+    "measures"
+   ],
+   "what": "the same normal weekend on the version of the model before the last one",
+   "model": "data/model_calibrated_no_loss.json",
+   "days": [
+    "2026-01-17",
+    "2026-01-18"
+   ]
+  }
+ },
+ "results": {
+  "check_days": {
+   "test": "match",
+   "question": "1. Can the model reproduce the signal and the traffic on days it was not tuned on?",
+   "set": "check_days"
+  },
+  "signal_change": {
+   "test": "change",
+   "question": "2. Does the model react to a real signal change the way the road did?",
+   "changed": "fixed_weekend",
+   "usual": "normal_weekend"
+  },
+  "signal_change_earlier_model": {
+   "test": "change",
+   "question": "2. The same test on the version of the model before the last one",
+   "changed": "fixed_weekend_earlier_model",
+   "usual": "normal_weekend_earlier_model"
+  }
+ },
+ "expected": {
+  "check_days": {
+   "measures inside BlueCity's normal range": "12 of 23",
+   "signal measures inside": "3 of 7",
+   "signal measures, typical error %": 2,
+   "traffic measures inside": "9 of 16",
+   "traffic measures, typical error %": 21,
+   "all measures, typical error %": 10,
+   "measures on which two real days match each other": 16,
+   "measures on which the model matches a real day": 14
+  },
+  "signal_change": {
+   "measures that moved on the road": 14,
+   "model moved the same way": "14 of 14",
+   "model's change between half and double the road's": 12,
+   "model's change within a quarter of the road's": 8,
+   "typical size of the model's change, % of the road's": 95,
+   "wait of the first car, phase 2, Marlboro Pike from the southeast: road change s / model change s": "+22 / +26",
+   "wait of the first car, phase 3, Brooks Drive from the southwest: road change s / model change s": "+14 / +19",
+   "wait of the first car, phase 4, Brooks Drive from the northeast: road change s / model change s": "-14 / -15",
+   "wait of the first car, phase 6, Marlboro Pike from the northwest: road change s / model change s": "+28 / +28"
+  },
+  "signal_change_earlier_model": {
+   "measures that moved on the road": 14,
+   "model moved the same way": "14 of 14",
+   "model's change between half and double the road's": 11,
+   "model's change within a quarter of the road's": 8,
+   "typical size of the model's change, % of the road's": 94,
+   "wait of the first car, phase 2, Marlboro Pike from the southeast: road change s / model change s": "+22 / +26",
+   "wait of the first car, phase 3, Brooks Drive from the southwest: road change s / model change s": "+14 / +18",
+   "wait of the first car, phase 4, Brooks Drive from the northeast: road change s / model change s": "-14 / -15",
+   "wait of the first car, phase 6, Marlboro Pike from the northwest: road change s / model change s": "+28 / +28"
+  }
+ }
+}

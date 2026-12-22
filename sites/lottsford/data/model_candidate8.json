@@ -1,0 +1,220 @@
+{
+ "name": "model of record",
+ "adopted": "2026-11-27",
+ "history_name": "candidate 8",
+ "site_id": "OBC-AG-SA-C034936",
+ "about": "The model of record as the run function reads it (twin/model.py). `base_params`: driver and detector values every scenario starts from. `spec`: the settings of this model, put on top. A what-if is a change merged into `spec`.",
+ "site": {
+  "phase_names": {
+   "1": "eastbound",
+   "2": "westbound",
+   "3": "northbound left arrow",
+   "7": "southbound left arrow",
+   "4": "southbound through",
+   "8": "northbound through"
+  },
+  "approach_lanes": {
+   "W": [
+    "1039310126#1",
+    [
+     1,
+     2,
+     3,
+     4
+    ]
+   ],
+   "E": [
+    "468896135",
+    [
+     1,
+     2,
+     3,
+     4
+    ]
+   ],
+   "N": [
+    "1029214256#0",
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   "S": [
+    "1442266056#0",
+    [
+     1,
+     2,
+     3
+    ]
+   ]
+  },
+  "left_pockets": {
+   "S": [
+    "1442266056#0",
+    4
+   ],
+   "N": [
+    "1029214256#0",
+    4
+   ]
+  },
+  "main_street_approaches": [
+   "W",
+   "E"
+  ],
+  "permitted_lefts": {
+   "SW": [
+    "NS",
+    "NW"
+   ],
+   "NE": [
+    "SN",
+    "SE"
+   ]
+  },
+  "split_approach": {
+   "feeder_edge": "1034073243#0",
+   "exit_group": {
+    "695890295#1": "left",
+    "468896140#1": "through",
+    "695890297#1": "through"
+   }
+  },
+  "red_running_movements": {
+   "WE": "1",
+   "WN": "1",
+   "EW": "2",
+   "ES": "2",
+   "SW": "3",
+   "NS": "4",
+   "NE": "7",
+   "SN": "8"
+  },
+  "companion_phase": {
+   "SW": "8",
+   "NE": "4"
+  },
+  "field_zones": {
+   "1": [
+    "EB_L1_"
+   ]
+  }
+ },
+ "base_params": {
+  "tau": 1.1641865964156346,
+  "startup_delay": 0.5002123837062997,
+  "accel": 2.6325536608188678,
+  "min_gap": 2.5,
+  "speed_mean": 1.06,
+  "startup_delay_heavy": 0.5720941301218543,
+  "tau_eb_left": 2.498972432429208,
+  "tau_eb_through": 1.0,
+  "vehext": 3.2603630240051316,
+  "detector_length": 38.30713792412027,
+  "eb_exit_factor": 1.0,
+  "startup_delay_eb": 2.2766404436137924
+ },
+ "spec": {
+  "net": {
+   "nij": true,
+   "vis": 40.0
+  },
+  "red": {
+   "default": 2.0,
+   "3": 0.5,
+   "7": 0.5
+  },
+  "drivers": {
+   "turner": {
+    "attrs": {
+     "accel": 1.35
+    },
+    "share": 0.0,
+    "share_attrs": {}
+   },
+   "stop_or_go": "week8",
+   "stop_or_go_moves": [
+    "SW",
+    "NE"
+   ]
+  },
+  "sog": "fit5c5",
+  "vehext_phase": {
+   "1": 4.5,
+   "2": 5.0,
+   "3": 2.5,
+   "7": 4.0,
+   "4": 3.0,
+   "8": 3.0
+  },
+  "eb_delay": 0.0,
+  "eb_tau": {
+   "left": 0.9,
+   "through": 0.9
+  },
+  "sog_exclude": [
+   "SW",
+   "NE"
+  ],
+  "params": {
+   "startup_delay": 0.5,
+   "startup_delay_heavy": 0.5,
+   "accel": 1.35,
+   "tau": 0.9
+  },
+  "sumo_args": [
+   "--ignore-junction-blocker",
+   "20"
+  ],
+  "ring": {
+   "detectors": {
+    "main": 20.0,
+    "side": 32.0,
+    "left": 30.0
+   },
+   "right_delay": 10.0,
+   "rest_in_red": false,
+   "left_delay": 10.0,
+   "max": {
+    "4": 20,
+    "8": 20
+   },
+   "min": {
+    "4": 5,
+    "8": 5
+   },
+   "ped_service": {
+    "time": {
+     "2": 30,
+     "4": 34
+    },
+    "legs": {
+     "2": [
+      "N"
+     ],
+     "4": [
+      "W",
+      "E"
+     ]
+    },
+    "per_crossing": {
+     "N": 0.6,
+     "W": 0.68,
+     "E": 0.25
+    }
+   }
+  },
+  "gap_entry": {
+   "critical": [
+    4.5,
+    0.8
+   ],
+   "lag": [
+    2.0,
+    0.2
+   ],
+   "accel": 2.06
+  }
+ }
+}

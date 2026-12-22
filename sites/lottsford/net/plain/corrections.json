@@ -1,0 +1,416 @@
+{
+  "_comment": [
+    "Hand corrections to the OSM baseline plain XML, applied by twin.network.corrections.",
+    "Source of truth: MD six inch imagery read on 2026-09-25 and confirmed by Oscar, BlueCity lane zones (data/site.json), OSM turn:lanes tags.",
+    "SUMO lane index 0 is the curb (rightmost) lane; BlueCity zone order in site.json runs median to curb.",
+    "Movement codes are BlueCity positional codes: first letter = approach leg, second = exit leg."
+  ],
+  "main_junction": "cluster_3809458395_3809458396_3809458397_3809458398_#8more",
+  "approach_edges": {
+    "N": "1029214256#0",
+    "E": "468896135",
+    "S": "1442266056#0",
+    "W": "1039310126#1"
+  },
+  "exit_edges": {
+    "N": "695890295#1",
+    "E": "468896140#1",
+    "S": "695890297#1",
+    "W": "468896139#1"
+  },
+  "edge_overrides": {
+    "1442266056#0": {
+      "numLanes": 4,
+      "speed": 17.88,
+      "_why": "OSM had 2 lanes on the last 49 m of the NB approach; imagery and the four NB lane zones show 4 lanes (LT, L1, L2, RT). 40 mph posted (OSM maxspeed on Lottsford Rd).",
+      "sidewalkWidth": 2.0
+    },
+    "1442266057": {
+      "speed": 17.88,
+      "_why": "NB approach upstream section, 40 mph."
+    },
+    "1029214256#0": {
+      "speed": 17.88,
+      "_why": "SB approach, Lottsford Rd 40 mph (OSM tag on the neighbouring way).",
+      "sidewalkWidth": 2.0
+    },
+    "695890295#1": {
+      "speed": 17.88,
+      "_why": "N leg exit, already 17.88 in OSM.",
+      "sidewalkWidth": 2.0
+    },
+    "695890297#1": {
+      "speed": 17.88,
+      "_why": "S leg exit: OSM has 2 lanes, imagery and sumo-gui check by Oscar (2026-09-25) show 3 departure lanes at the intersection; the third lane drops at the next OSM node (695890297#2 stays 2 lanes).",
+      "sidewalkWidth": 2.0,
+      "numLanes": 3
+    },
+    "468896135": {
+      "speed": 15.65,
+      "_why": "WB approach, Medical Center Dr: no maxspeed in OSM; 35 mph ASSUMED until the county timing sheet / signage confirms.",
+      "sidewalkWidth": 2.0
+    },
+    "1039310126#1": {
+      "speed": 15.65,
+      "_why": "EB approach, Medical Center Dr, 35 mph assumed.",
+      "sidewalkWidth": 2.0
+    },
+    "468896140#1": {
+      "speed": 15.65,
+      "_why": "E leg exit, 35 mph assumed.",
+      "sidewalkWidth": 2.0
+    },
+    "468896139#1": {
+      "speed": 15.65,
+      "_why": "W leg exit, 35 mph assumed.",
+      "sidewalkWidth": 2.0
+    },
+    "695890293": {
+      "speed": 17.88,
+      "_why": "Lottsford Rd feeder / continuation edge used by week 2 routes; 40 mph as on the approach."
+    },
+    "695890300#5": {
+      "speed": 17.88,
+      "_why": "NB feeder: OSM has 2 lanes; three ordinary lanes confirmed by Oscar (2026-10-02) and visible in two independent aerials (MD six inch and USGS NAIP: figures/nb_feeder_imagery*.png). 40 mph as on the approach.",
+      "numLanes": 3
+    },
+    "469105458#0": {
+      "speed": 15.65,
+      "_why": "Medical Center Dr feeder / continuation edge used by week 2 routes; OSM default was 100 km/h; 35 mph assumed as on the approach."
+    },
+    "469105458#1": {
+      "speed": 15.65,
+      "_why": "Medical Center Dr feeder / continuation edge used by week 2 routes; OSM default was 100 km/h; 35 mph assumed as on the approach."
+    },
+    "1034073243#0": {
+      "speed": 15.65,
+      "_why": "Medical Center Dr feeder / continuation edge used by week 2 routes; OSM default was 100 km/h; 35 mph assumed as on the approach."
+    }
+  },
+  "delete_connections_from": [
+    "1029214256#0",
+    "468896135",
+    "1442266056#0",
+    "1039310126#1",
+    "1442266057",
+    "695890300#5"
+  ],
+  "lane_assignment": {
+    "_comment": "Per approach, SUMO lane index (0 = curb) -> list of [movement, exit lane index]. Median to curb order matches the BlueCity zones listed in 'zones'.",
+    "N": {
+      "zones": [
+        "SB-LT-C7",
+        "SB-L1-C4",
+        "SB-L2-C4",
+        "SB-RT-C4"
+      ],
+      "lanes": {
+        "3": [
+          [
+            "NE",
+            2
+          ],
+          [
+            "NN",
+            2
+          ]
+        ],
+        "2": [
+          [
+            "NS",
+            2
+          ]
+        ],
+        "1": [
+          [
+            "NS",
+            1
+          ],
+          [
+            "NW",
+            1
+          ]
+        ],
+        "0": [
+          [
+            "NW",
+            0
+          ]
+        ]
+      },
+      "_imagery": "LEFT | THROUGH | THROUGH+RIGHT | RIGHT (OSM turn:lanes left|through|through;right|right)"
+    },
+    "E": {
+      "zones": [
+        "WB-LT-C2",
+        "WB-L1-C2",
+        "WB-L2-C2",
+        "WB-RT-C2"
+      ],
+      "lanes": {
+        "3": [
+          [
+            "ES",
+            2
+          ],
+          [
+            "EE",
+            2
+          ]
+        ],
+        "2": [
+          [
+            "ES",
+            1
+          ],
+          [
+            "EW",
+            2
+          ]
+        ],
+        "1": [
+          [
+            "EW",
+            1
+          ]
+        ],
+        "0": [
+          [
+            "EW",
+            0
+          ],
+          [
+            "EN",
+            0
+          ]
+        ]
+      },
+      "_imagery": "LEFT | LEFT+THROUGH | THROUGH | THROUGH+RIGHT. Curb lane corrected 2026-10-01 from RIGHT only: imagery shows no arrow and no solid line on the two curb side lanes; flagged by per lane telemetry on a non sealed day (curb lane carries about twice the right turn count)."
+    },
+    "S": {
+      "zones": [
+        "NB-LT-C3",
+        "NB-L1-C8",
+        "NB-L2-C8",
+        "NB-RT-C8"
+      ],
+      "lanes": {
+        "3": [
+          [
+            "SW",
+            2
+          ],
+          [
+            "SS",
+            2
+          ]
+        ],
+        "2": [
+          [
+            "SN",
+            2
+          ]
+        ],
+        "1": [
+          [
+            "SN",
+            1
+          ]
+        ],
+        "0": [
+          [
+            "SN",
+            0
+          ],
+          [
+            "SE",
+            0
+          ]
+        ]
+      },
+      "_imagery": "LEFT | THROUGH | THROUGH | THROUGH+RIGHT. Curb lane corrected 2026-10-01 from RIGHT only: imagery shows three ordinary lanes upstream continuing to the stop bar, with the fourth lane created only by the left turn pocket; three exit lanes opposite. Curb lane marking itself hidden by trees."
+    },
+    "W": {
+      "zones": [
+        "EB-LT-C1",
+        "EB-LTS-C1",
+        "EB-L1-C1",
+        "EB-L2-C1"
+      ],
+      "lanes": {
+        "3": [
+          [
+            "WN",
+            2
+          ],
+          [
+            "WW",
+            2
+          ]
+        ],
+        "2": [
+          [
+            "WN",
+            1
+          ],
+          [
+            "WE",
+            2
+          ]
+        ],
+        "1": [
+          [
+            "WE",
+            1
+          ]
+        ],
+        "0": [
+          [
+            "WE",
+            0
+          ],
+          [
+            "WS",
+            0
+          ]
+        ]
+      },
+      "_imagery": "LEFT | LEFT+THROUGH | THROUGH | THROUGH+RIGHT (OSM turn:lanes left|left;through||)"
+    }
+  },
+  "crossings": {
+    "_comment": "Marked crosswalks on all four legs (imagery: brick paver crosswalks; OSM: 8 highway=crossing nodes merged into the cluster). Each crosses the approach and exit edge of its leg.",
+    "N": {
+      "edges": [
+        "1029214256#0",
+        "695890295#1"
+      ],
+      "width": 3.5
+    },
+    "E": {
+      "edges": [
+        "468896135",
+        "468896140#1"
+      ],
+      "width": 3.5
+    },
+    "S": {
+      "edges": [
+        "1442266056#0",
+        "695890297#1"
+      ],
+      "width": 3.5
+    },
+    "W": {
+      "edges": [
+        "1039310126#1",
+        "468896139#1"
+      ],
+      "width": 3.5
+    }
+  },
+  "drop_tllogic_for": [
+    "cluster_3809458395_3809458396_3809458397_3809458398_#8more"
+  ],
+  "_drop_tllogic_why": "The OSM guessed program has the old link count; netconvert builds a default static program for the joined junction. Week 3 replaces it with the NEMA controller in lottsford.tll.xml.",
+  "delete_edges": [
+    "1129902863#0",
+    "1129902863#2",
+    "1129902864#0",
+    "1129902864#2",
+    "1128523527#0",
+    "1128523527#2",
+    "1129902865#0",
+    "1129902865#2"
+  ],
+  "_delete_edges_why": "OSM maps each crosswalk as a footway way; after junctions.join these leave 0.2 to 7 m footway stubs entering the cluster between the approach and exit edges, which made netconvert discard three of the four crossings ('no vehicle lanes to cross'). Sidewalks are put on the road edges instead (sidewalkWidth) so crossings link them through walking areas.",
+  "route_chains": {
+    "_comment": "Feeder edges before each approach edge. Routes end at the exit edge of the intersection.",
+    "upstream": {
+      "N": [
+        "695890293"
+      ],
+      "E": [
+        "469105458#0",
+        "469105458#1"
+      ],
+      "S": [
+        "695890300#5",
+        "1442266057"
+      ],
+      "W": [
+        "1034073243#0"
+      ]
+    }
+  },
+  "extra_connections": {
+    "_comment": "Explicit lane to lane connections outside the main junction (final lane indices, sidewalk included). The EB feeder into the approach edge at the Healthcare Way junction is not regenerated by netconvert.",
+    "list": [
+      [
+        "1034073243#0",
+        "1039310126#1",
+        0,
+        1
+      ],
+      [
+        "1034073243#0",
+        "1039310126#1",
+        1,
+        2
+      ],
+      [
+        "1034073243#0",
+        "1039310126#1",
+        2,
+        3
+      ],
+      [
+        "1034073243#0",
+        "1039310126#1",
+        3,
+        4
+      ],
+      [
+        "695890300#5",
+        "1442266057",
+        0,
+        0
+      ],
+      [
+        "695890300#5",
+        "1442266057",
+        1,
+        1
+      ],
+      [
+        "695890300#5",
+        "1442266057",
+        2,
+        2
+      ],
+      [
+        "695890300#5",
+        "1442266057",
+        2,
+        3
+      ]
+    ]
+  },
+  "keep_edges": [
+    "1029214256#0",
+    "1034073243#0",
+    "1039310126#1",
+    "1442266056#0",
+    "1442266057",
+    "468896135",
+    "468896139#1",
+    "468896140#1",
+    "469105458#0",
+    "469105458#1",
+    "695890293",
+    "695890295#1",
+    "695890297#1",
+    "695890300#5"
+  ],
+  "_keep_edges_why": "Decision 2026-10-02 (Oscar): the model contains only the intersection in question: the four approach edges, their feeder edges (real OSM geometry, 175 to 330 m of approach) and the four exit edges. Every other road, footway, rail line and neighbouring junction from the OSM extract is dropped."
+}

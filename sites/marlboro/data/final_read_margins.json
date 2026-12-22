@@ -1,0 +1,56 @@
+{
+ "status": "CONFIRMED by Oscar on 2026-11-15 at 21:43 as proposed, before any reading of the fourth test set or of the held-out weeks for this model.",
+ "geh": {
+  "limit": 5.0,
+  "share_percent": 85.0
+ },
+ "speed_kph": 5.0,
+ "phase_measures": [
+  {
+   "measure": "median green s",
+   "tolerance": 2.0,
+   "kind": "absolute"
+  },
+  {
+   "measure": "served in % of cycles",
+   "tolerance": 5.0,
+   "kind": "absolute"
+  },
+  {
+   "measure": "green occupancy",
+   "tolerance": 5.0,
+   "kind": "absolute",
+   "offsets": [
+    "northbound left arrow"
+   ]
+  },
+  {
+   "measure": "start of red occupancy",
+   "tolerance": 5.0,
+   "kind": "absolute",
+   "offsets": [
+    "northbound left arrow"
+   ]
+  },
+  {
+   "measure": "split failure %",
+   "tolerance": 3.0,
+   "kind": "absolute",
+   "offsets": [
+    "northbound left arrow"
+   ]
+  },
+  {
+   "measure": "wait of the first in line at the green, s",
+   "tolerance": 20.0,
+   "kind": "percent",
+   "offsets": [
+    "eastbound",
+    "westbound"
+   ]
+  }
+ ],
+ "offsets_note": "Offsets are readings whose difference from the model is a property of the measurement, found before this file was written: the northbound left arrow's zone (row 104 of docs/WHAT_WAS_TRIED.md) and the zones of the main street delay feeds (row 103). They are shown and counted apart. The eastbound's occupancy measures are counted as any other.",
+ "near_miss_percent": 20.0,
+ "red_running": "rate per movement over the day inside the mean plus or minus two standard deviations of the calibration weekdays"
+}

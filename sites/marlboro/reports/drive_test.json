@@ -1,0 +1,178 @@
+[
+ {
+  "movement": "NE",
+  "from_edge": "-696261026#9",
+  "to_edge": "696261024#0",
+  "returncode": 0,
+  "arrived": true,
+  "duration_s": 36.0,
+  "issues": [],
+  "pass": true,
+  "log_excerpt": ""
+ },
+ {
+  "movement": "NS",
+  "from_edge": "-696261026#9",
+  "to_edge": "699114326#0",
+  "returncode": 0,
+  "arrived": true,
+  "duration_s": 37.0,
+  "issues": [],
+  "pass": true,
+  "log_excerpt": ""
+ },
+ {
+  "movement": "NW",
+  "from_edge": "-696261026#9",
+  "to_edge": "277782610#0",
+  "returncode": 0,
+  "arrived": true,
+  "duration_s": 35.0,
+  "issues": [],
+  "pass": true,
+  "log_excerpt": ""
+ },
+ {
+  "movement": "EN",
+  "from_edge": "696261025#0",
+  "to_edge": "696261026#0",
+  "returncode": 0,
+  "arrived": true,
+  "duration_s": 60.0,
+  "issues": [],
+  "pass": true,
+  "log_excerpt": ""
+ },
+ {
+  "movement": "ES",
+  "from_edge": "696261025#0",
+  "to_edge": "699114326#0",
+  "returncode": 0,
+  "arrived": true,
+  "duration_s": 61.0,
+  "issues": [],
+  "pass": true,
+  "log_excerpt": ""
+ },
+ {
+  "movement": "EW",
+  "from_edge": "696261025#0",
+  "to_edge": "277782610#0",
+  "returncode": 0,
+  "arrived": true,
+  "duration_s": 56.0,
+  "issues": [],
+  "pass": true,
+  "log_excerpt": ""
+ },
+ {
+  "movement": "SN",
+  "from_edge": "-1395744961#1",
+  "to_edge": "696261026#0",
+  "returncode": 0,
+  "arrived": true,
+  "duration_s": 36.0,
+  "issues": [],
+  "pass": true,
+  "log_excerpt": ""
+ },
+ {
+  "movement": "SE",
+  "from_edge": "-1395744961#1",
+  "to_edge": "696261024#0",
+  "returncode": 0,
+  "arrived": true,
+  "duration_s": 32.0,
+  "issues": [],
+  "pass": true,
+  "log_excerpt": ""
+ },
+ {
+  "movement": "SW",
+  "from_edge": "-1395744961#1",
+  "to_edge": "277782610#0",
+  "returncode": 0,
+  "arrived": true,
+  "duration_s": 36.0,
+  "issues": [],
+  "pass": true,
+  "log_excerpt": ""
+ },
+ {
+  "movement": "WN",
+  "from_edge": "1519862193",
+  "to_edge": "696261026#0",
+  "returncode": 0,
+  "arrived": true,
+  "duration_s": 63.0,
+  "issues": [],
+  "pass": true,
+  "log_excerpt": ""
+ },
+ {
+  "movement": "WE",
+  "from_edge": "1519862193",
+  "to_edge": "696261024#0",
+  "returncode": 0,
+  "arrived": true,
+  "duration_s": 55.0,
+  "issues": [],
+  "pass": true,
+  "log_excerpt": ""
+ },
+ {
+  "movement": "WS",
+  "from_edge": "1519862193",
+  "to_edge": "699114326#0",
+  "returncode": 0,
+  "arrived": true,
+  "duration_s": 59.0,
+  "issues": [],
+  "pass": true,
+  "log_excerpt": ""
+ },
+ {
+  "movement": "NN",
+  "from_edge": "-696261026#9",
+  "to_edge": "696261026#0",
+  "returncode": 0,
+  "arrived": true,
+  "duration_s": 39.0,
+  "issues": [],
+  "pass": true,
+  "log_excerpt": ""
+ },
+ {
+  "movement": "EE",
+  "from_edge": "696261025#0",
+  "to_edge": "696261024#0",
+  "returncode": 0,
+  "arrived": true,
+  "duration_s": 58.0,
+  "issues": [],
+  "pass": true,
+  "log_excerpt": ""
+ },
+ {
+  "movement": "SS",
+  "from_edge": "-1395744961#1",
+  "to_edge": "699114326#0",
+  "returncode": 0,
+  "arrived": true,
+  "duration_s": 37.0,
+  "issues": [],
+  "pass": true,
+  "log_excerpt": ""
+ },
+ {
+  "movement": "WW",
+  "from_edge": "1519862193",
+  "to_edge": "277782610#0",
+  "returncode": 0,
+  "arrived": true,
+  "duration_s": 58.0,
+  "issues": [],
+  "pass": true,
+  "log_excerpt": ""
+ }
+]

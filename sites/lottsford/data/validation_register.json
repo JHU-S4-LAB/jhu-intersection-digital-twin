@@ -1,0 +1,492 @@
+{
+ "_purpose": "Committed BEFORE any fitting. Says which days may be used to build and tune the twin and which are sealed for testing. Do not edit after week 3 starts; the week 12 check compares this file's hash.",
+ "adopted": "2026-10-01, by Oscar ('if they are the best for our purposes, use them'), after the day by day check in docs/CHECKPOINTS_VALIDATION.md",
+ "clock": "All BlueCity timestamps are fixed UTC-4 labels. Before 2026-03-08 they read one hour later than true Eastern Standard Time.",
+ "windows": {
+  "A_full_signal": {
+   "from": "2026-01-03",
+   "to": "2026-01-24",
+   "has": "all six phases per cycle, RLR on all phases, counts, speeds",
+   "lacks": "near misses (start Apr 23)"
+  },
+  "B_operations_spring": {
+   "from": "2026-03-30",
+   "to": "2026-06-14",
+   "has": "phases 3 and 7 per cycle, counts, speeds, one consistent RLR regime",
+   "lacks": "phases 1, 2, 4, 8"
+  },
+  "C_near_miss": {
+   "from": "2026-04-23",
+   "to": "2026-06-14",
+   "has": "window B plus PET heat map window and hourly PET buckets"
+  }
+ },
+ "sealed_for_testing": [
+  {
+   "from": "2026-01-12",
+   "to": "2026-01-18",
+   "tests": "controller (week 3), base and calibrated operations (weeks 4, 7), red light running (week 8)"
+  },
+  {
+   "from": "2026-05-04",
+   "to": "2026-05-10",
+   "tests": "operations (week 7), NB left RLR shape (week 8), near miss profile (week 10)"
+  },
+  {
+   "from": "2026-06-08",
+   "to": "2026-06-14",
+   "tests": "same as May 4 to 10"
+  }
+ ],
+ "calibration_days_window_A": {
+  "weekdays": [
+   "2026-01-05",
+   "2026-01-06",
+   "2026-01-07",
+   "2026-01-08",
+   "2026-01-09",
+   "2026-01-20",
+   "2026-01-21",
+   "2026-01-22",
+   "2026-01-23"
+  ],
+  "saturdays": [
+   "2026-01-03",
+   "2026-01-10",
+   "2026-01-24"
+  ],
+  "sundays": [
+   "2026-01-04",
+   "2026-01-11"
+  ]
+ },
+ "excluded": [
+  {
+   "from": "2026-01-01",
+   "to": "2026-01-02",
+   "why": "New Year holiday volumes"
+  },
+  {
+   "date": "2026-01-19",
+   "why": "Martin Luther King Day: 18,382 vehicles against about 26,000 on a normal Monday"
+  },
+  {
+   "from": "2026-01-25",
+   "to": "2026-02-18",
+   "why": "volumes under 20% of normal on Jan 25 and 26, then the controller on fixed greens (max recall) Feb 8 to 18"
+  },
+  {
+   "from": "2026-02-19",
+   "to": "2026-03-29",
+   "why": "four phases stop reporting Feb 19; RLR flag rate changes on Feb 21 and Mar 26"
+  },
+  {
+   "date": "2026-05-25",
+   "why": "Memorial Day"
+  },
+  {
+   "from": "2026-06-15",
+   "to": "2026-06-30",
+   "why": "Juneteenth week and the Jun 22 telemetry gap; kept in reserve, not used"
+  }
+ ],
+ "tolerances_from_our_own_data": {
+  "_how": "Day to day variation across the nine calibration weekdays of window A. A simulated value passes when it is no further from the observed mean than real days are from each other (2 standard deviations).",
+  "daily_median_green_sec": {
+   "1": {
+    "mean": 10.51,
+    "sd": 0.45
+   },
+   "2": {
+    "mean": 10.07,
+    "sd": 0.05
+   },
+   "3": {
+    "mean": 9.25,
+    "sd": 0.23
+   },
+   "4": {
+    "mean": 14.33,
+    "sd": 0.66
+   },
+   "7": {
+    "mean": 8.81,
+    "sd": 0.19
+   },
+   "8": {
+    "mean": 16.33,
+    "sd": 0.68
+   }
+  },
+  "services_per_day": {
+   "1": {
+    "mean": 1498,
+    "cv_pct": 1.9
+   },
+   "2": {
+    "mean": 1496,
+    "cv_pct": 1.9
+   },
+   "3": {
+    "mean": 790,
+    "cv_pct": 2.8
+   },
+   "4": {
+    "mean": 806,
+    "cv_pct": 1.7
+   },
+   "7": {
+    "mean": 407,
+    "cv_pct": 6.5
+   },
+   "8": {
+    "mean": 841,
+    "cv_pct": 1.5
+   }
+  },
+  "hourly_median_green_across_day_sd_sec_07_to_20": {
+   "1": 1.67,
+   "2": 1.12,
+   "3": 0.38,
+   "4": 1.17,
+   "7": 0.7,
+   "8": 1.65
+  }
+ },
+ "near_miss_ranking_note": "Observed vehicle to vehicle heat map: 16,996 events in 29 movement pairs, but only 7 pairs have 20 or more events and two pairs hold 86% (NB left following SB through 11,041; SB left following NB through 3,524). The observed ranking reproduces itself at 0.96 between random halves. With 7 pairs a rank correlation of 0.5 is not statistically meaningful, so the week 10 test is restated as event SHARES per pair.",
+ "seeds_per_run": 5,
+ "fall_2026_current_sensor_setup": {
+  "note": "Days measured with the sensor setup in place since 2026-07-16 (zone outlines of 2026-03-26, eastbound phase read from one zone). Pulled 2026-11-14, hour labels at UTC-5. Registered 2026-11-14.",
+  "tuning_days": [
+   "2026-10-05",
+   "2026-10-06",
+   "2026-10-07",
+   "2026-10-08",
+   "2026-10-20",
+   "2026-10-21",
+   "2026-10-22",
+   "2026-10-23"
+  ],
+  "tuning_days_note": "Read by fall_validation.md, left_arrow_3.md and calibrate_signal.py on 2026-11-14. No longer usable as a test.",
+  "test_days": [
+   "2026-09-14",
+   "2026-09-15",
+   "2026-09-16",
+   "2026-09-17",
+   "2026-11-02",
+   "2026-11-03",
+   "2026-11-04",
+   "2026-11-05"
+  ],
+  "test_days_note": "READ on 2026-11-14 for candidate 3 with refitted go curves (scenario C5b fit3 candidate3_final candidate 3 refit go curves) against the model of record, three seeds. Adoption rule fixed before the read (docs/CALIBRATION_METHOD.md): closer on the paired test over the days, mean gap no larger, counts and greens per hour inside their guards, no teleport or collision introduced, red running and near misses no further away. One read per candidate: a later candidate needs other days.",
+  "sealed": "every other weekday of 2026-07-16 to 2026-11-13, for the final report",
+  "test_days_second_set": [
+   "2026-09-21",
+   "2026-09-22",
+   "2026-09-23",
+   "2026-09-24",
+   "2026-10-26",
+   "2026-10-27",
+   "2026-10-28",
+   "2026-10-29"
+  ],
+  "test_days_second_set_note": "Registered 2026-11-14 before the controller sweep started. READ on 2026-11-14 for candidate 4 (scenario C5b fit3 candidate4 candidate 4, point 253 of the sweep) against candidate 3 and the model of record, three seeds. Same adoption rule as the first set. Spent for candidate 4.",
+  "test_days_third_set": [
+   "2026-09-28",
+   "2026-09-29",
+   "2026-09-30",
+   "2026-10-01",
+   "2026-10-13",
+   "2026-10-14",
+   "2026-10-15",
+   "2026-10-16"
+  ],
+  "test_days_third_set_note": "Registered 2026-11-15 at 14:39, before candidate 5 was frozen (its go curve step was running) and before any run on these days. Oct 12 is a federal holiday and is left out, so the second week runs Tuesday to Friday as the tuning week of Oct 20 to 23 does. READ on 2026-11-15 at about 15:30, once, for candidate 5 (scenario C5b fit3 candidate5 candidate 5) against candidate 4 and the model of record, three seeds, with the adoption rule of docs/CALIBRATION_METHOD.md.",
+  "test_days_fourth_set": [
+   "2026-09-08",
+   "2026-09-09",
+   "2026-09-10",
+   "2026-09-11",
+   "2026-11-09",
+   "2026-11-10",
+   "2026-11-12",
+   "2026-11-13"
+  ],
+  "test_days_fourth_set_note": "Registered 2026-11-15 at 20:01 for the final read of candidate 6 (scenario C5b fit3 candidate6 candidate 6: candidate 5 with westbound maximum 30 s, side street minimum 6.5 s and the gap entry hook that names the vehicles to ignore), before any run on these days and before any reading of their occupancy, split failure, delay, speed or red light feeds. Only their signal records were read, week by week, in reports/scorecards/timing_changes.md: same plan as October. One block before the calibration window and one after it. Sep 7 is Labor Day and Nov 11 is Veterans Day, both left out. READ on 2026-11-15 at 21:44, once, after the margins were confirmed at 21:43 (reports/scorecards/final_read.md, row 110 of docs/WHAT_WAS_TRIED.md). No longer usable as a test.",
+  "final_read_margins_proposed": {
+   "status": "CONFIRMED by Oscar on 2026-11-15 at 21:43 as proposed, before the read. Machine readable copy: data/final_read_margins.json",
+   "per movement and hour counts": "GEH under 5 in at least 85% of movement hours",
+   "green time per phase": "median green within 2 s",
+   "served share per phase": "within 5 points",
+   "green occupancy and start of red occupancy per phase": "within 5 points",
+   "split failure per phase": "within 3 points",
+   "sensor delay (first in line wait) per phase, side street": "within 20%",
+   "speed per through movement": "within 5 km/h",
+   "red running per movement": "inside the field's day to day band",
+   "near misses within 2 s": "within 20% of the field's count",
+   "known offsets reported and not counted as failures of behavior": "eastbound red occupancy, northbound left arrow occupancy, main street delay levels (zones of the feed), speed (definition of the feed not documented)"
+  },
+  "test_days_fifth_set": [
+   "2026-11-16",
+   "2026-11-17",
+   "2026-11-18",
+   "2026-11-19",
+   "2026-11-20",
+   "2026-11-23",
+   "2026-11-24"
+  ],
+  "test_days_fifth_set_shown_apart": [
+   "2026-11-25"
+  ],
+  "test_days_fifth_set_note": "Registered 2026-11-26 at 23:47, before any simulation of these days. THE CONFIRMATION READ OF CANDIDATE 8 (scenario C5b fit3 ped_rate side street calls from both legs matched on the counted services, frozen since row 122 of Nov 16, nothing changed for this read). Days: every weekday of the pull of Nov 26 (Nov 14 to 25) except Nov 25, the day before Thanksgiving, which is run, shown apart and does not enter. Read before registration, field only: the signal records week by week (reports/scorecards/timing_changes_november.md: same plan as October), the feeds per day (day_inventory_november.md: all whole), the vehicles counted per day, the crosswalk counts and the pedestrian services counted from the signal record (ped_call_rate_november.md: 0.38 services per counted side street crossing against 0.34 on the tuning days, whose single days run from 0.28 to 0.41, so October's call rate is carried unchanged, as the rule of row 127 asks to check). Not read: occupancy, split failure, delay, speed, red light feeds. Margins: data/final_read_margins.json as confirmed by Oscar on 2026-11-15, unchanged. Three seeds. Candidate 6, the model of record, is run on the same days and seeds as the comparison, because its own read was on other days. STATED BEFORE THE READ. Reported whatever it shows: phase measures within margin of 30, counts, speeds, and the paired comparison with candidate 6 over the days on the 53 measures. Candidate 8 becomes the model of record if (a) it brings no collision or teleport, (b) its count of phase measures within margin on these days is at least candidate 6's, and (c) on the paired test over the days it is no farther from the field than candidate 6 (mean difference of the daily mean absolute z at or below zero). If (b) or (c) fails the result is reported as it is and no retuning follows on these days. For reference, on its tuning days candidate 8 has 26 of 30 (outside: northbound left arrow served share and first in line wait, green occupancy of the eastbound and of the southbound left arrow), candidate 6 had 28 of 30 on its eight unseen days, and a BlueCity day against its other days has 29.9. READ on 2026-11-27 at about 00:05, once (reports/scorecards/confirmation_read.md, row 129 of docs/WHAT_WAS_TRIED.md): 27 of 30 for candidate 8 and 27 of 30 for candidate 6, candidate 8 closer on 7 of 7 days. All three conditions met, candidate 8 adopted (D39). No longer usable as a test."
+ },
+ "what_if_test_july_2026": {
+  "note": "Registered 2026-11-15 at 16:25, before any simulation of these days and before any reading of their occupancy, split failure, count or delay feeds. Only the signal records (phase_interval) of Jul 13 to Aug 14 were read, to find which days ran which plan (reports/scorecards/timing_changes.md). Purpose: the model of record (candidate 5, fitted on October days under the normal plan) with the controller's plan changed to the one the records show, against what BlueCity measured. One read.",
+  "fixed_plan_days": [
+   "2026-07-17",
+   "2026-07-20",
+   "2026-07-21",
+   "2026-07-22",
+   "2026-07-23",
+   "2026-07-24"
+  ],
+  "side_street_fixed_plan_days": [
+   "2026-07-28",
+   "2026-07-29",
+   "2026-07-30",
+   "2026-07-31",
+   "2026-08-03",
+   "2026-08-04",
+   "2026-08-05",
+   "2026-08-06"
+  ],
+  "normal_plan_days": [
+   "2026-08-10",
+   "2026-08-11",
+   "2026-08-12",
+   "2026-08-13"
+  ],
+  "left_out": "Jul 16 (the main feeds came back during the day), Jul 27 and Aug 7 (days on which the plan changed), Aug 14",
+  "view": "data/evidence_views/OBC-AG-SA-C034936_2026-07-13_to_2026-08-14",
+  "delay_addendum": {
+   "registered": "2026-11-15 19:43, before any reading of the simple_delay feed of Jul 13 to Aug 14",
+   "definition": "twin/metrics/delay.py, read from the feed of Oct 5 to 23 and Sep 14 to Nov 5 only: the wait of the road user at the stop line when the green starts, counted from its arrival on the zone or the start of the red",
+   "reading": "first (the longest wait among the users on the phase's zones at the green), zones of the occupancy feed, no setting changed",
+   "measure": "wait of the first in line at the green, mean over all reds of 06:00 to 21:59, per phase and day. Reported beside it: greens with nobody waiting, and the wait when someone waits",
+   "test": "the change from the normal days of Aug 10 to 13 to each July plan, predicted (model with the plan minus model of record in August) against observed (field minus field). Levels are not the test on the eastbound and westbound: their delay feed is read from other zones than their occupancy feed (delay_study_tuning.md)",
+   "stated_before_the_read": "right direction on every phase whose field wait moved by 2 s or more. Reported whatever it shows: the error of the predicted change, the correlation, and the error with the usual plan kept"
+  }
+ },
+ "held_out_weeks_read_2026_11_15": "The sealed January week (red running, Jan 12 to 16) and the sealed spring weeks (near misses, May 4 to 8 and June 8 to 12) were read on 2026-11-15 at 21:44 for the model of record with the limits of that period's plan (reports/scorecards/final_read_held_out_weeks.md). The January week had been read for earlier versions of the model in weeks 8 to 10. The spring weeks had never been run. Neither is a test any longer.",
+ "what_if_test_february_2026": {
+  "note": "Registered 2026-11-16 at 15:15, before any simulation of the February days and before candidate 7 was run on any winter day. Purpose: a second test of a changed plan, in another season. From Feb 8 to 18 the controller served its pedestrian intervals in every cycle (fixed greens of 30, 30, 34, 34 s). The model is candidate 7, built on October days, with pedestrian recall on the four main phases and nothing else changed (scenario C5b fit3 plan_july7 pedestrian recall on every main phase).",
+  "plan_days": [
+   "2026-02-13",
+   "2026-02-17",
+   "2026-02-18"
+  ],
+  "plan_days_reported_apart": [
+   "2026-02-09",
+   "2026-02-10",
+   "2026-02-11",
+   "2026-02-12"
+  ],
+  "plan_days_reported_apart_why": "on these four days the northbound left arrow came up 57 to 165 times a day against 322 to 415 on Feb 13 to 18, a condition that began on Jan 26 and whose cause is not known. They are scored and shown, and do not enter the test",
+  "usual_days": [
+   "2026-01-05",
+   "2026-01-06",
+   "2026-01-07",
+   "2026-01-08",
+   "2026-01-09",
+   "2026-01-20",
+   "2026-01-21",
+   "2026-01-22",
+   "2026-01-23"
+  ],
+  "left_out": "Feb 16 (Presidents' Day), Feb 19 (the main street feeds stop at 12:25)",
+  "measures": "from the signal records only, because the sensor's zones of this period are not those of October: greens per hour, median green, share of cycles served, share of greens at or above 29.5 s (main street), 33.5 s (side street through) and 9.5 s (arrows), per phase. scripts/signal_values.py",
+  "already_seen": "per day and phase the number of greens, their median and their 99th percentile for Jan 5 to Feb 20 (row 113 of docs/WHAT_WAS_TRIED.md). Not seen: the share of cycles served, the shares of long greens, and anything of the model on these days. The January weekdays were calibration days of the models of October, never of candidate 7",
+  "stated_before_the_read": "the response of the phases the plan does not fix is the test: greens per hour of every phase, and for the two left arrows their share of cycles served, their median green and their share at 9.5 s or more. Right direction on every one of these the field moved by 2 units or more. Reported whatever it shows: the error of the predicted change and the error with the usual plan kept",
+  "excluded_in_october": "these days are in the register's excluded list as abnormal for building and tuning. They are used here as a test of a changed plan only",
+  "read": "READ on 2026-11-16 at about 15:45 (reports/scorecards/what_if_test_february.md, row 120 of docs/WHAT_WAS_TRIED.md). These days are no longer a test."
+ },
+ "margin_rule_2026_12_12": {
+  "note": "Registered 2026-12-12 at about 23:40, at Oscar's request for margins that can be defended, before any reading of the days from 2026-11-30 on (their signal records included) and while round 1 of the search of docs/SEARCH_RULES.md was running. It replaces nothing for days already read: data/final_read_margins.json stays the test of record for them.",
+  "why": "The registered margins are one number per measure for every phase. In standard deviations of a field day they range from 1.5 to 26.6 depending on the phase, and they cannot separate candidates 5, 6 and 8 (27, 27, 27 of 30) while an untuned model gets 13. A margin from variation alone is 0.4 points on a phase that is served in 99.7% of cycles.",
+  "rule": [
+   "1. A published tolerance where one exists for the measure itself. Share of cycles in which a phase is served: within 10% of the observed value (Transport for London, Traffic Modelling Guidelines v4.0, B7.5.2.3, demand-dependent stage frequency). Counts: GEH under 5 in 85% of cases (FHWA Traffic Analysis Toolbox Volume III, 2004, table 4, given there as an example).",
+   "2. Where none exists (median green, green occupancy, start of red occupancy, split failure, wait of the first in line): 2 standard deviations of a field day for that phase and measure, from data/day_spread_fall2026.json (46 fall weekdays of one sensor setup, holidays out). This is the band logic of FHWA Traffic Analysis Toolbox Volume III, 2019, chapter 5. No published tolerance was found for delay at an intersection, so the wait is under this part.",
+   "3. A floor at what can be resolved: no margin on a time is below the simulation step of 0.5 s.",
+   "4. Use check: a what-if result on a measure is reported only with the measure's margin beside it, and is flagged when the predicted change is smaller than the margin.",
+   "5. Form of the test: (a) each model day against the field of the same day, the count of measures inside per day, with its lowest and highest day, beside the same count for a real day against the mean of the other fall days. (b) per measure the mean gap over the test days with its 95% interval (Student's t, the day as the unit): inside when the whole interval is inside the margin, outside when the whole interval is outside, otherwise not settled by these days. The known offsets of data/final_read_margins.json are counted apart as before."
+  ],
+  "margins_file": "data/margins_rule_fall2026.json",
+  "margins_file_sha256": "fd3a545403428ae4afd2f2c66f8c1b2319eecbcd0b78eb323f31c5ab220775db",
+  "spread_file_sha256": "55a3271bec0769bf505202f2b430dab2259f8ef53a0bdda7820736b62977e7a1",
+  "code": "twin.calibration.margins.from_spread, read by twin.calibration.margins.check and python -m twin score --margins",
+  "check_of_the_rule_before_any_new_day": {
+   "what": "The rule was held against days already read, to see whether it is too harsh or too loose. Seven versions of the model on Nov 16 to 24 (reports/scorecards/calibration_cost_<n>_values.csv) and every fall weekday against the mean of the others.",
+   "a_real_day": "28.7 of 30 inside (24 to 30 over 46 days)",
+   "versions_mean_of_days_of_30": {
+    "untuned (week 4)": 9,
+    "week 7 search": 9,
+    "model of Nov 13": 11,
+    "candidate 4": 15,
+    "candidate 5": 18,
+    "candidate 6": 18,
+    "candidate 8": 20
+   },
+   "candidate_8_single_days": "19.3 of 30 (17 to 21)",
+   "candidate_8_with_intervals": "13 inside, 4 outside, 13 not settled by seven days",
+   "same_versions_on_the_registered_margins": [
+    13,
+    12,
+    17,
+    22,
+    27,
+    27,
+    27
+   ],
+   "reading": "Real days pass, an untuned model fails, and the versions come out in the order they were built. Under other conventions (1.5 to 3 standard deviations, the published tolerance halved or widened) the order of the versions held in 11 of 12 combinations while the count of the final model moved between 16 and 28, so the count is always reported beside the real-day figure."
+  },
+  "cautions": [
+   "Two standard deviations of a day describe one day against another. For a mean over several days the band is lenient, which is why form (a) is the headline and form (b) is read as a bound on the model's steady error.",
+   "The model is given each day's counts, so part of the day to day spread in the band is variation the model does not have to reproduce.",
+   "Published tolerances carry authority without a derivation: the 10% of Transport for London has no stated basis and the 2004 FHWA table is an example for a freeway model.",
+   "The eastbound's field reading stepped by about 7 points on Oct 19 with the same traffic, which widens its band.",
+   "Thirty measures are about ten independent quantities."
+  ],
+  "applies_to": "The final read of docs/SEARCH_RULES.md sections 9 and 10 on the weekdays from 2026-11-30 to 2026-12-11 with complete signal records, for candidate 8 and for a finalist if there is one. The decision between the two models stays the one of SEARCH_RULES dated note 1 item 8. This rule sets how the result is reported.",
+  "sources_opened_2026_12_12": "Transport for London guidelines v4.0 part B, FHWA 2004 section 5.6 and table 4, FHWA 2019 foreword and chapter 5, Maryland SHA VISSIM guidance 2017, Wisconsin TEOpS 16-20, Sargent 2004 (acceptable range of accuracy set by the intended purpose), Law 2019, Mamun et al. 2022, the MULTITUDE guidelines (JRC 2014). Read by a literature check and the key sentences verified in the extracted texts. Not opened: Robinson and Froese 2004 in full, Toledo and Koutsopoulos 2004, Hollander and Liu 2008, ASME V&V 20."
+ },
+ "final_read_2026_12_13": {
+  "registered": "2026-12-13 19:13, before any run of any model on these days (checked: no run folder of these days exists under reports/sim_out)",
+  "confirmed_by_oscar": "December 13, 2026, in his words: 'yeah titghten it and sure that bidget is fine', in answer to the question whether to register the final read and run candidate 8 and the frozen candidate on Nov 30 to Dec 11 with ten seeds",
+  "rules": "docs/SEARCH_RULES.md sections 9 and 10, dated note 1 items 1, 6 and 8, dated notes 5 to 7",
+  "rules_sha256": "1b6fedd12c59df30e51c088b9cf8d657882c6aba977afa71cc0c6852bcbab721",
+  "days": [
+   "2026-11-30",
+   "2026-12-01",
+   "2026-12-02",
+   "2026-12-03",
+   "2026-12-04",
+   "2026-12-07",
+   "2026-12-08",
+   "2026-12-09",
+   "2026-12-10",
+   "2026-12-11"
+  ],
+  "why_these_days": "The ten weekdays from 2026-11-30 to 2026-12-11. All are whole and under the usual plan (reports/scorecards/day_inventory_december.md). Before this registration only their signal records were read, for that inventory. No model has run on them.",
+  "view": "data/evidence_views/OBC-AG-SA-C034936_2026-11-30_to_2026-12-11",
+  "models": {
+   "candidate 8, the model of record": {
+    "file": "data/model.json",
+    "sha256": "734d25d65b7d49c4794fe3adb663e0b8819c761ab36d1fadc62ce4b3c02ac54d"
+   },
+   "candidate 9 with its own go curves": {
+    "file": "data/search/final_read_candidate.json",
+    "sha256": "35b8f11d10594bdb2055179962743e9cf255d67621f2a50eb8cb4ae0f4e5e6f7",
+    "name_in_data_search_candidates": "c9_own_go",
+    "candidates_sha256": "ab51154266bb17d8769edf29081d97ba444981c50af7286ffccfde144de3cc2a",
+    "stop_or_go_fit_sha256": "61479ba1a0b52588d0b1bf512bf9f21d57160ea9ea2127aaf08bfa766574e94d"
+   }
+  },
+  "what_a_reader_must_be_told": "The candidate failed the red running count of dated note 3 as first written (7 of 8 movements against 8 of 8). At Oscar's direction it was given one step of the stop or go curves on its own fit-day runs, a stated deviation (dated note 5), and then passed seven checks on days already used (dated note 6).",
+  "seeds": [
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51
+  ],
+  "pedestrian_call_rate": "the October rate for both models, not matched again on these days (dated note 1, item 6)",
+  "yardstick": {
+   "file": "data/day_spread_fall2026.json",
+   "sha256": "55a3271bec0769bf505202f2b430dab2259f8ef53a0bdda7820736b62977e7a1",
+   "inside": "a counted measure is inside when the gap of the model's mean over days and seeds to the field's mean is at most 2 standard deviations of a field day"
+  },
+  "wait": "The registered wait decides (the sensor's wait as reported, both sides). The repaired wait (greens where a wait is reported) is printed beside it as a sensitivity and decides nothing.",
+  "decision_rule": "The candidate replaces candidate 8 as the model of record only if (1) its daily mean absolute z over the 30 counted measures, each capped at 10, is lower than candidate 8's on a one-sided signed-rank test over the ten days at 0.05, and (2) its count of measures inside 2 standard deviations is not lower than candidate 8's. Otherwise candidate 8 stays the model of record and its score on these days is reported as its second unseen test. There is no runner-up and no second read of these days by a changed model.",
+  "reported_whatever_the_outcome": [
+   "both counts inside 2 standard deviations (registered and repaired wait) for both models",
+   "the counts inside the registered margins of data/final_read_margins.json for both models",
+   "every counted measure with its field value, its z and its gap in percent for both models",
+   "the mean absolute z by day for both models and the p value of the test",
+   "teleports and collisions",
+   "the forms (a) and (b) of margin_rule_2026_12_12 (each model day against the field of the same day, and the mean gap per measure with its 95% interval), which report and decide nothing"
+  ],
+  "margins_files": {
+   "data/final_read_margins.json": "b94182e6c5d6331924425d284563eb444922d49c3c4549ba731cdb6ad8897880",
+   "data/margins_rule_fall2026.json": "fd3a545403428ae4afd2f2c66f8c1b2319eecbcd0b78eb323f31c5ab220775db"
+  },
+  "code": {
+   "twin/search.py": "35b898b59a634ce297e8a806b67e8f9c2568f72a66cc116cf361f99c7f7f5d2f",
+   "commands": [
+    "python -m twin search run --view <view> --days <days> --seeds 42,...,51 --only c9_own_go --jobs 6",
+    "python -m twin search board --view <view> --days <days> --seeds 42,...,51 --only c9_own_go --spread data/day_spread_fall2026.json --out final_read_board",
+    "python -m twin search pool --view <view> --days <days> --only c9_own_go --tags 2026-11-30_2026-12-11_10d_42-43-44-45-46-47-48-49-50-51_v2 --spread data/day_spread_fall2026.json --rule final --out final_read_verdict"
+   ],
+   "tried_before": "the final rule was tried on the cache of the eight tuning days only"
+  },
+  "held_back_unread": "2026-08-14 and 2026-08-17 to 2026-09-04 (16 weekdays), 2026-11-06, and the weekdays from 2026-12-14. 2026-11-27 (the Friday after Thanksgiving) is shown apart if it is ever run. The six days whose field values are in the yardstick without a model run (Sep 18, 25, Oct 2, 9, 19, 30) are not run.",
+  "what_would_make_it_invalid": "a change of the yardstick, the measures, the seeds or the rule after a run on these days, or a second read of these days by a changed model",
+  "outcome": {
+   "written": "2026-12-13 21:52, after the read (19:47 to 21:42, exit code 0 at every step, the ten days run once)",
+   "runs": "100 of each model, 0 teleports, 0 collisions",
+   "daily_mean_absolute_z": {
+    "candidate 8": 1.936,
+    "candidate 9 own go curves": 1.601,
+    "days closer": "10 of 10",
+    "one-sided signed-rank p": 0.00098
+   },
+   "inside_2_sd_of_30": {
+    "candidate 8": 19,
+    "candidate 9 own go curves": 21
+   },
+   "inside_registered_margins_of_30": {
+    "candidate 8": 27,
+    "candidate 9 own go curves": 29
+   },
+   "margin_rule_2026_12_12": {
+    "single days, mean (lowest to highest)": {
+     "candidate 8": "18.6 (15 to 20)",
+     "candidate 9 own go curves": "20.8 (19 to 22)",
+     "a real fall day": "28.7 (24 to 30)"
+    },
+    "mean of the days": {
+     "candidate 8": 20,
+     "candidate 9 own go curves": 22
+    },
+    "intervals: inside, outside, not settled": {
+     "candidate 8": [
+      12,
+      5,
+      13
+     ],
+     "candidate 9 own go curves": [
+      14,
+      3,
+      13
+     ]
+    }
+   },
+   "verdict": "Both conditions of the decision rule hold. The rule names candidate 9 with its own go curves as the model of record.",
+   "model_of_record_file": "Changed on 2026-12-13 at 22:55 with Oscar's yes (\"okay sure\"): data/model.json now holds candidate 9 with its own go curves, sha256 21a87679d7a98ab6a9d0f6499724dd27f8a74d857cdd29353c44c5901ba7fd08. Candidate 8 is kept as data/model_candidate8.json (sha256 734d25d65b7d49c4794fe3adb663e0b8819c761ab36d1fadc62ce4b3c02ac54d).",
+   "files": [
+    "reports/scorecards/final_read_verdict.md",
+    "reports/scorecards/final_read_board.md",
+    "reports/scorecards/final_read_dec_rule_candidate8.md",
+    "reports/scorecards/final_read_dec_rule_candidate9r.md",
+    "reports/scorecards/final_read_dec_registered_candidate8.md",
+    "reports/scorecards/final_read_dec_registered_candidate9r.md"
+   ],
+   "verdict_file_sha256": "b243afa8280ec4a39db00ae3da4eefd49cc1d7c8859fc48b155a0f4d8f558cdd",
+   "rules_note": "docs/SEARCH_RULES.md dated note 8"
+  }
+ }
+}

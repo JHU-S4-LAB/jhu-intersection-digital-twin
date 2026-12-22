@@ -1,0 +1,317 @@
+{
+ "_comment": [
+  "Corrections to the joined map of Marlboro Pike and Brooks Drive, applied by twin.network.corrections.",
+  "Source: Maryland six inch aerial image and the map's turn lane tags, read on 2026-12-14 (site file, `lane_reading`). No lane zones at this site.",
+  "SUMO lane index 0 is the curb lane. Movement codes are the letters of the counts and of the phase table: N is the leg from the northwest, S from the southeast (both Marlboro Pike), W from the southwest, E from the northeast (both Brooks Drive)."
+ ],
+ "main_junction": "cluster_50546261_50546284",
+ "approach_edges": {
+  "N": "-696261026#9",
+  "E": "696261025#0",
+  "S": "-1395744961#1",
+  "W": "1519862193"
+ },
+ "exit_edges": {
+  "N": "696261026#0",
+  "E": "696261024#0",
+  "S": "699114326#0",
+  "W": "277782610#0"
+ },
+ "edge_overrides": {
+  "-696261026#9": {
+   "sidewalkWidth": 2.0,
+   "_why": "sidewalk so that the crosswalk of this leg can be built"
+  },
+  "696261025#0": {
+   "sidewalkWidth": 2.0,
+   "_why": "sidewalk so that the crosswalk of this leg can be built"
+  },
+  "-1395744961#1": {
+   "sidewalkWidth": 2.0,
+   "_why": "sidewalk so that the crosswalk of this leg can be built"
+  },
+  "1519862193": {
+   "sidewalkWidth": 2.0,
+   "_why": "sidewalk so that the crosswalk of this leg can be built"
+  },
+  "696261026#0": {
+   "sidewalkWidth": 2.0,
+   "_why": "sidewalk so that the crosswalk of this leg can be built"
+  },
+  "696261024#0": {
+   "sidewalkWidth": 2.0,
+   "_why": "sidewalk so that the crosswalk of this leg can be built"
+  },
+  "699114326#0": {
+   "sidewalkWidth": 2.0,
+   "_why": "sidewalk so that the crosswalk of this leg can be built"
+  },
+  "277782610#0": {
+   "sidewalkWidth": 2.0,
+   "_why": "sidewalk so that the crosswalk of this leg can be built"
+  }
+ },
+ "delete_connections_from": [
+  "-696261026#9",
+  "696261025#0",
+  "-1395744961#1",
+  "1519862193"
+ ],
+ "lane_assignment": {
+  "_comment": "Per approach, SUMO lane index (0 = curb) -> list of [movement, exit lane index].",
+  "N": {
+   "zones": [
+    "LTS",
+    "L1",
+    "RT"
+   ],
+   "lanes": {
+    "2": [
+     [
+      "NE",
+      0
+     ],
+     [
+      "NS",
+      1
+     ],
+     [
+      "NN",
+      1
+     ]
+    ],
+    "1": [
+     [
+      "NS",
+      0
+     ]
+    ],
+    "0": [
+     [
+      "NW",
+      0
+     ]
+    ]
+   },
+   "_imagery": "LEFT+THROUGH | THROUGH | RIGHT. Painted arrows legible in the image."
+  },
+  "S": {
+   "zones": [
+    "LTS",
+    "TR"
+   ],
+   "lanes": {
+    "1": [
+     [
+      "SW",
+      1
+     ],
+     [
+      "SN",
+      1
+     ],
+     [
+      "SS",
+      1
+     ]
+    ],
+    "0": [
+     [
+      "SN",
+      0
+     ],
+     [
+      "SE",
+      0
+     ]
+    ]
+   },
+   "_imagery": "Two lanes, no arrow legible. Read as LEFT+THROUGH | THROUGH+RIGHT. To confirm on site or in a street level image."
+  },
+  "W": {
+   "zones": [
+    "LT1",
+    "LT2",
+    "TR"
+   ],
+   "lanes": {
+    "2": [
+     [
+      "WN",
+      1
+     ],
+     [
+      "WW",
+      1
+     ]
+    ],
+    "1": [
+     [
+      "WN",
+      0
+     ]
+    ],
+    "0": [
+     [
+      "WE",
+      0
+     ],
+     [
+      "WS",
+      0
+     ]
+    ]
+   },
+   "_imagery": "Three lanes. Arrows not legible, map tags say LEFT | LEFT | THROUGH+RIGHT."
+  },
+  "E": {
+   "zones": [
+    "LT",
+    "L1",
+    "RT"
+   ],
+   "lanes": {
+    "2": [
+     [
+      "ES",
+      1
+     ],
+     [
+      "EE",
+      0
+     ]
+    ],
+    "1": [
+     [
+      "EW",
+      0
+     ]
+    ],
+    "0": [
+     [
+      "EN",
+      0
+     ]
+    ]
+   },
+   "_imagery": "LEFT | THROUGH | RIGHT, the last two share a lane 7.4 m wide with no line. UNCERTAIN, see the site file."
+  }
+ },
+ "crossings": {
+  "_comment": "Marked crosswalks on all four legs in the image, and the sensor has a pedestrian zone at both ends of each.",
+  "N": {
+   "edges": [
+    "-696261026#9",
+    "696261026#0"
+   ],
+   "width": 3.5
+  },
+  "E": {
+   "edges": [
+    "696261025#0",
+    "696261024#0"
+   ],
+   "width": 3.5
+  },
+  "S": {
+   "edges": [
+    "-1395744961#1",
+    "699114326#0"
+   ],
+   "width": 3.5
+  },
+  "W": {
+   "edges": [
+    "1519862193",
+    "277782610#0"
+   ],
+   "width": 3.5
+  }
+ },
+ "drop_tllogic_for": [
+  "cluster_50546261_50546284"
+ ],
+ "delete_edges": [],
+ "route_chains": {
+  "_comment": "Feeder edges before each approach edge. Routes end at the exit edge of the intersection.",
+  "upstream": {
+   "N": [
+    "-696261026#12"
+   ],
+   "E": [
+    "6100117"
+   ],
+   "S": [
+    "-6114945#0"
+   ],
+   "W": []
+  }
+ },
+ "extra_connections": {
+  "_comment": "Feeder into approach edge, lane to lane. The approach edges carry a sidewalk as lane 0, so their vehicle lanes start at 1.",
+  "list": [
+   [
+    "-696261026#12",
+    "-696261026#9",
+    0,
+    1
+   ],
+   [
+    "-696261026#12",
+    "-696261026#9",
+    1,
+    2
+   ],
+   [
+    "-696261026#12",
+    "-696261026#9",
+    2,
+    3
+   ],
+   [
+    "-6114945#0",
+    "-1395744961#1",
+    0,
+    1
+   ],
+   [
+    "-6114945#0",
+    "-1395744961#1",
+    1,
+    2
+   ],
+   [
+    "6100117",
+    "696261025#0",
+    0,
+    1
+   ],
+   [
+    "6100117",
+    "696261025#0",
+    1,
+    2
+   ],
+   [
+    "6100117",
+    "696261025#0",
+    2,
+    3
+   ]
+  ]
+ },
+ "keep_edges": [
+  "-1395744961#1",
+  "-6114945#0",
+  "-696261026#12",
+  "-696261026#9",
+  "1519862193",
+  "277782610#0",
+  "6093445",
+  "6100117",
+  "696261024#0",
+  "696261025#0",
+  "696261026#0",
+  "699114326#0"
+ ]
+}

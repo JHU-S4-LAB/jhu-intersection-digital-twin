@@ -1,0 +1,344 @@
+{
+ "note": "Marlboro Pike and Brooks Drive, the eight actuated weekdays Jan 13 to 16 and 20 to 23, 2026, 06 to 22. Written before any calibration run.",
+ "days": [
+  "2026-01-13",
+  "2026-01-14",
+  "2026-01-15",
+  "2026-01-16",
+  "2026-01-20",
+  "2026-01-21",
+  "2026-01-22",
+  "2026-01-23"
+ ],
+ "spread": [
+  {
+   "phase": "phase 2, Marlboro Pike from the southeast",
+   "measure": "green occupancy",
+   "sd": 3.197604,
+   "mean": 49.228427,
+   "days": 8
+  },
+  {
+   "phase": "phase 2, Marlboro Pike from the southeast",
+   "measure": "greens at the maximum %",
+   "sd": 0.971123,
+   "mean": 96.323437,
+   "days": 8
+  },
+  {
+   "phase": "phase 2, Marlboro Pike from the southeast",
+   "measure": "greens occupied throughout %",
+   "sd": 0.789476,
+   "mean": 1.349879,
+   "days": 8
+  },
+  {
+   "phase": "phase 2, Marlboro Pike from the southeast",
+   "measure": "greens per hour",
+   "sd": 0.708683,
+   "mean": 40.65625,
+   "days": 8
+  },
+  {
+   "phase": "phase 2, Marlboro Pike from the southeast",
+   "measure": "greens with no reported wait %",
+   "sd": 1.463991,
+   "mean": 10.409777,
+   "days": 8
+  },
+  {
+   "phase": "phase 2, Marlboro Pike from the southeast",
+   "measure": "median green s",
+   "sd": 0.1783,
+   "mean": 54.763067,
+   "days": 8
+  },
+  {
+   "phase": "phase 2, Marlboro Pike from the southeast",
+   "measure": "occupied seconds of the green, median",
+   "sd": 2.093308,
+   "mean": 24.299773,
+   "days": 8
+  },
+  {
+   "phase": "phase 2, Marlboro Pike from the southeast",
+   "measure": "split failure %",
+   "sd": 3.768319,
+   "mean": 6.867699,
+   "days": 8
+  },
+  {
+   "phase": "phase 2, Marlboro Pike from the southeast",
+   "measure": "start of red occupancy",
+   "sd": 4.09371,
+   "mean": 40.022341,
+   "days": 8
+  },
+  {
+   "phase": "phase 2, Marlboro Pike from the southeast",
+   "measure": "wait of the first in line at the green, s",
+   "sd": 1.394083,
+   "mean": 20.409582,
+   "days": 8
+  },
+  {
+   "phase": "phase 2, Marlboro Pike from the southeast",
+   "measure": "wait of the first in line when a wait is reported, s",
+   "sd": 1.3218,
+   "mean": 22.770696,
+   "days": 8
+  },
+  {
+   "phase": "phase 3, Brooks Drive from the southwest",
+   "measure": "green occupancy",
+   "sd": 1.609486,
+   "mean": 73.780459,
+   "days": 8
+  },
+  {
+   "phase": "phase 3, Brooks Drive from the southwest",
+   "measure": "greens at the maximum %",
+   "sd": 3.911023,
+   "mean": 29.287992,
+   "days": 8
+  },
+  {
+   "phase": "phase 3, Brooks Drive from the southwest",
+   "measure": "greens occupied throughout %",
+   "sd": 0.965969,
+   "mean": 3.918409,
+   "days": 8
+  },
+  {
+   "phase": "phase 3, Brooks Drive from the southwest",
+   "measure": "greens per hour",
+   "sd": 0.562934,
+   "mean": 39.539062,
+   "days": 8
+  },
+  {
+   "phase": "phase 3, Brooks Drive from the southwest",
+   "measure": "greens with no reported wait %",
+   "sd": 1.073707,
+   "mean": 3.129275,
+   "days": 8
+  },
+  {
+   "phase": "phase 3, Brooks Drive from the southwest",
+   "measure": "median green s",
+   "sd": 0.736261,
+   "mean": 15.439589,
+   "days": 8
+  },
+  {
+   "phase": "phase 3, Brooks Drive from the southwest",
+   "measure": "occupied seconds of the green, median",
+   "sd": 0.732711,
+   "mean": 11.212007,
+   "days": 8
+  },
+  {
+   "phase": "phase 3, Brooks Drive from the southwest",
+   "measure": "served in % of cycles",
+   "sd": 0.516553,
+   "mean": 97.045408,
+   "days": 8
+  },
+  {
+   "phase": "phase 3, Brooks Drive from the southwest",
+   "measure": "split failure %",
+   "sd": 1.988758,
+   "mean": 5.734599,
+   "days": 8
+  },
+  {
+   "phase": "phase 3, Brooks Drive from the southwest",
+   "measure": "start of red occupancy",
+   "sd": 2.550038,
+   "mean": 28.836577,
+   "days": 8
+  },
+  {
+   "phase": "phase 3, Brooks Drive from the southwest",
+   "measure": "wait of the first in line at the green, s",
+   "sd": 1.63839,
+   "mean": 45.486185,
+   "days": 8
+  },
+  {
+   "phase": "phase 3, Brooks Drive from the southwest",
+   "measure": "wait of the first in line when a wait is reported, s",
+   "sd": 1.270166,
+   "mean": 46.946979,
+   "days": 8
+  },
+  {
+   "phase": "phase 4, Brooks Drive from the northeast",
+   "measure": "green occupancy",
+   "sd": 1.905074,
+   "mean": 62.54919,
+   "days": 8
+  },
+  {
+   "phase": "phase 4, Brooks Drive from the northeast",
+   "measure": "greens at the maximum %",
+   "sd": 2.306176,
+   "mean": 47.764341,
+   "days": 8
+  },
+  {
+   "phase": "phase 4, Brooks Drive from the northeast",
+   "measure": "greens occupied throughout %",
+   "sd": 2.693817,
+   "mean": 7.864795,
+   "days": 8
+  },
+  {
+   "phase": "phase 4, Brooks Drive from the northeast",
+   "measure": "greens per hour",
+   "sd": 1.104696,
+   "mean": 25.382812,
+   "days": 8
+  },
+  {
+   "phase": "phase 4, Brooks Drive from the northeast",
+   "measure": "greens with no reported wait %",
+   "sd": 2.303085,
+   "mean": 14.058551,
+   "days": 8
+  },
+  {
+   "phase": "phase 4, Brooks Drive from the northeast",
+   "measure": "median green s",
+   "sd": 0.207827,
+   "mean": 9.377438,
+   "days": 8
+  },
+  {
+   "phase": "phase 4, Brooks Drive from the northeast",
+   "measure": "occupied seconds of the green, median",
+   "sd": 0.264511,
+   "mean": 5.520982,
+   "days": 8
+  },
+  {
+   "phase": "phase 4, Brooks Drive from the northeast",
+   "measure": "served in % of cycles",
+   "sd": 3.652248,
+   "mean": 62.368679,
+   "days": 8
+  },
+  {
+   "phase": "phase 4, Brooks Drive from the northeast",
+   "measure": "split failure %",
+   "sd": 1.010801,
+   "mean": 2.469406,
+   "days": 8
+  },
+  {
+   "phase": "phase 4, Brooks Drive from the northeast",
+   "measure": "start of red occupancy",
+   "sd": 2.040069,
+   "mean": 11.469325,
+   "days": 8
+  },
+  {
+   "phase": "phase 4, Brooks Drive from the northeast",
+   "measure": "wait of the first in line at the green, s",
+   "sd": 1.202325,
+   "mean": 37.529053,
+   "days": 8
+  },
+  {
+   "phase": "phase 4, Brooks Drive from the northeast",
+   "measure": "wait of the first in line when a wait is reported, s",
+   "sd": 1.223205,
+   "mean": 43.677523,
+   "days": 8
+  },
+  {
+   "phase": "phase 6, Marlboro Pike from the northwest",
+   "measure": "green occupancy",
+   "sd": 3.361946,
+   "mean": 48.83916,
+   "days": 8
+  },
+  {
+   "phase": "phase 6, Marlboro Pike from the northwest",
+   "measure": "greens at the maximum %",
+   "sd": 1.058637,
+   "mean": 96.80381,
+   "days": 8
+  },
+  {
+   "phase": "phase 6, Marlboro Pike from the northwest",
+   "measure": "greens occupied throughout %",
+   "sd": 0.261919,
+   "mean": 0.401968,
+   "days": 8
+  },
+  {
+   "phase": "phase 6, Marlboro Pike from the northwest",
+   "measure": "greens per hour",
+   "sd": 0.66307,
+   "mean": 40.898438,
+   "days": 8
+  },
+  {
+   "phase": "phase 6, Marlboro Pike from the northwest",
+   "measure": "greens with no reported wait %",
+   "sd": 2.101177,
+   "mean": 13.300201,
+   "days": 8
+  },
+  {
+   "phase": "phase 6, Marlboro Pike from the northwest",
+   "measure": "median green s",
+   "sd": 6.7e-05,
+   "mean": 35.000522,
+   "days": 8
+  },
+  {
+   "phase": "phase 6, Marlboro Pike from the northwest",
+   "measure": "occupied seconds of the green, median",
+   "sd": 1.501024,
+   "mean": 18.092188,
+   "days": 8
+  },
+  {
+   "phase": "phase 6, Marlboro Pike from the northwest",
+   "measure": "served in % of cycles",
+   "sd": 0.054814,
+   "mean": 99.98062,
+   "days": 8
+  },
+  {
+   "phase": "phase 6, Marlboro Pike from the northwest",
+   "measure": "split failure %",
+   "sd": 2.720572,
+   "mean": 6.1417,
+   "days": 8
+  },
+  {
+   "phase": "phase 6, Marlboro Pike from the northwest",
+   "measure": "start of red occupancy",
+   "sd": 3.341214,
+   "mean": 38.393957,
+   "days": 8
+  },
+  {
+   "phase": "phase 6, Marlboro Pike from the northwest",
+   "measure": "wait of the first in line at the green, s",
+   "sd": 2.355516,
+   "mean": 28.341873,
+   "days": 8
+  },
+  {
+   "phase": "phase 6, Marlboro Pike from the northwest",
+   "measure": "wait of the first in line when a wait is reported, s",
+   "sd": 2.198668,
+   "mean": 32.663111,
+   "days": 8
+  }
+ ]
+}

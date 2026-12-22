@@ -1,0 +1,913 @@
+{
+ "site_id": "OBC-AG-SA-C015733",
+ "site_name": "Marlboro Pike and Brooks Drive",
+ "config_label": "OBC-AG-SA-C015733_019d4ee5f82470d58ffcea3f123ae234",
+ "sensor": {
+  "lat": 38.865033,
+  "lon": -76.915848,
+  "rotation_deg": 180
+ },
+ "intersection_centre": {
+  "lat": 38.86502761059857,
+  "lon": -76.91585200669287,
+  "source": "centroid of BlueCity 'Intersection' zone"
+ },
+ "zone_roles": {
+  "box": "Int",
+  "count": {
+   "E": "VCSB",
+   "N": "VCEB",
+   "W": "VCNB",
+   "S": "VCWB"
+  }
+ },
+ "bbox_400m": {
+  "south": 38.86318847779019,
+  "west": -76.91810761119042,
+  "north": 38.8668667022118,
+  "east": -76.91359628605007,
+  "half_side_m": 200.0
+ },
+ "bbox_simulation_600m": {
+  "south": 38.86226889594049,
+  "west": -76.91923536988821,
+  "north": 38.86778623256754,
+  "east": -76.91246838217069,
+  "half_side_m": 300.0
+ },
+ "movements": {
+  "NE": {
+   "phase_id": 1358,
+   "phase_label": "6",
+   "approach": "N",
+   "status": "protected",
+   "turn": "left",
+   "direction": "SB"
+  },
+  "NS": {
+   "phase_id": 1358,
+   "phase_label": "6",
+   "approach": "N",
+   "status": "protected",
+   "turn": "through",
+   "direction": "SB"
+  },
+  "NW": {
+   "phase_id": 1358,
+   "phase_label": "6",
+   "approach": "N",
+   "status": "permissive",
+   "turn": "right",
+   "direction": "SB"
+  },
+  "EN": {
+   "phase_id": 1344,
+   "phase_label": "4",
+   "approach": "E",
+   "status": "permissive",
+   "turn": "right",
+   "direction": "WB"
+  },
+  "ES": {
+   "phase_id": 1344,
+   "phase_label": "4",
+   "approach": "E",
+   "status": "protected",
+   "turn": "left",
+   "direction": "WB"
+  },
+  "EW": {
+   "phase_id": 1344,
+   "phase_label": "4",
+   "approach": "E",
+   "status": "protected",
+   "turn": "through",
+   "direction": "WB"
+  },
+  "SN": {
+   "phase_id": 1342,
+   "phase_label": "2",
+   "approach": "S",
+   "status": "protected",
+   "turn": "through",
+   "direction": "NB"
+  },
+  "SE": {
+   "phase_id": 1342,
+   "phase_label": "2",
+   "approach": "S",
+   "status": "permissive",
+   "turn": "right",
+   "direction": "NB"
+  },
+  "SW": {
+   "phase_id": 1342,
+   "phase_label": "2",
+   "approach": "S",
+   "status": "protected",
+   "turn": "left",
+   "direction": "NB"
+  },
+  "WN": {
+   "phase_id": 1345,
+   "phase_label": "3",
+   "approach": "W",
+   "status": "protected",
+   "turn": "left",
+   "direction": "EB"
+  },
+  "WE": {
+   "phase_id": 1345,
+   "phase_label": "3",
+   "approach": "W",
+   "status": "protected",
+   "turn": "through",
+   "direction": "EB"
+  },
+  "WS": {
+   "phase_id": 1345,
+   "phase_label": "3",
+   "approach": "W",
+   "status": "permissive",
+   "turn": "right",
+   "direction": "EB"
+  },
+  "NN": {
+   "phase_id": null,
+   "phase_label": null,
+   "approach": "N",
+   "status": "unserved",
+   "turn": "uturn",
+   "direction": "SB"
+  },
+  "EE": {
+   "phase_id": null,
+   "phase_label": null,
+   "approach": "E",
+   "status": "unserved",
+   "turn": "uturn",
+   "direction": "WB"
+  },
+  "SS": {
+   "phase_id": null,
+   "phase_label": null,
+   "approach": "S",
+   "status": "unserved",
+   "turn": "uturn",
+   "direction": "NB"
+  },
+  "WW": {
+   "phase_id": null,
+   "phase_label": null,
+   "approach": "W",
+   "status": "unserved",
+   "turn": "uturn",
+   "direction": "EB"
+  }
+ },
+ "phases": [
+  {
+   "phase_id": 1342,
+   "label": "2",
+   "approach": "S",
+   "direction": "NB",
+   "protected": [
+    "SN",
+    "SW"
+   ],
+   "permissive": [
+    "SE"
+   ],
+   "regions": [
+    7038,
+    7039
+   ]
+  },
+  {
+   "phase_id": 1345,
+   "label": "3",
+   "approach": "W",
+   "direction": "EB",
+   "protected": [
+    "WE",
+    "WN"
+   ],
+   "permissive": [
+    "WS"
+   ],
+   "regions": [
+    7040,
+    7043,
+    7044
+   ]
+  },
+  {
+   "phase_id": 1344,
+   "label": "4",
+   "approach": "E",
+   "direction": "WB",
+   "protected": [
+    "ES",
+    "EW"
+   ],
+   "permissive": [
+    "EN"
+   ],
+   "regions": [
+    7048,
+    7049,
+    7050
+   ]
+  },
+  {
+   "phase_id": 1358,
+   "label": "6",
+   "approach": "N",
+   "direction": "SB",
+   "protected": [
+    "NE",
+    "NS"
+   ],
+   "permissive": [
+    "NW"
+   ],
+   "regions": [
+    7045,
+    7046,
+    7047
+   ]
+  }
+ ],
+ "approaches": {
+  "WB": {
+   "approach": "E",
+   "direction": "WB",
+   "lane_count": 2,
+   "lanes": [
+    {
+     "label": "VCSB:LT",
+     "lane": "LT",
+     "phase_label": null,
+     "geo": [],
+     "stop_bar_lon": -76.9157292517124,
+     "stop_bar_lat": 38.865085951840655,
+     "upstream_lon": -76.91557019223957,
+     "upstream_lat": 38.86520356313912,
+     "zone_length_m": 19.0,
+     "travel_bearing_deg": 227.8,
+     "distance_to_centre_m": 12.5,
+     "source": "lane read from the aerial image, zone length assumed"
+    },
+    {
+     "label": "VCSB:TR",
+     "lane": "TR",
+     "phase_label": null,
+     "geo": [],
+     "stop_bar_lon": -76.91575696349334,
+     "stop_bar_lat": 38.865108859080756,
+     "upstream_lon": -76.91559790401826,
+     "upstream_lat": 38.8652264704167,
+     "zone_length_m": 19.0,
+     "travel_bearing_deg": 227.8,
+     "distance_to_centre_m": 12.2,
+     "source": "lane read from the aerial image, zone length assumed"
+    }
+   ],
+   "count_zone": "VCSB",
+   "count_zone_length_m": 30.7,
+   "stop_bar_centre": {
+    "lon": -76.91574310760288,
+    "lat": 38.8650974054607
+   },
+   "travel_bearing_deg": 227.8,
+   "stop_bar_distance_to_centre_m": 12.3,
+   "lane_zone_labels": [
+    "VCSB:LT",
+    "VCSB:TR"
+   ]
+  },
+  "SB": {
+   "approach": "N",
+   "direction": "SB",
+   "lane_count": 3,
+   "lanes": [
+    {
+     "label": "VCEB:LTS",
+     "lane": "LTS",
+     "phase_label": null,
+     "geo": [],
+     "stop_bar_lon": -76.91596916047834,
+     "stop_bar_lat": 38.86516925368291,
+     "upstream_lon": -76.91609726718065,
+     "upstream_lat": 38.86530805328423,
+     "zone_length_m": 19.0,
+     "travel_bearing_deg": 145.4,
+     "distance_to_centre_m": 18.7,
+     "source": "lane read from the aerial image, zone length assumed"
+    },
+    {
+     "label": "VCEB:L1",
+     "lane": "L1",
+     "phase_label": null,
+     "geo": [],
+     "stop_bar_lon": -76.91600186469381,
+     "stop_bar_lat": 38.86515080418286,
+     "upstream_lon": -76.91612997142366,
+     "upstream_lat": 38.86528960374792,
+     "zone_length_m": 19.0,
+     "travel_bearing_deg": 145.4,
+     "distance_to_centre_m": 18.9,
+     "source": "lane read from the aerial image, zone length assumed"
+    },
+    {
+     "label": "VCEB:RT",
+     "lane": "RT",
+     "phase_label": null,
+     "geo": [],
+     "stop_bar_lon": -76.9160345688922,
+     "stop_bar_lat": 38.86513235467402,
+     "upstream_lon": -76.91616267564957,
+     "upstream_lat": 38.86527115420282,
+     "zone_length_m": 19.0,
+     "travel_bearing_deg": 145.4,
+     "distance_to_centre_m": 19.7,
+     "source": "lane read from the aerial image, zone length assumed"
+    }
+   ],
+   "count_zone": "VCEB",
+   "count_zone_length_m": 32.1,
+   "stop_bar_centre": {
+    "lon": -76.91600186468811,
+    "lat": 38.865150804179926
+   },
+   "travel_bearing_deg": 145.4,
+   "stop_bar_distance_to_centre_m": 19.1,
+   "lane_zone_labels": [
+    "VCEB:LTS",
+    "VCEB:L1",
+    "VCEB:RT"
+   ]
+  },
+  "EB": {
+   "approach": "W",
+   "direction": "EB",
+   "lane_count": 3,
+   "lanes": [
+    {
+     "label": "VCNB:LT1",
+     "lane": "LT1",
+     "phase_label": null,
+     "geo": [],
+     "stop_bar_lon": -76.91598662204271,
+     "stop_bar_lat": 38.86498077815608,
+     "upstream_lon": -76.91613830720438,
+     "upstream_lat": 38.864857356312974,
+     "zone_length_m": 19.0,
+     "travel_bearing_deg": 45.1,
+     "distance_to_centre_m": 12.8,
+     "source": "lane read from the aerial image, zone length assumed"
+    },
+    {
+     "label": "VCNB:LT2",
+     "lane": "LT2",
+     "phase_label": null,
+     "geo": [],
+     "stop_bar_lon": -76.91595754128004,
+     "stop_bar_lat": 38.86495893282717,
+     "upstream_lon": -76.9161092264487,
+     "upstream_lat": 38.86483551102132,
+     "zone_length_m": 19.0,
+     "travel_bearing_deg": 45.1,
+     "distance_to_centre_m": 11.9,
+     "source": "lane read from the aerial image, zone length assumed"
+    },
+    {
+     "label": "VCNB:TR",
+     "lane": "TR",
+     "phase_label": null,
+     "geo": [],
+     "stop_bar_lon": -76.91592846053514,
+     "stop_bar_lat": 38.86493708749048,
+     "upstream_lon": -76.9160801457108,
+     "upstream_lat": 38.86481366572189,
+     "zone_length_m": 19.0,
+     "travel_bearing_deg": 45.1,
+     "distance_to_centre_m": 12.0,
+     "source": "lane read from the aerial image, zone length assumed"
+    }
+   ],
+   "count_zone": "VCNB",
+   "count_zone_length_m": 33.3,
+   "stop_bar_centre": {
+    "lon": -76.91595754128596,
+    "lat": 38.86495893282458
+   },
+   "travel_bearing_deg": 45.1,
+   "stop_bar_distance_to_centre_m": 12.2,
+   "lane_zone_labels": [
+    "VCNB:LT1",
+    "VCNB:LT2",
+    "VCNB:TR"
+   ]
+  },
+  "NB": {
+   "approach": "S",
+   "direction": "NB",
+   "lane_count": 2,
+   "lanes": [
+    {
+     "label": "VCWB:LTS",
+     "lane": "LTS",
+     "phase_label": null,
+     "geo": [],
+     "stop_bar_lon": -76.91569697623716,
+     "stop_bar_lat": 38.864890991271686,
+     "upstream_lon": -76.91554984180196,
+     "upstream_lat": 38.86476424704404,
+     "zone_length_m": 19.0,
+     "travel_bearing_deg": 319.0,
+     "distance_to_centre_m": 20.3,
+     "source": "lane read from the aerial image, zone length assumed"
+    },
+    {
+     "label": "VCWB:TR",
+     "lane": "TR",
+     "phase_label": null,
+     "geo": [],
+     "stop_bar_lon": -76.9156671126725,
+     "stop_bar_lat": 38.86491218123674,
+     "upstream_lon": -76.91551997824352,
+     "upstream_lat": 38.86478543697165,
+     "zone_length_m": 19.0,
+     "travel_bearing_deg": 319.0,
+     "distance_to_centre_m": 20.5,
+     "source": "lane read from the aerial image, zone length assumed"
+    }
+   ],
+   "count_zone": "VCWB",
+   "count_zone_length_m": 27.3,
+   "stop_bar_centre": {
+    "lon": -76.91568204445483,
+    "lat": 38.86490158625421
+   },
+   "travel_bearing_deg": 319.0,
+   "stop_bar_distance_to_centre_m": 20.4,
+   "lane_zone_labels": [
+    "VCWB:LTS",
+    "VCWB:TR"
+   ]
+  }
+ },
+ "crosswalk_corner_zones": {
+  "PCSBR": [
+   [
+    -76.915791737,
+    38.865239467
+   ],
+   [
+    -76.91573059,
+    38.86518988
+   ],
+   [
+    -76.915824273,
+    38.865111996
+   ],
+   [
+    -76.915861884,
+    38.865198774
+   ]
+  ],
+  "PCSBL": [
+   [
+    -76.915728052,
+    38.865187904
+   ],
+   [
+    -76.915823004,
+    38.86511002
+   ],
+   [
+    -76.915630562,
+    38.86498641
+   ],
+   [
+    -76.915550148,
+    38.865058366
+   ]
+  ],
+  "PCEBR": [
+   [
+    -76.91614074,
+    38.86515781
+   ],
+   [
+    -76.916063786,
+    38.865206679
+   ],
+   [
+    -76.915983256,
+    38.86512035
+   ],
+   [
+    -76.916091245,
+    38.865091783
+   ]
+  ],
+  "PCEBL": [
+   [
+    -76.916059518,
+    38.865208385
+   ],
+   [
+    -76.915978295,
+    38.865121518
+   ],
+   [
+    -76.915902726,
+    38.86520066
+   ],
+   [
+    -76.915966989,
+    38.865256715
+   ]
+  ],
+  "PCNBR": [
+   [
+    -76.915892112,
+    38.864820131
+   ],
+   [
+    -76.915809505,
+    38.864862442
+   ],
+   [
+    -76.915867422,
+    38.86494383
+   ],
+   [
+    -76.915958566,
+    38.864861903
+   ]
+  ],
+  "PCNBL": [
+   [
+    -76.915962027,
+    38.864864688
+   ],
+   [
+    -76.915869499,
+    38.864948232
+   ],
+   [
+    -76.916087091,
+    38.865063756
+   ],
+   [
+    -76.916142124,
+    38.86499719
+   ]
+  ],
+  "PCWBR": [
+   [
+    -76.915568723,
+    38.864898734
+   ],
+   [
+    -76.915605412,
+    38.864864688
+   ],
+   [
+    -76.915690902,
+    38.864938889
+   ],
+   [
+    -76.915620987,
+    38.864957574
+   ]
+  ],
+  "PCWBL": [
+   [
+    -76.915608181,
+    38.864863071
+   ],
+   [
+    -76.915695056,
+    38.864937811
+   ],
+   [
+    -76.915756549,
+    38.864857502
+   ],
+   [
+    -76.915685942,
+    38.864807465
+   ]
+  ]
+ },
+ "jaywalking_zones": {
+  "OCW-N": [
+   [
+    -76.915343859,
+    38.865465843
+   ],
+   [
+    -76.915216949,
+    38.865343581
+   ],
+   [
+    -76.915553378,
+    38.865129962
+   ],
+   [
+    -76.915692517,
+    38.865243061
+   ]
+  ],
+  "OCW-W": [
+   [
+    -76.916265921,
+    38.865532948
+   ],
+   [
+    -76.916359027,
+    38.865490637
+   ],
+   [
+    -76.916127011,
+    38.865217638
+   ],
+   [
+    -76.916032405,
+    38.86526471
+   ]
+  ],
+  "OCW-S": [
+   [
+    -76.916382212,
+    38.864698947
+   ],
+   [
+    -76.9162868,
+    38.864806027
+   ],
+   [
+    -76.916139585,
+    38.864926762
+   ],
+   [
+    -76.915980602,
+    38.864814023
+   ],
+   [
+    -76.916114087,
+    38.864693648
+   ],
+   [
+    -76.916217114,
+    38.864585939
+   ]
+  ],
+  "OCW-E": [
+   [
+    -76.915360132,
+    38.864585848
+   ],
+   [
+    -76.915632524,
+    38.864815909
+   ],
+   [
+    -76.915571608,
+    38.864859478
+   ],
+   [
+    -76.91529587,
+    38.864629237
+   ]
+  ]
+ },
+ "other_zones": {
+  "Int": [
+   [
+    -76.915905149,
+    38.865199941
+   ],
+   [
+    -76.915883574,
+    38.865194372
+   ],
+   [
+    -76.915864192,
+    38.865198145
+   ],
+   [
+    -76.915632639,
+    38.864985512
+   ],
+   [
+    -76.915629178,
+    38.86497033
+   ],
+   [
+    -76.915621448,
+    38.86495434
+   ],
+   [
+    -76.915752396,
+    38.864859478
+   ],
+   [
+    -76.915781816,
+    38.864860376
+   ],
+   [
+    -76.915809736,
+    38.864860286
+   ],
+   [
+    -76.916088476,
+    38.865061151
+   ],
+   [
+    -76.916089745,
+    38.865074895
+   ],
+   [
+    -76.91609136,
+    38.865090705
+   ]
+  ],
+  "PET": [
+   [
+    -76.916792027,
+    38.865746566
+   ],
+   [
+    -76.916356377,
+    38.865917249
+   ],
+   [
+    -76.915893958,
+    38.865357147
+   ],
+   [
+    -76.915228021,
+    38.865739471
+   ],
+   [
+    -76.914844178,
+    38.865375918
+   ],
+   [
+    -76.915435929,
+    38.864991171
+   ],
+   [
+    -76.914918259,
+    38.864520987
+   ],
+   [
+    -76.915223073,
+    38.864305123
+   ],
+   [
+    -76.91579393,
+    38.864724281
+   ],
+   [
+    -76.916086859,
+    38.864487573
+   ],
+   [
+    -76.916204883,
+    38.864292547
+   ],
+   [
+    -76.916739287,
+    38.864620252
+   ],
+   [
+    -76.916531159,
+    38.864904122
+   ],
+   [
+    -76.916277456,
+    38.865103102
+   ]
+  ],
+  "VCSB": [
+   [
+    -76.915591219,
+    38.865374575
+   ],
+   [
+    -76.91539024,
+    38.86517335
+   ],
+   [
+    -76.915602988,
+    38.865024769
+   ],
+   [
+    -76.915626755,
+    38.864990363
+   ],
+   [
+    -76.915861077,
+    38.865201289
+   ]
+  ],
+  "VCEB": [
+   [
+    -76.91630434,
+    38.865337204
+   ],
+   [
+    -76.91612182,
+    38.865429013
+   ],
+   [
+    -76.915944606,
+    38.86522716
+   ],
+   [
+    -76.915906649,
+    38.865203445
+   ],
+   [
+    -76.916093552,
+    38.865094119
+   ],
+   [
+    -76.916114666,
+    38.865132657
+   ]
+  ],
+  "VCNB": [
+   [
+    -76.916092743,
+    38.864653403
+   ],
+   [
+    -76.916340794,
+    38.864830281
+   ],
+   [
+    -76.916205463,
+    38.86494913
+   ],
+   [
+    -76.916110166,
+    38.865022702
+   ],
+   [
+    -76.916095398,
+    38.865060522
+   ],
+   [
+    -76.915816197,
+    38.864859298
+   ],
+   [
+    -76.915863038,
+    38.864840434
+   ],
+   [
+    -76.915999984,
+    38.864743864
+   ]
+  ],
+  "VCWB": [
+   [
+    -76.915417009,
+    38.864774855
+   ],
+   [
+    -76.91553019,
+    38.864677478
+   ],
+   [
+    -76.915726783,
+    38.864841422
+   ],
+   [
+    -76.91575228,
+    38.864854986
+   ],
+   [
+    -76.915616833,
+    38.864952634
+   ],
+   [
+    -76.915599297,
+    38.864924426
+   ]
+  ]
+ },
+ "notes": [
+  "N/S/E/W are BlueCity positional quadrant labels, not compass bearings.",
+  "Lane zone labels: LT left turn, LTS left/through shared, L1/L2 through lanes, RT right turn; C<n> is the NEMA phase. Lane order in 'lanes' is median (left) to curb (right).",
+  "Stop bar per lane = the end of the BlueCity lane zone nearest the intersection centre.",
+  "U turns (NN, SS, EE, WW) are not in phase_details.json and not counted; they are 'unserved'."
+ ]
+}

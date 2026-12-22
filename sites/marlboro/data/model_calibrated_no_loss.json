@@ -1,0 +1,361 @@
+{
+ "name": "model in progress, second site",
+ "adopted": "",
+ "history_name": "calibrated by plan calibration_plan_no_loss.json",
+ "run_folder": "calibrated_no_loss",
+ "site_id": "OBC-AG-SA-C015733",
+ "about": "The model of record as the run function reads it (twin/model.py). `base_params`: driver and detector values every scenario starts from. `spec`: the settings of this model, put on top. A what-if is a change merged into `spec`. `run_folder`: where this model's runs and what-if runs are kept, so that they never mix with those of the model before it. `site`: everything that is of this intersection and not of the method: its name and the sensor's ids, which movement runs on which phase, the rings, the default timers, the zones of each phase, the lanes.",
+ "site": {
+  "name": "Marlboro Pike and Brooks Drive",
+  "sensor": {
+   "lat": 38.865033,
+   "lon": -76.915848
+  },
+  "files": {
+   "osm": "marlboro.osm",
+   "net": "marlboro.net.xml",
+   "net_raw": "marlboro_raw.net.xml"
+  },
+  "evidence_folder": "outputs/live_marlboro_jul02/api_evidence/obc_ag_sa_c015733_2026-07-02_to_2026-07-02",
+  "analysis_folder": "",
+  "phase_ids": {
+   "1342": "2",
+   "1345": "3",
+   "1344": "4",
+   "1358": "6"
+  },
+  "phase_order": [
+   "2",
+   "5",
+   "6",
+   "3",
+   "4"
+  ],
+  "ring_groups": [
+   [
+    [
+     "2"
+    ],
+    [
+     "5",
+     "6"
+    ]
+   ],
+   [
+    [
+     "3",
+     "4"
+    ]
+   ]
+  ],
+  "ring_together": [
+   [
+    "2",
+    "6"
+   ]
+  ],
+  "protected": {
+   "SN": "2",
+   "SE": "2",
+   "SW": "5",
+   "SS": "5",
+   "NS": "6",
+   "NW": "6",
+   "WN": "3",
+   "WE": "3",
+   "WS": "3",
+   "WW": "3",
+   "ES": "4",
+   "EW": "4",
+   "EN": "4",
+   "EE": "4"
+  },
+  "permissive": {
+   "SW": "2",
+   "SS": "2",
+   "NE": "6",
+   "NN": "6"
+  },
+  "right_on_red": [
+   "NW",
+   "SE",
+   "WS",
+   "EN"
+  ],
+  "signal_defaults": {
+   "min": {
+    "2": 35,
+    "5": 5,
+    "6": 35,
+    "3": 6,
+    "4": 8
+   },
+   "max": {
+    "2": 35,
+    "5": 15,
+    "6": 35,
+    "3": 20,
+    "4": 10
+   },
+   "yellow": {
+    "default": 4.5,
+    "3": 4.0,
+    "4": 4.0,
+    "5": 3.5
+   },
+   "red": 2.0,
+   "vehext": {
+    "2": 2.0,
+    "5": 2.0,
+    "6": 2.0,
+    "3": 2.0,
+    "4": 2.0
+   },
+   "detector_length": 20,
+   "detector_length_left": 10,
+   "min_recall": "2,6",
+   "max_recall": "",
+   "_read_from": "signal records of nine January weekdays, 06 to 22 (docs/SITE_LOG.md). Phase 5 is the lead of the south approach, which the sensor does not report as a phase: its length (10 to 20 s, start of phase 6 minus start of phase 2) is measured, the split into green 5 to 15 s, yellow 3.5 s and red 1.5 s is assumed."
+  },
+  "phase_zones": {
+   "2": [
+    "NB_LTS_",
+    "NB_TR_"
+   ],
+   "6": [
+    "SB_LTS_",
+    "SB_L1_",
+    "SB_RT_"
+   ],
+   "3": [
+    "EB_LT1_",
+    "EB_LT2_",
+    "EB_TR_"
+   ],
+   "4": [
+    "WB_LT_",
+    "WB_L1_",
+    "WB_RT_"
+   ]
+  },
+  "lane_order": {
+   "SB": [
+    "LTS",
+    "L1",
+    "RT"
+   ],
+   "NB": [
+    "LTS",
+    "TR"
+   ],
+   "EB": [
+    "LT1",
+    "LT2",
+    "TR"
+   ],
+   "WB": [
+    "LT",
+    "L1",
+    "RT"
+   ]
+  },
+  "phase_names": {
+   "2": "phase 2, Marlboro Pike from the southeast",
+   "6": "phase 6, Marlboro Pike from the northwest",
+   "3": "phase 3, Brooks Drive from the southwest",
+   "4": "phase 4, Brooks Drive from the northeast"
+  },
+  "approach_lanes": {
+   "N": [
+    "-696261026#9",
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   "S": [
+    "-1395744961#1",
+    [
+     1,
+     2
+    ]
+   ],
+   "W": [
+    "1519862193",
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   "E": [
+    "696261025#0",
+    [
+     1,
+     2,
+     3
+    ]
+   ]
+  },
+  "left_pockets": {
+   "S": [
+    "-1395744961#1",
+    2
+   ]
+  },
+  "main_street_approaches": [
+   "N",
+   "S"
+  ],
+  "permitted_lefts": {
+   "SW": [
+    "NS",
+    "NW"
+   ],
+   "NE": [
+    "SN",
+    "SE"
+   ]
+  },
+  "split_approach": {},
+  "red_running_movements": {
+   "SN": "2",
+   "NS": "6",
+   "WN": "3",
+   "WE": "3",
+   "ES": "4",
+   "EW": "4"
+  },
+  "companion_phase": {},
+  "field_zones": {},
+  "zone_letter_to_movement_letter": {
+   "N": "E",
+   "E": "S",
+   "S": "W",
+   "W": "N"
+  },
+  "lane_reading": {
+   "source": "Maryland six inch aerial image and the map's turn lane tags, read Dec 14, 2026",
+   "SB": "Marlboro Pike from the northwest (N approach, phase 6): shared left and through, through, right only. Painted arrows legible.",
+   "NB": "Marlboro Pike from the southeast (S approach, phase 2): two lanes. CONFIRMED on Dec 14, 2026 from a street level image of the approach: the overhead lane signs show left and through on the inside lane and through and right on the outside lane, and the left signal head has an arrow beside the circular green (protected then permitted left, which is the lead). A bike lane runs along the curb.",
+   "EB": "Brooks Drive from the southwest (W approach, phase 3): three lanes. Arrows not legible, the map tags say left, left, shared through and right.",
+   "WB": "Brooks Drive from the northeast (E approach, phase 4): a marked left lane and a second lane 7.4 m wide with no line in it. The map tags say two lanes (left, shared through and right). The sensor has three detection regions on this phase, as many as it has lanes on the other approaches, and 7.4 m holds two cars side by side, so it is built as three: left, through, right. UNCERTAIN, to confirm.",
+   "exits": {
+    "N": 2,
+    "S": 2,
+    "W": 2,
+    "E": 1
+   },
+   "cross_check": "Detection regions per phase in the sensor's phase table: 2 on phase 2, 3 on phase 6, 3 on phase 3, 3 on phase 4. Lanes read: 2, 3, 3, 3."
+  },
+  "assumed_zone_length_m": 19.0,
+  "assumed_speed_mps": {
+   "N": 13.41,
+   "S": 13.41,
+   "E": 11.18,
+   "W": 13.41,
+   "_why": "No posted speed in the map for these legs. 30 mph assumed on Marlboro Pike and on Brooks Drive south, 25 mph on the residential leg, until a sign reading or the county confirms."
+  },
+  "phase_link_movement": {
+   "2": "SN",
+   "6": "NS",
+   "3": "WN",
+   "4": "EW",
+   "5": "SW"
+  },
+  "lane_mode": "free",
+  "cycle_phase": "2",
+  "_left_pockets_note": "The inside lane of the S approach is listed here so that its call of the lead (phase 5) can carry a delay (`ring.left_delay`). Its detector keeps the main street length (`ring.detectors.left` equals `main`), so with no delay nothing changes."
+ },
+ "base_params": {
+  "tau": 1.1641865964156346,
+  "startup_delay": 0.5002123837062997,
+  "accel": 2.6325536608188678,
+  "min_gap": 2.5,
+  "speed_mean": 1.06,
+  "startup_delay_heavy": 0.5720941301218543,
+  "tau_eb_left": 2.498972432429208,
+  "tau_eb_through": 1.0,
+  "vehext": 3.2603630240051316,
+  "detector_length": 38.30713792412027,
+  "eb_exit_factor": 1.0,
+  "startup_delay_eb": 2.2766404436137924
+ },
+ "spec": {
+  "net": {
+   "nij": true,
+   "vis": 40.0
+  },
+  "red": {
+   "default": 2.0,
+   "3": 1.0,
+   "4": 1.0,
+   "5": 1.5
+  },
+  "drivers": {
+   "turner": {
+    "attrs": {
+     "accel": 1.35
+    },
+    "share": 0.0,
+    "share_attrs": {}
+   }
+  },
+  "params": {
+   "startup_delay": 0.5,
+   "startup_delay_heavy": 0.5,
+   "accel": 1.35,
+   "tau": 0.9
+  },
+  "sumo_args": [
+   "--ignore-junction-blocker",
+   "20"
+  ],
+  "ring": {
+   "detectors": {
+    "main": 20.0,
+    "side": 32.0,
+    "left": 20.0
+   },
+   "right_delay": 10.0,
+   "rest_in_red": false,
+   "ped_service": {
+    "time": {
+     "3": 22,
+     "4": 22
+    },
+    "legs": {
+     "3": [
+      "N"
+     ],
+     "4": [
+      "S"
+     ]
+    },
+    "per_crossing": {
+     "N": 0.248,
+     "S": 0.25
+    }
+   },
+   "left_delay": {
+    "5": 3.0
+   }
+  },
+  "gap_entry": {
+   "critical": [
+    4.5,
+    0.8
+   ],
+   "lag": [
+    2.0,
+    0.2
+   ],
+   "accel": 2.06
+  },
+  "sog": "marlboro_r2",
+  "vehext_phase": {
+   "4": 5.0
+  }
+ }
+}

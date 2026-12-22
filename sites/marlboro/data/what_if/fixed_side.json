@@ -1,0 +1,9 @@
+{
+ "name": "fixed_side",
+ "title": "the plan the signal ran on Jan 9 to 11 and from Jan 27, as the day screening reads it: the two side street phases in every cycle at 21 s and 22 s, the lead still called by traffic",
+ "change": {
+  "ring": {
+   "ped_service": {"recall": ["3", "4"], "time": {"3": 21, "4": 22}}
+  }
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "about": "Calibration plan of Marlboro Pike and Brooks Drive, second run: the same steps and values with the rule `no_loss` (docs/CALIBRATION_RULES.md, dated note 3).",
+ "tuning_days": [
+  "2026-01-13",
+  "2026-01-14",
+  "2026-01-15",
+  "2026-01-16"
+ ],
+ "check_days": [
+  "2026-01-20",
+  "2026-01-21",
+  "2026-01-22",
+  "2026-01-23"
+ ],
+ "seeds": [
+  42,
+  43
+ ],
+ "check_seeds": [
+  42,
+  43,
+  44
+ ],
+ "yardstick": "data/day_spread_actuated.json",
+ "sd_floor": {
+  "median green s": 0.25
+ },
+ "margins": "data/final_read_margins.json",
+ "write": "data/model_calibrated_no_loss.json",
+ "run_folder": "calibrated_no_loss",
+ "steps": [
+  {
+   "kind": "yellow",
+   "key": "marlboro",
+   "rounds": 4
+  },
+  {
+   "kind": "one_setting",
+   "name": "Passage time of phase 3 (Brooks Drive from the southwest)",
+   "target": {
+    "phase": "phase 3, Brooks Drive from the southwest",
+    "measure": "median green s"
+   },
+   "options": [
+    {
+     "vehext_phase": {
+      "3": 4.0
+     }
+    },
+    {
+     "vehext_phase": {
+      "3": 5.0
+     }
+    }
+   ]
+  },
+  {
+   "kind": "one_setting",
+   "name": "Passage time of phase 4 (Brooks Drive from the northeast)",
+   "target": {
+    "phase": "phase 4, Brooks Drive from the northeast",
+    "measure": "median green s"
+   },
+   "options": [
+    {
+     "vehext_phase": {
+      "4": 4.0
+     }
+    },
+    {
+     "vehext_phase": {
+      "4": 5.0
+     }
+    }
+   ]
+  },
+  {
+   "kind": "one_setting",
+   "name": "Seconds of presence on the inside lane of the S approach before it calls the lead",
+   "target": {
+    "lag": [
+     "2",
+     "6"
+    ]
+   },
+   "options": [
+    {
+     "ring": {
+      "left_delay": {
+       "5": 3.0
+      }
+     }
+    },
+    {
+     "ring": {
+      "left_delay": {
+       "5": 6.0
+      }
+     }
+    },
+    {
+     "ring": {
+      "left_delay": {
+       "5": 10.0
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "rule": "no_loss"
+}

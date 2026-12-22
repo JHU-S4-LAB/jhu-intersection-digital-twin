@@ -1,0 +1,11 @@
+{
+ "name": "arrow_15",
+ "title": "northbound left arrow maximum 15 s instead of 10 s",
+ "change": {
+  "ring": {
+   "max": {
+    "3": 15
+   }
+  }
+ }
+}

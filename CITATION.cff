@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or its results, please cite it as below."
+title: "Intersection Twin: Testing Signal Changes in a SUMO Model Built from BlueCity Analytics"
+type: software
+authors:
+  - family-names: Munoz
+    given-names: Oscar
+    affiliation: "S4 Lab, Johns Hopkins University"
+version: 1.0.0
+date-released: 2026-12-19
+abstract: "A method that builds a SUMO model of a signalized intersection from BlueCity analytics, checks it on days it was not tuned on and on a real signal change, and uses it to test changes of phases and timing. Applied at two intersections in Prince George's County, Maryland."
+keywords:
+  - traffic simulation
+  - SUMO
+  - signalized intersection
+  - calibration
+  - validation

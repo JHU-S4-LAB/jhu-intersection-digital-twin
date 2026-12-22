@@ -1,0 +1,647 @@
+{
+ "net": "net\\marlboro_E2a.net.xml",
+ "main_junction": {
+  "id": "cluster_50546261_50546284",
+  "type": "traffic_light",
+  "xy": [
+   117.8,
+   330.6
+  ],
+  "distance_to_zone_centre_m": 2.6,
+  "n_incoming": 4
+ },
+ "joined": true,
+ "other_tls_within_60m": [],
+ "other_nodes_within_45m": [],
+ "tls_ids": [
+  "cluster_50546261_50546284"
+ ],
+ "incoming": {
+  "S": [
+   {
+    "edge": "-1395744961#1",
+    "name": "Marlboro Pike",
+    "type": "",
+    "length_m": 187.8,
+    "lanes": [
+     {
+      "id": "-1395744961#1_0",
+      "index": 0,
+      "length_m": 187.8,
+      "speed_mps": 13.41,
+      "width_m": 2.0,
+      "allows_passenger": false,
+      "allows_pedestrian": true
+     },
+     {
+      "id": "-1395744961#1_1",
+      "index": 1,
+      "length_m": 187.8,
+      "speed_mps": 13.41,
+      "width_m": 3.2,
+      "allows_passenger": true,
+      "allows_pedestrian": false
+     },
+     {
+      "id": "-1395744961#1_2",
+      "index": 2,
+      "length_m": 187.8,
+      "speed_mps": 13.41,
+      "width_m": 3.2,
+      "allows_passenger": true,
+      "allows_pedestrian": false
+     }
+    ],
+    "vehicle_lane_count": 2,
+    "bearing_deg": 317.8,
+    "lane_end_to_zone_stop_bar_m": 5.7,
+    "is_vehicle_edge": true
+   }
+  ],
+  "N": [
+   {
+    "edge": "-696261026#9",
+    "name": "Marlboro Pike",
+    "type": "",
+    "length_m": 213.9,
+    "lanes": [
+     {
+      "id": "-696261026#9_0",
+      "index": 0,
+      "length_m": 213.9,
+      "speed_mps": 13.41,
+      "width_m": 2.0,
+      "allows_passenger": false,
+      "allows_pedestrian": true
+     },
+     {
+      "id": "-696261026#9_1",
+      "index": 1,
+      "length_m": 213.9,
+      "speed_mps": 13.41,
+      "width_m": 3.2,
+      "allows_passenger": true,
+      "allows_pedestrian": false
+     },
+     {
+      "id": "-696261026#9_2",
+      "index": 2,
+      "length_m": 213.9,
+      "speed_mps": 13.41,
+      "width_m": 3.2,
+      "allows_passenger": true,
+      "allows_pedestrian": false
+     },
+     {
+      "id": "-696261026#9_3",
+      "index": 3,
+      "length_m": 213.9,
+      "speed_mps": 13.41,
+      "width_m": 3.2,
+      "allows_passenger": true,
+      "allows_pedestrian": false
+     }
+    ],
+    "vehicle_lane_count": 3,
+    "bearing_deg": 145.1,
+    "lane_end_to_zone_stop_bar_m": 5.6,
+    "is_vehicle_edge": true
+   }
+  ],
+  "W": [
+   {
+    "edge": "1519862193",
+    "name": "Brooks Drive",
+    "type": "",
+    "length_m": 333.5,
+    "lanes": [
+     {
+      "id": "1519862193_0",
+      "index": 0,
+      "length_m": 333.5,
+      "speed_mps": 13.41,
+      "width_m": 2.0,
+      "allows_passenger": false,
+      "allows_pedestrian": true
+     },
+     {
+      "id": "1519862193_1",
+      "index": 1,
+      "length_m": 333.5,
+      "speed_mps": 13.41,
+      "width_m": 3.2,
+      "allows_passenger": true,
+      "allows_pedestrian": false
+     },
+     {
+      "id": "1519862193_2",
+      "index": 2,
+      "length_m": 333.5,
+      "speed_mps": 13.41,
+      "width_m": 3.2,
+      "allows_passenger": true,
+      "allows_pedestrian": false
+     },
+     {
+      "id": "1519862193_3",
+      "index": 3,
+      "length_m": 333.5,
+      "speed_mps": 13.41,
+      "width_m": 3.2,
+      "allows_passenger": true,
+      "allows_pedestrian": false
+     }
+    ],
+    "vehicle_lane_count": 3,
+    "bearing_deg": 48.9,
+    "lane_end_to_zone_stop_bar_m": 9.5,
+    "is_vehicle_edge": true
+   }
+  ],
+  "E": [
+   {
+    "edge": "696261025#0",
+    "name": "Brooks Drive",
+    "type": "",
+    "length_m": 104.6,
+    "lanes": [
+     {
+      "id": "696261025#0_0",
+      "index": 0,
+      "length_m": 104.6,
+      "speed_mps": 11.18,
+      "width_m": 2.0,
+      "allows_passenger": false,
+      "allows_pedestrian": true
+     },
+     {
+      "id": "696261025#0_1",
+      "index": 1,
+      "length_m": 104.6,
+      "speed_mps": 11.18,
+      "width_m": 3.2,
+      "allows_passenger": true,
+      "allows_pedestrian": false
+     },
+     {
+      "id": "696261025#0_2",
+      "index": 2,
+      "length_m": 104.6,
+      "speed_mps": 11.18,
+      "width_m": 3.2,
+      "allows_passenger": true,
+      "allows_pedestrian": false
+     }
+    ],
+    "vehicle_lane_count": 2,
+    "bearing_deg": 233.4,
+    "lane_end_to_zone_stop_bar_m": 13.4,
+    "is_vehicle_edge": true
+   }
+  ]
+ },
+ "outgoing": {
+  "W": [
+   {
+    "edge": "277782610#0",
+    "name": "Brooks Drive",
+    "vehicle_lane_count": 2,
+    "length_m": 160.0
+   }
+  ],
+  "E": [
+   {
+    "edge": "696261024#0",
+    "name": "Brooks Drive",
+    "vehicle_lane_count": 1,
+    "length_m": 120.6
+   }
+  ],
+  "N": [
+   {
+    "edge": "696261026#0",
+    "name": "Marlboro Pike",
+    "vehicle_lane_count": 2,
+    "length_m": 209.8
+   }
+  ],
+  "S": [
+   {
+    "edge": "699114326#0",
+    "name": "Marlboro Pike",
+    "vehicle_lane_count": 2,
+    "length_m": 187.5
+   }
+  ]
+ },
+ "connections": [
+  {
+   "from_edge": "-1395744961#1",
+   "from_lane": 1,
+   "to_edge": "696261024#0",
+   "to_lane": 1,
+   "direction": "r",
+   "tls": "cluster_50546261_50546284",
+   "link_index": 4,
+   "movement": "SE"
+  },
+  {
+   "from_edge": "-1395744961#1",
+   "from_lane": 1,
+   "to_edge": "696261026#0",
+   "to_lane": 1,
+   "direction": "s",
+   "tls": "cluster_50546261_50546284",
+   "link_index": 5,
+   "movement": "SN"
+  },
+  {
+   "from_edge": "-1395744961#1",
+   "from_lane": 2,
+   "to_edge": "696261026#0",
+   "to_lane": 2,
+   "direction": "s",
+   "tls": "cluster_50546261_50546284",
+   "link_index": 6,
+   "movement": "SN"
+  },
+  {
+   "from_edge": "-1395744961#1",
+   "from_lane": 2,
+   "to_edge": "277782610#0",
+   "to_lane": 2,
+   "direction": "l",
+   "tls": "cluster_50546261_50546284",
+   "link_index": 7,
+   "movement": "SW"
+  },
+  {
+   "from_edge": "-1395744961#1",
+   "from_lane": 2,
+   "to_edge": "699114326#0",
+   "to_lane": 2,
+   "direction": "t",
+   "tls": "cluster_50546261_50546284",
+   "link_index": 8,
+   "movement": "SS"
+  },
+  {
+   "from_edge": "-696261026#9",
+   "from_lane": 1,
+   "to_edge": "277782610#0",
+   "to_lane": 1,
+   "direction": "r",
+   "tls": "cluster_50546261_50546284",
+   "link_index": 14,
+   "movement": "NW"
+  },
+  {
+   "from_edge": "-696261026#9",
+   "from_lane": 2,
+   "to_edge": "699114326#0",
+   "to_lane": 1,
+   "direction": "s",
+   "tls": "cluster_50546261_50546284",
+   "link_index": 15,
+   "movement": "NS"
+  },
+  {
+   "from_edge": "-696261026#9",
+   "from_lane": 3,
+   "to_edge": "699114326#0",
+   "to_lane": 2,
+   "direction": "s",
+   "tls": "cluster_50546261_50546284",
+   "link_index": 16,
+   "movement": "NS"
+  },
+  {
+   "from_edge": "-696261026#9",
+   "from_lane": 3,
+   "to_edge": "696261024#0",
+   "to_lane": 1,
+   "direction": "l",
+   "tls": "cluster_50546261_50546284",
+   "link_index": 17,
+   "movement": "NE"
+  },
+  {
+   "from_edge": "-696261026#9",
+   "from_lane": 3,
+   "to_edge": "696261026#0",
+   "to_lane": 2,
+   "direction": "t",
+   "tls": "cluster_50546261_50546284",
+   "link_index": 18,
+   "movement": "NN"
+  },
+  {
+   "from_edge": "1519862193",
+   "from_lane": 1,
+   "to_edge": "699114326#0",
+   "to_lane": 1,
+   "direction": "r",
+   "tls": "cluster_50546261_50546284",
+   "link_index": 9,
+   "movement": "WS"
+  },
+  {
+   "from_edge": "1519862193",
+   "from_lane": 1,
+   "to_edge": "696261024#0",
+   "to_lane": 1,
+   "direction": "s",
+   "tls": "cluster_50546261_50546284",
+   "link_index": 10,
+   "movement": "WE"
+  },
+  {
+   "from_edge": "1519862193",
+   "from_lane": 2,
+   "to_edge": "696261026#0",
+   "to_lane": 1,
+   "direction": "l",
+   "tls": "cluster_50546261_50546284",
+   "link_index": 11,
+   "movement": "WN"
+  },
+  {
+   "from_edge": "1519862193",
+   "from_lane": 3,
+   "to_edge": "696261026#0",
+   "to_lane": 2,
+   "direction": "l",
+   "tls": "cluster_50546261_50546284",
+   "link_index": 12,
+   "movement": "WN"
+  },
+  {
+   "from_edge": "1519862193",
+   "from_lane": 3,
+   "to_edge": "277782610#0",
+   "to_lane": 2,
+   "direction": "t",
+   "tls": "cluster_50546261_50546284",
+   "link_index": 13,
+   "movement": "WW"
+  },
+  {
+   "from_edge": "696261025#0",
+   "from_lane": 1,
+   "to_edge": "696261026#0",
+   "to_lane": 1,
+   "direction": "r",
+   "tls": "cluster_50546261_50546284",
+   "link_index": 0,
+   "movement": "EN"
+  },
+  {
+   "from_edge": "696261025#0",
+   "from_lane": 1,
+   "to_edge": "277782610#0",
+   "to_lane": 1,
+   "direction": "s",
+   "tls": "cluster_50546261_50546284",
+   "link_index": 1,
+   "movement": "EW"
+  },
+  {
+   "from_edge": "696261025#0",
+   "from_lane": 2,
+   "to_edge": "699114326#0",
+   "to_lane": 2,
+   "direction": "l",
+   "tls": "cluster_50546261_50546284",
+   "link_index": 2,
+   "movement": "ES"
+  },
+  {
+   "from_edge": "696261025#0",
+   "from_lane": 2,
+   "to_edge": "696261024#0",
+   "to_lane": 1,
+   "direction": "t",
+   "tls": "cluster_50546261_50546284",
+   "link_index": 3,
+   "movement": "EE"
+  }
+ ],
+ "movement_coverage": {
+  "NE": {
+   "connected": true,
+   "n_connections": 1,
+   "from_lanes": [
+    [
+     "-696261026#9",
+     3
+    ]
+   ],
+   "turn": "left"
+  },
+  "NS": {
+   "connected": true,
+   "n_connections": 2,
+   "from_lanes": [
+    [
+     "-696261026#9",
+     2
+    ],
+    [
+     "-696261026#9",
+     3
+    ]
+   ],
+   "turn": "through"
+  },
+  "NW": {
+   "connected": true,
+   "n_connections": 1,
+   "from_lanes": [
+    [
+     "-696261026#9",
+     1
+    ]
+   ],
+   "turn": "right"
+  },
+  "EN": {
+   "connected": true,
+   "n_connections": 1,
+   "from_lanes": [
+    [
+     "696261025#0",
+     1
+    ]
+   ],
+   "turn": "right"
+  },
+  "ES": {
+   "connected": true,
+   "n_connections": 1,
+   "from_lanes": [
+    [
+     "696261025#0",
+     2
+    ]
+   ],
+   "turn": "left"
+  },
+  "EW": {
+   "connected": true,
+   "n_connections": 1,
+   "from_lanes": [
+    [
+     "696261025#0",
+     1
+    ]
+   ],
+   "turn": "through"
+  },
+  "SN": {
+   "connected": true,
+   "n_connections": 2,
+   "from_lanes": [
+    [
+     "-1395744961#1",
+     1
+    ],
+    [
+     "-1395744961#1",
+     2
+    ]
+   ],
+   "turn": "through"
+  },
+  "SE": {
+   "connected": true,
+   "n_connections": 1,
+   "from_lanes": [
+    [
+     "-1395744961#1",
+     1
+    ]
+   ],
+   "turn": "right"
+  },
+  "SW": {
+   "connected": true,
+   "n_connections": 1,
+   "from_lanes": [
+    [
+     "-1395744961#1",
+     2
+    ]
+   ],
+   "turn": "left"
+  },
+  "WN": {
+   "connected": true,
+   "n_connections": 2,
+   "from_lanes": [
+    [
+     "1519862193",
+     2
+    ],
+    [
+     "1519862193",
+     3
+    ]
+   ],
+   "turn": "left"
+  },
+  "WE": {
+   "connected": true,
+   "n_connections": 1,
+   "from_lanes": [
+    [
+     "1519862193",
+     1
+    ]
+   ],
+   "turn": "through"
+  },
+  "WS": {
+   "connected": true,
+   "n_connections": 1,
+   "from_lanes": [
+    [
+     "1519862193",
+     1
+    ]
+   ],
+   "turn": "right"
+  },
+  "NN": {
+   "connected": true,
+   "n_connections": 1,
+   "from_lanes": [
+    [
+     "-696261026#9",
+     3
+    ]
+   ],
+   "turn": "uturn"
+  },
+  "EE": {
+   "connected": true,
+   "n_connections": 1,
+   "from_lanes": [
+    [
+     "696261025#0",
+     2
+    ]
+   ],
+   "turn": "uturn"
+  },
+  "SS": {
+   "connected": true,
+   "n_connections": 1,
+   "from_lanes": [
+    [
+     "-1395744961#1",
+     2
+    ]
+   ],
+   "turn": "uturn"
+  },
+  "WW": {
+   "connected": true,
+   "n_connections": 1,
+   "from_lanes": [
+    [
+     "1519862193",
+     3
+    ]
+   ],
+   "turn": "uturn"
+  }
+ },
+ "crossings": [
+  {
+   "id": ":cluster_50546261_50546284_c0",
+   "length_m": 23.5,
+   "lanes": 1
+  },
+  {
+   "id": ":cluster_50546261_50546284_c1",
+   "length_m": 12.8,
+   "lanes": 1
+  },
+  {
+   "id": ":cluster_50546261_50546284_c2",
+   "length_m": 26.9,
+   "lanes": 1
+  },
+  {
+   "id": ":cluster_50546261_50546284_c3",
+   "length_m": 16.0,
+   "lanes": 1
+  }
+ ],
+ "expected_lanes_from_zones": {
+  "WB": 2,
+  "SB": 3,
+  "EB": 3,
+  "NB": 2
+ }
+}

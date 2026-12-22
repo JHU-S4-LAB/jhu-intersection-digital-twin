@@ -1,0 +1,9 @@
+[project]
+name = "intersection-twin"
+version = "1.0.0"
+description = "SUMO model of a signalized intersection built and checked from BlueCity analytics"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

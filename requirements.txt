@@ -1,0 +1,15 @@
+# SUMO 1.27.1 is installed apart, with SUMO_HOME set.
+# Then: pip install -r requirements.txt sumolib==1.27.1 traci==1.27.1
+pandas
+numpy
+scipy
+geopandas
+shapely
+pyproj
+matplotlib
+requests
+contextily
+pytest
+psutil
+tabulate
+psycopg[binary]>=3.2   # reads the acquisition pipeline's store (twin/loaders/pipeline_store.py)

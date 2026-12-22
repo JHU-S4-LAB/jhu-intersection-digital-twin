@@ -1,0 +1,57 @@
+{
+ "operation": "actuated",
+ "tuning_days": [
+  "2026-01-13",
+  "2026-01-14",
+  "2026-01-15",
+  "2026-01-16"
+ ],
+ "check_days": [
+  "2026-01-20",
+  "2026-01-21",
+  "2026-01-22",
+  "2026-01-23"
+ ],
+ "other_usable_days": {
+  "holiday, actuated": [
+   "2026-01-19"
+  ],
+  "weekday, fixed 3, 4, 6": [
+   "2026-02-05",
+   "2026-02-06"
+  ],
+  "weekend, actuated": [
+   "2026-01-17",
+   "2026-01-18"
+  ],
+  "weekend, fixed 3, 4, 6": [
+   "2026-01-10",
+   "2026-01-11"
+  ]
+ },
+ "left_out": {
+  "2026-01-05": "counts or signal records missing",
+  "2026-01-06": "counts or signal records missing",
+  "2026-01-07": "counts or signal records missing",
+  "2026-01-08": "counts or signal records missing",
+  "2026-01-09": "counts or signal records missing",
+  "2026-01-12": "signal ran two ways",
+  "2026-01-24": "not an ordinary day",
+  "2026-01-25": "not an ordinary day",
+  "2026-01-26": "not an ordinary day",
+  "2026-01-27": "signal ran two ways",
+  "2026-01-28": "not an ordinary day",
+  "2026-01-29": "signal ran two ways",
+  "2026-01-30": "signal ran two ways",
+  "2026-01-31": "signal ran two ways",
+  "2026-02-01": "within a week after a day that was not ordinary",
+  "2026-02-02": "within a week after a day that was not ordinary",
+  "2026-02-03": "within a week after a day that was not ordinary",
+  "2026-02-04": "within a week after a day that was not ordinary"
+ },
+ "range": [
+  "2026-01-05",
+  "2026-02-06"
+ ],
+ "site_id": "OBC-AG-SA-C015733"
+}

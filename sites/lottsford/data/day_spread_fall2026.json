@@ -1,0 +1,508 @@
+{
+ "note": "Field value of every phase measure on the 46 fall weekdays from 2026-09-08 to 2026-11-13, the two federal holidays (Oct 12, Nov 11) left out. Written 2026-12-12 before any candidate of the search was run. On it the model of record is inside 2 sd on 19 of 30 measures of the confirmation read and the field's own week on 30 of 30.",
+ "days": [
+  "2026-09-08",
+  "2026-09-09",
+  "2026-09-10",
+  "2026-09-11",
+  "2026-09-14",
+  "2026-09-15",
+  "2026-09-16",
+  "2026-09-17",
+  "2026-09-18",
+  "2026-09-21",
+  "2026-09-22",
+  "2026-09-23",
+  "2026-09-24",
+  "2026-09-25",
+  "2026-09-28",
+  "2026-09-29",
+  "2026-09-30",
+  "2026-10-01",
+  "2026-10-02",
+  "2026-10-05",
+  "2026-10-06",
+  "2026-10-07",
+  "2026-10-08",
+  "2026-10-09",
+  "2026-10-13",
+  "2026-10-14",
+  "2026-10-15",
+  "2026-10-16",
+  "2026-10-19",
+  "2026-10-20",
+  "2026-10-21",
+  "2026-10-22",
+  "2026-10-23",
+  "2026-10-26",
+  "2026-10-27",
+  "2026-10-28",
+  "2026-10-29",
+  "2026-10-30",
+  "2026-11-02",
+  "2026-11-03",
+  "2026-11-04",
+  "2026-11-05",
+  "2026-11-09",
+  "2026-11-10",
+  "2026-11-12",
+  "2026-11-13"
+ ],
+ "spread": [
+  {
+   "phase": "eastbound",
+   "measure": "green occupancy",
+   "sd": 2.06756,
+   "mean": 39.595748,
+   "days": 46
+  },
+  {
+   "phase": "eastbound",
+   "measure": "greens at the maximum %",
+   "sd": 2.176813,
+   "mean": 9.480474,
+   "days": 46
+  },
+  {
+   "phase": "eastbound",
+   "measure": "greens occupied throughout %",
+   "sd": 0.301752,
+   "mean": 0.393777,
+   "days": 46
+  },
+  {
+   "phase": "eastbound",
+   "measure": "greens per hour",
+   "sd": 0.903663,
+   "mean": 48.277174,
+   "days": 46
+  },
+  {
+   "phase": "eastbound",
+   "measure": "median green s",
+   "sd": 0.602694,
+   "mean": 16.965526,
+   "days": 46
+  },
+  {
+   "phase": "eastbound",
+   "measure": "occupied seconds of the green, median",
+   "sd": 0.447558,
+   "mean": 6.973628,
+   "days": 46
+  },
+  {
+   "phase": "eastbound",
+   "measure": "split failure %",
+   "sd": 0.413783,
+   "mean": 0.972021,
+   "days": 46
+  },
+  {
+   "phase": "eastbound",
+   "measure": "start of red occupancy",
+   "sd": 1.541067,
+   "mean": 9.763359,
+   "days": 46
+  },
+  {
+   "phase": "eastbound",
+   "measure": "wait of the first in line at the green, s",
+   "sd": 4.67991,
+   "mean": 33.970849,
+   "days": 46
+  },
+  {
+   "phase": "eastbound",
+   "measure": "wait of the first in line when a wait is reported, s",
+   "sd": 3.662649,
+   "mean": 37.733259,
+   "days": 46
+  },
+  {
+   "phase": "northbound left arrow",
+   "measure": "green occupancy",
+   "sd": 1.29213,
+   "mean": 84.128773,
+   "days": 46
+  },
+  {
+   "phase": "northbound left arrow",
+   "measure": "greens at the maximum %",
+   "sd": 2.853123,
+   "mean": 50.515554,
+   "days": 46
+  },
+  {
+   "phase": "northbound left arrow",
+   "measure": "greens occupied throughout %",
+   "sd": 3.243683,
+   "mean": 42.595525,
+   "days": 46
+  },
+  {
+   "phase": "northbound left arrow",
+   "measure": "greens per hour",
+   "sd": 1.257598,
+   "mean": 35.470109,
+   "days": 46
+  },
+  {
+   "phase": "northbound left arrow",
+   "measure": "median green s",
+   "sd": 0.246654,
+   "mean": 9.584252,
+   "days": 46
+  },
+  {
+   "phase": "northbound left arrow",
+   "measure": "occupied seconds of the green, median",
+   "sd": 0.282658,
+   "mean": 7.886798,
+   "days": 46
+  },
+  {
+   "phase": "northbound left arrow",
+   "measure": "served in % of cycles",
+   "sd": 3.338773,
+   "mean": 73.321191,
+   "days": 46
+  },
+  {
+   "phase": "northbound left arrow",
+   "measure": "split failure %",
+   "sd": 2.318169,
+   "mean": 16.58348,
+   "days": 46
+  },
+  {
+   "phase": "northbound left arrow",
+   "measure": "start of red occupancy",
+   "sd": 2.698373,
+   "mean": 28.061567,
+   "days": 46
+  },
+  {
+   "phase": "northbound left arrow",
+   "measure": "wait of the first in line at the green, s",
+   "sd": 1.145934,
+   "mean": 29.462461,
+   "days": 46
+  },
+  {
+   "phase": "northbound left arrow",
+   "measure": "wait of the first in line when a wait is reported, s",
+   "sd": 1.093665,
+   "mean": 34.145005,
+   "days": 46
+  },
+  {
+   "phase": "northbound through",
+   "measure": "green occupancy",
+   "sd": 1.285536,
+   "mean": 53.032376,
+   "days": 46
+  },
+  {
+   "phase": "northbound through",
+   "measure": "greens at the maximum %",
+   "sd": 1.461001,
+   "mean": 11.356888,
+   "days": 46
+  },
+  {
+   "phase": "northbound through",
+   "measure": "greens occupied throughout %",
+   "sd": 0.681104,
+   "mean": 2.347319,
+   "days": 46
+  },
+  {
+   "phase": "northbound through",
+   "measure": "greens per hour",
+   "sd": 0.796231,
+   "mean": 42.53125,
+   "days": 46
+  },
+  {
+   "phase": "northbound through",
+   "measure": "median green s",
+   "sd": 0.569282,
+   "mean": 18.753483,
+   "days": 46
+  },
+  {
+   "phase": "northbound through",
+   "measure": "occupied seconds of the green, median",
+   "sd": 0.316609,
+   "mean": 9.124041,
+   "days": 46
+  },
+  {
+   "phase": "northbound through",
+   "measure": "served in % of cycles",
+   "sd": 2.29184,
+   "mean": 87.915064,
+   "days": 46
+  },
+  {
+   "phase": "northbound through",
+   "measure": "split failure %",
+   "sd": 0.608498,
+   "mean": 2.444192,
+   "days": 46
+  },
+  {
+   "phase": "northbound through",
+   "measure": "start of red occupancy",
+   "sd": 1.456634,
+   "mean": 21.544874,
+   "days": 46
+  },
+  {
+   "phase": "northbound through",
+   "measure": "wait of the first in line at the green, s",
+   "sd": 1.185596,
+   "mean": 32.234268,
+   "days": 46
+  },
+  {
+   "phase": "northbound through",
+   "measure": "wait of the first in line when a wait is reported, s",
+   "sd": 1.136739,
+   "mean": 36.049539,
+   "days": 46
+  },
+  {
+   "phase": "southbound left arrow",
+   "measure": "green occupancy",
+   "sd": 1.307825,
+   "mean": 70.085307,
+   "days": 46
+  },
+  {
+   "phase": "southbound left arrow",
+   "measure": "greens at the maximum %",
+   "sd": 3.451663,
+   "mean": 44.628501,
+   "days": 46
+  },
+  {
+   "phase": "southbound left arrow",
+   "measure": "greens occupied throughout %",
+   "sd": 1.97276,
+   "mean": 13.53232,
+   "days": 46
+  },
+  {
+   "phase": "southbound left arrow",
+   "measure": "greens per hour",
+   "sd": 0.909773,
+   "mean": 23.399457,
+   "days": 46
+  },
+  {
+   "phase": "southbound left arrow",
+   "measure": "median green s",
+   "sd": 0.296888,
+   "mean": 9.062618,
+   "days": 46
+  },
+  {
+   "phase": "southbound left arrow",
+   "measure": "occupied seconds of the green, median",
+   "sd": 0.238158,
+   "mean": 6.073713,
+   "days": 46
+  },
+  {
+   "phase": "southbound left arrow",
+   "measure": "served in % of cycles",
+   "sd": 2.481234,
+   "mean": 48.392002,
+   "days": 46
+  },
+  {
+   "phase": "southbound left arrow",
+   "measure": "split failure %",
+   "sd": 0.988036,
+   "mean": 4.123979,
+   "days": 46
+  },
+  {
+   "phase": "southbound left arrow",
+   "measure": "start of red occupancy",
+   "sd": 1.405856,
+   "mean": 12.203512,
+   "days": 46
+  },
+  {
+   "phase": "southbound left arrow",
+   "measure": "wait of the first in line at the green, s",
+   "sd": 0.932299,
+   "mean": 29.766449,
+   "days": 46
+  },
+  {
+   "phase": "southbound left arrow",
+   "measure": "wait of the first in line when a wait is reported, s",
+   "sd": 0.80903,
+   "mean": 31.642574,
+   "days": 46
+  },
+  {
+   "phase": "southbound through",
+   "measure": "green occupancy",
+   "sd": 1.236866,
+   "mean": 66.099877,
+   "days": 46
+  },
+  {
+   "phase": "southbound through",
+   "measure": "greens at the maximum %",
+   "sd": 1.698833,
+   "mean": 9.574406,
+   "days": 46
+  },
+  {
+   "phase": "southbound through",
+   "measure": "greens occupied throughout %",
+   "sd": 0.870365,
+   "mean": 2.517708,
+   "days": 46
+  },
+  {
+   "phase": "southbound through",
+   "measure": "greens per hour",
+   "sd": 0.678579,
+   "mean": 41.67663,
+   "days": 46
+  },
+  {
+   "phase": "southbound through",
+   "measure": "median green s",
+   "sd": 0.57717,
+   "mean": 16.232277,
+   "days": 46
+  },
+  {
+   "phase": "southbound through",
+   "measure": "occupied seconds of the green, median",
+   "sd": 0.407919,
+   "mean": 10.602548,
+   "days": 46
+  },
+  {
+   "phase": "southbound through",
+   "measure": "served in % of cycles",
+   "sd": 1.912464,
+   "mean": 86.162617,
+   "days": 46
+  },
+  {
+   "phase": "southbound through",
+   "measure": "split failure %",
+   "sd": 1.151249,
+   "mean": 5.287277,
+   "days": 46
+  },
+  {
+   "phase": "southbound through",
+   "measure": "start of red occupancy",
+   "sd": 1.536509,
+   "mean": 29.112497,
+   "days": 46
+  },
+  {
+   "phase": "southbound through",
+   "measure": "wait of the first in line at the green, s",
+   "sd": 1.179729,
+   "mean": 36.358363,
+   "days": 46
+  },
+  {
+   "phase": "southbound through",
+   "measure": "wait of the first in line when a wait is reported, s",
+   "sd": 1.193332,
+   "mean": 37.985548,
+   "days": 46
+  },
+  {
+   "phase": "westbound",
+   "measure": "green occupancy",
+   "sd": 1.750612,
+   "mean": 52.194768,
+   "days": 46
+  },
+  {
+   "phase": "westbound",
+   "measure": "greens at the maximum %",
+   "sd": 3.686657,
+   "mean": 13.731258,
+   "days": 46
+  },
+  {
+   "phase": "westbound",
+   "measure": "greens occupied throughout %",
+   "sd": 0.295039,
+   "mean": 0.417013,
+   "days": 46
+  },
+  {
+   "phase": "westbound",
+   "measure": "greens per hour",
+   "sd": 0.930062,
+   "mean": 48.248641,
+   "days": 46
+  },
+  {
+   "phase": "westbound",
+   "measure": "median green s",
+   "sd": 0.458192,
+   "mean": 12.447781,
+   "days": 46
+  },
+  {
+   "phase": "westbound",
+   "measure": "occupied seconds of the green, median",
+   "sd": 0.300135,
+   "mean": 7.413199,
+   "days": 46
+  },
+  {
+   "phase": "westbound",
+   "measure": "served in % of cycles",
+   "sd": 0.187908,
+   "mean": 99.726754,
+   "days": 46
+  },
+  {
+   "phase": "westbound",
+   "measure": "split failure %",
+   "sd": 0.330846,
+   "mean": 0.616604,
+   "days": 46
+  },
+  {
+   "phase": "westbound",
+   "measure": "start of red occupancy",
+   "sd": 0.892048,
+   "mean": 14.544548,
+   "days": 46
+  },
+  {
+   "phase": "westbound",
+   "measure": "wait of the first in line at the green, s",
+   "sd": 1.271026,
+   "mean": 14.635233,
+   "days": 46
+  },
+  {
+   "phase": "westbound",
+   "measure": "wait of the first in line when a wait is reported, s",
+   "sd": 1.441879,
+   "mean": 27.105067,
+   "days": 46
+  }
+ ]
+}

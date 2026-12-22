@@ -1,0 +1,799 @@
+{
+ "net": "C:\\Users\\Oscar\\Desktop\\Code\\SumoTwin\\lottsford-sumo-twin\\net\\lottsford.net.xml",
+ "main_junction": {
+  "id": "cluster_3809458395_3809458396_3809458397_3809458398_#8more",
+  "type": "traffic_light",
+  "xy": [
+   420.6,
+   708.5
+  ],
+  "distance_to_zone_centre_m": 1.9,
+  "n_incoming": 4
+ },
+ "joined": true,
+ "other_tls_within_60m": [],
+ "other_nodes_within_45m": [],
+ "tls_ids": [
+  "cluster_3809458395_3809458396_3809458397_3809458398_#8more"
+ ],
+ "incoming": {
+  "N": [
+   {
+    "edge": "1029214256#0",
+    "name": "Lottsford Road",
+    "type": "highway.tertiary",
+    "length_m": 72.4,
+    "lanes": [
+     {
+      "id": "1029214256#0_0",
+      "index": 0,
+      "length_m": 72.4,
+      "speed_mps": 17.88,
+      "width_m": 2.0,
+      "allows_passenger": false,
+      "allows_pedestrian": true
+     },
+     {
+      "id": "1029214256#0_1",
+      "index": 1,
+      "length_m": 72.4,
+      "speed_mps": 17.88,
+      "width_m": 3.2,
+      "allows_passenger": true,
+      "allows_pedestrian": false
+     },
+     {
+      "id": "1029214256#0_2",
+      "index": 2,
+      "length_m": 72.4,
+      "speed_mps": 17.88,
+      "width_m": 3.2,
+      "allows_passenger": true,
+      "allows_pedestrian": false
+     },
+     {
+      "id": "1029214256#0_3",
+      "index": 3,
+      "length_m": 72.4,
+      "speed_mps": 17.88,
+      "width_m": 3.2,
+      "allows_passenger": true,
+      "allows_pedestrian": false
+     },
+     {
+      "id": "1029214256#0_4",
+      "index": 4,
+      "length_m": 72.4,
+      "speed_mps": 17.88,
+      "width_m": 3.2,
+      "allows_passenger": true,
+      "allows_pedestrian": false
+     }
+    ],
+    "vehicle_lane_count": 4,
+    "bearing_deg": 201.1,
+    "lane_end_to_zone_stop_bar_m": 7.8,
+    "is_vehicle_edge": true
+   }
+  ],
+  "W": [
+   {
+    "edge": "1039310126#1",
+    "name": "Medical Center Drive",
+    "type": "highway.secondary",
+    "length_m": 163.4,
+    "lanes": [
+     {
+      "id": "1039310126#1_0",
+      "index": 0,
+      "length_m": 163.4,
+      "speed_mps": 15.65,
+      "width_m": 2.0,
+      "allows_passenger": false,
+      "allows_pedestrian": true
+     },
+     {
+      "id": "1039310126#1_1",
+      "index": 1,
+      "length_m": 163.4,
+      "speed_mps": 15.65,
+      "width_m": 3.2,
+      "allows_passenger": true,
+      "allows_pedestrian": false
+     },
+     {
+      "id": "1039310126#1_2",
+      "index": 2,
+      "length_m": 163.4,
+      "speed_mps": 15.65,
+      "width_m": 3.2,
+      "allows_passenger": true,
+      "allows_pedestrian": false
+     },
+     {
+      "id": "1039310126#1_3",
+      "index": 3,
+      "length_m": 163.4,
+      "speed_mps": 15.65,
+      "width_m": 3.2,
+      "allows_passenger": true,
+      "allows_pedestrian": false
+     },
+     {
+      "id": "1039310126#1_4",
+      "index": 4,
+      "length_m": 163.4,
+      "speed_mps": 15.65,
+      "width_m": 3.2,
+      "allows_passenger": true,
+      "allows_pedestrian": false
+     }
+    ],
+    "vehicle_lane_count": 4,
+    "bearing_deg": 109.5,
+    "lane_end_to_zone_stop_bar_m": 5.6,
+    "is_vehicle_edge": true
+   }
+  ],
+  "S": [
+   {
+    "edge": "1442266056#0",
+    "name": "Lottsford Road",
+    "type": "highway.tertiary",
+    "length_m": 55.7,
+    "lanes": [
+     {
+      "id": "1442266056#0_0",
+      "index": 0,
+      "length_m": 55.7,
+      "speed_mps": 17.88,
+      "width_m": 2.0,
+      "allows_passenger": false,
+      "allows_pedestrian": true
+     },
+     {
+      "id": "1442266056#0_1",
+      "index": 1,
+      "length_m": 55.7,
+      "speed_mps": 17.88,
+      "width_m": 3.2,
+      "allows_passenger": true,
+      "allows_pedestrian": false
+     },
+     {
+      "id": "1442266056#0_2",
+      "index": 2,
+      "length_m": 55.7,
+      "speed_mps": 17.88,
+      "width_m": 3.2,
+      "allows_passenger": true,
+      "allows_pedestrian": false
+     },
+     {
+      "id": "1442266056#0_3",
+      "index": 3,
+      "length_m": 55.7,
+      "speed_mps": 17.88,
+      "width_m": 3.2,
+      "allows_passenger": true,
+      "allows_pedestrian": false
+     },
+     {
+      "id": "1442266056#0_4",
+      "index": 4,
+      "length_m": 55.7,
+      "speed_mps": 17.88,
+      "width_m": 3.2,
+      "allows_passenger": true,
+      "allows_pedestrian": false
+     }
+    ],
+    "vehicle_lane_count": 4,
+    "bearing_deg": 14.6,
+    "lane_end_to_zone_stop_bar_m": 6.4,
+    "is_vehicle_edge": true
+   }
+  ],
+  "E": [
+   {
+    "edge": "468896135",
+    "name": "Medical Center Drive",
+    "type": "highway.secondary",
+    "length_m": 90.0,
+    "lanes": [
+     {
+      "id": "468896135_0",
+      "index": 0,
+      "length_m": 90.0,
+      "speed_mps": 15.65,
+      "width_m": 2.0,
+      "allows_passenger": false,
+      "allows_pedestrian": true
+     },
+     {
+      "id": "468896135_1",
+      "index": 1,
+      "length_m": 90.0,
+      "speed_mps": 15.65,
+      "width_m": 3.2,
+      "allows_passenger": true,
+      "allows_pedestrian": false
+     },
+     {
+      "id": "468896135_2",
+      "index": 2,
+      "length_m": 90.0,
+      "speed_mps": 15.65,
+      "width_m": 3.2,
+      "allows_passenger": true,
+      "allows_pedestrian": false
+     },
+     {
+      "id": "468896135_3",
+      "index": 3,
+      "length_m": 90.0,
+      "speed_mps": 15.65,
+      "width_m": 3.2,
+      "allows_passenger": true,
+      "allows_pedestrian": false
+     },
+     {
+      "id": "468896135_4",
+      "index": 4,
+      "length_m": 90.0,
+      "speed_mps": 15.65,
+      "width_m": 3.2,
+      "allows_passenger": true,
+      "allows_pedestrian": false
+     }
+    ],
+    "vehicle_lane_count": 4,
+    "bearing_deg": 288.5,
+    "lane_end_to_zone_stop_bar_m": 2.1,
+    "is_vehicle_edge": true
+   }
+  ]
+ },
+ "outgoing": {
+  "W": [
+   {
+    "edge": "468896139#1",
+    "name": "Medical Center Drive",
+    "vehicle_lane_count": 3,
+    "length_m": 163.0
+   }
+  ],
+  "E": [
+   {
+    "edge": "468896140#1",
+    "name": "Medical Center Drive",
+    "vehicle_lane_count": 3,
+    "length_m": 246.0
+   }
+  ],
+  "N": [
+   {
+    "edge": "695890295#1",
+    "name": "Lottsford Road",
+    "vehicle_lane_count": 3,
+    "length_m": 75.6
+   }
+  ],
+  "S": [
+   {
+    "edge": "695890297#1",
+    "name": "Lottsford Road",
+    "vehicle_lane_count": 3,
+    "length_m": 60.8
+   }
+  ]
+ },
+ "connections": [
+  {
+   "from_edge": "1029214256#0",
+   "from_lane": 1,
+   "to_edge": "468896139#1",
+   "to_lane": 1,
+   "direction": "r",
+   "tls": "cluster_3809458395_3809458396_3809458397_3809458398_#8more",
+   "link_index": 0,
+   "movement": "NW"
+  },
+  {
+   "from_edge": "1029214256#0",
+   "from_lane": 2,
+   "to_edge": "468896139#1",
+   "to_lane": 2,
+   "direction": "r",
+   "tls": "cluster_3809458395_3809458396_3809458397_3809458398_#8more",
+   "link_index": 1,
+   "movement": "NW"
+  },
+  {
+   "from_edge": "1029214256#0",
+   "from_lane": 2,
+   "to_edge": "695890297#1",
+   "to_lane": 2,
+   "direction": "s",
+   "tls": "cluster_3809458395_3809458396_3809458397_3809458398_#8more",
+   "link_index": 2,
+   "movement": "NS"
+  },
+  {
+   "from_edge": "1029214256#0",
+   "from_lane": 3,
+   "to_edge": "695890297#1",
+   "to_lane": 3,
+   "direction": "s",
+   "tls": "cluster_3809458395_3809458396_3809458397_3809458398_#8more",
+   "link_index": 3,
+   "movement": "NS"
+  },
+  {
+   "from_edge": "1029214256#0",
+   "from_lane": 4,
+   "to_edge": "468896140#1",
+   "to_lane": 3,
+   "direction": "l",
+   "tls": "cluster_3809458395_3809458396_3809458397_3809458398_#8more",
+   "link_index": 4,
+   "movement": "NE"
+  },
+  {
+   "from_edge": "1029214256#0",
+   "from_lane": 4,
+   "to_edge": "695890295#1",
+   "to_lane": 3,
+   "direction": "t",
+   "tls": "cluster_3809458395_3809458396_3809458397_3809458398_#8more",
+   "link_index": 5,
+   "movement": "NN"
+  },
+  {
+   "from_edge": "1039310126#1",
+   "from_lane": 1,
+   "to_edge": "695890297#1",
+   "to_lane": 1,
+   "direction": "r",
+   "tls": "cluster_3809458395_3809458396_3809458397_3809458398_#8more",
+   "link_index": 19,
+   "movement": "WS"
+  },
+  {
+   "from_edge": "1039310126#1",
+   "from_lane": 1,
+   "to_edge": "468896140#1",
+   "to_lane": 1,
+   "direction": "s",
+   "tls": "cluster_3809458395_3809458396_3809458397_3809458398_#8more",
+   "link_index": 20,
+   "movement": "WE"
+  },
+  {
+   "from_edge": "1039310126#1",
+   "from_lane": 2,
+   "to_edge": "468896140#1",
+   "to_lane": 2,
+   "direction": "s",
+   "tls": "cluster_3809458395_3809458396_3809458397_3809458398_#8more",
+   "link_index": 21,
+   "movement": "WE"
+  },
+  {
+   "from_edge": "1039310126#1",
+   "from_lane": 3,
+   "to_edge": "468896140#1",
+   "to_lane": 3,
+   "direction": "s",
+   "tls": "cluster_3809458395_3809458396_3809458397_3809458398_#8more",
+   "link_index": 22,
+   "movement": "WE"
+  },
+  {
+   "from_edge": "1039310126#1",
+   "from_lane": 3,
+   "to_edge": "695890295#1",
+   "to_lane": 2,
+   "direction": "l",
+   "tls": "cluster_3809458395_3809458396_3809458397_3809458398_#8more",
+   "link_index": 23,
+   "movement": "WN"
+  },
+  {
+   "from_edge": "1039310126#1",
+   "from_lane": 4,
+   "to_edge": "695890295#1",
+   "to_lane": 3,
+   "direction": "l",
+   "tls": "cluster_3809458395_3809458396_3809458397_3809458398_#8more",
+   "link_index": 24,
+   "movement": "WN"
+  },
+  {
+   "from_edge": "1039310126#1",
+   "from_lane": 4,
+   "to_edge": "468896139#1",
+   "to_lane": 3,
+   "direction": "t",
+   "tls": "cluster_3809458395_3809458396_3809458397_3809458398_#8more",
+   "link_index": 25,
+   "movement": "WW"
+  },
+  {
+   "from_edge": "1442266056#0",
+   "from_lane": 1,
+   "to_edge": "468896140#1",
+   "to_lane": 1,
+   "direction": "r",
+   "tls": "cluster_3809458395_3809458396_3809458397_3809458398_#8more",
+   "link_index": 13,
+   "movement": "SE"
+  },
+  {
+   "from_edge": "1442266056#0",
+   "from_lane": 1,
+   "to_edge": "695890295#1",
+   "to_lane": 1,
+   "direction": "s",
+   "tls": "cluster_3809458395_3809458396_3809458397_3809458398_#8more",
+   "link_index": 14,
+   "movement": "SN"
+  },
+  {
+   "from_edge": "1442266056#0",
+   "from_lane": 2,
+   "to_edge": "695890295#1",
+   "to_lane": 2,
+   "direction": "s",
+   "tls": "cluster_3809458395_3809458396_3809458397_3809458398_#8more",
+   "link_index": 15,
+   "movement": "SN"
+  },
+  {
+   "from_edge": "1442266056#0",
+   "from_lane": 3,
+   "to_edge": "695890295#1",
+   "to_lane": 3,
+   "direction": "s",
+   "tls": "cluster_3809458395_3809458396_3809458397_3809458398_#8more",
+   "link_index": 16,
+   "movement": "SN"
+  },
+  {
+   "from_edge": "1442266056#0",
+   "from_lane": 4,
+   "to_edge": "468896139#1",
+   "to_lane": 3,
+   "direction": "l",
+   "tls": "cluster_3809458395_3809458396_3809458397_3809458398_#8more",
+   "link_index": 17,
+   "movement": "SW"
+  },
+  {
+   "from_edge": "1442266056#0",
+   "from_lane": 4,
+   "to_edge": "695890297#1",
+   "to_lane": 3,
+   "direction": "t",
+   "tls": "cluster_3809458395_3809458396_3809458397_3809458398_#8more",
+   "link_index": 18,
+   "movement": "SS"
+  },
+  {
+   "from_edge": "468896135",
+   "from_lane": 1,
+   "to_edge": "695890295#1",
+   "to_lane": 1,
+   "direction": "r",
+   "tls": "cluster_3809458395_3809458396_3809458397_3809458398_#8more",
+   "link_index": 6,
+   "movement": "EN"
+  },
+  {
+   "from_edge": "468896135",
+   "from_lane": 1,
+   "to_edge": "468896139#1",
+   "to_lane": 1,
+   "direction": "s",
+   "tls": "cluster_3809458395_3809458396_3809458397_3809458398_#8more",
+   "link_index": 7,
+   "movement": "EW"
+  },
+  {
+   "from_edge": "468896135",
+   "from_lane": 2,
+   "to_edge": "468896139#1",
+   "to_lane": 2,
+   "direction": "s",
+   "tls": "cluster_3809458395_3809458396_3809458397_3809458398_#8more",
+   "link_index": 8,
+   "movement": "EW"
+  },
+  {
+   "from_edge": "468896135",
+   "from_lane": 3,
+   "to_edge": "468896139#1",
+   "to_lane": 3,
+   "direction": "s",
+   "tls": "cluster_3809458395_3809458396_3809458397_3809458398_#8more",
+   "link_index": 9,
+   "movement": "EW"
+  },
+  {
+   "from_edge": "468896135",
+   "from_lane": 3,
+   "to_edge": "695890297#1",
+   "to_lane": 2,
+   "direction": "l",
+   "tls": "cluster_3809458395_3809458396_3809458397_3809458398_#8more",
+   "link_index": 10,
+   "movement": "ES"
+  },
+  {
+   "from_edge": "468896135",
+   "from_lane": 4,
+   "to_edge": "695890297#1",
+   "to_lane": 3,
+   "direction": "l",
+   "tls": "cluster_3809458395_3809458396_3809458397_3809458398_#8more",
+   "link_index": 11,
+   "movement": "ES"
+  },
+  {
+   "from_edge": "468896135",
+   "from_lane": 4,
+   "to_edge": "468896140#1",
+   "to_lane": 3,
+   "direction": "t",
+   "tls": "cluster_3809458395_3809458396_3809458397_3809458398_#8more",
+   "link_index": 12,
+   "movement": "EE"
+  }
+ ],
+ "movement_coverage": {
+  "NE": {
+   "connected": true,
+   "n_connections": 1,
+   "from_lanes": [
+    [
+     "1029214256#0",
+     4
+    ]
+   ],
+   "turn": "left"
+  },
+  "NS": {
+   "connected": true,
+   "n_connections": 2,
+   "from_lanes": [
+    [
+     "1029214256#0",
+     2
+    ],
+    [
+     "1029214256#0",
+     3
+    ]
+   ],
+   "turn": "through"
+  },
+  "NW": {
+   "connected": true,
+   "n_connections": 2,
+   "from_lanes": [
+    [
+     "1029214256#0",
+     1
+    ],
+    [
+     "1029214256#0",
+     2
+    ]
+   ],
+   "turn": "right"
+  },
+  "EN": {
+   "connected": true,
+   "n_connections": 1,
+   "from_lanes": [
+    [
+     "468896135",
+     1
+    ]
+   ],
+   "turn": "right"
+  },
+  "ES": {
+   "connected": true,
+   "n_connections": 2,
+   "from_lanes": [
+    [
+     "468896135",
+     3
+    ],
+    [
+     "468896135",
+     4
+    ]
+   ],
+   "turn": "left"
+  },
+  "EW": {
+   "connected": true,
+   "n_connections": 3,
+   "from_lanes": [
+    [
+     "468896135",
+     1
+    ],
+    [
+     "468896135",
+     2
+    ],
+    [
+     "468896135",
+     3
+    ]
+   ],
+   "turn": "through"
+  },
+  "SN": {
+   "connected": true,
+   "n_connections": 3,
+   "from_lanes": [
+    [
+     "1442266056#0",
+     1
+    ],
+    [
+     "1442266056#0",
+     2
+    ],
+    [
+     "1442266056#0",
+     3
+    ]
+   ],
+   "turn": "through"
+  },
+  "SE": {
+   "connected": true,
+   "n_connections": 1,
+   "from_lanes": [
+    [
+     "1442266056#0",
+     1
+    ]
+   ],
+   "turn": "right"
+  },
+  "SW": {
+   "connected": true,
+   "n_connections": 1,
+   "from_lanes": [
+    [
+     "1442266056#0",
+     4
+    ]
+   ],
+   "turn": "left"
+  },
+  "WN": {
+   "connected": true,
+   "n_connections": 2,
+   "from_lanes": [
+    [
+     "1039310126#1",
+     3
+    ],
+    [
+     "1039310126#1",
+     4
+    ]
+   ],
+   "turn": "left"
+  },
+  "WE": {
+   "connected": true,
+   "n_connections": 3,
+   "from_lanes": [
+    [
+     "1039310126#1",
+     1
+    ],
+    [
+     "1039310126#1",
+     2
+    ],
+    [
+     "1039310126#1",
+     3
+    ]
+   ],
+   "turn": "through"
+  },
+  "WS": {
+   "connected": true,
+   "n_connections": 1,
+   "from_lanes": [
+    [
+     "1039310126#1",
+     1
+    ]
+   ],
+   "turn": "right"
+  },
+  "NN": {
+   "connected": true,
+   "n_connections": 1,
+   "from_lanes": [
+    [
+     "1029214256#0",
+     4
+    ]
+   ],
+   "turn": "uturn"
+  },
+  "EE": {
+   "connected": true,
+   "n_connections": 1,
+   "from_lanes": [
+    [
+     "468896135",
+     4
+    ]
+   ],
+   "turn": "uturn"
+  },
+  "SS": {
+   "connected": true,
+   "n_connections": 1,
+   "from_lanes": [
+    [
+     "1442266056#0",
+     4
+    ]
+   ],
+   "turn": "uturn"
+  },
+  "WW": {
+   "connected": true,
+   "n_connections": 1,
+   "from_lanes": [
+    [
+     "1039310126#1",
+     4
+    ]
+   ],
+   "turn": "uturn"
+  }
+ },
+ "crossings": [
+  {
+   "id": ":cluster_3809458395_3809458396_3809458397_3809458398_#8more_c0",
+   "length_m": 28.5,
+   "lanes": 1
+  },
+  {
+   "id": ":cluster_3809458395_3809458396_3809458397_3809458398_#8more_c1",
+   "length_m": 27.5,
+   "lanes": 1
+  },
+  {
+   "id": ":cluster_3809458395_3809458396_3809458397_3809458398_#8more_c2",
+   "length_m": 28.8,
+   "lanes": 1
+  },
+  {
+   "id": ":cluster_3809458395_3809458396_3809458397_3809458398_#8more_c3",
+   "length_m": 28.2,
+   "lanes": 1
+  }
+ ],
+ "expected_lanes_from_zones": {
+  "EB": 4,
+  "NB": 4,
+  "WB": 4,
+  "SB": 4
+ }
+}

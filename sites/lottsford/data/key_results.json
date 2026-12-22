@@ -1,0 +1,543 @@
+{
+ "about": "The key results of Lottsford Rd & Medical Center Dr. `sets`: the days, the seeds and the change to the model of every set of runs. `results`: which test of `twin/results.py` each result is and which sets it reads. `expected`: the numbers the results came to in December 2026. `python -m twin reproduce <result>` builds the views, makes the runs, works the numbers out again and holds them against `expected`. Another intersection has a file of its own in this layout.",
+ "site": "Lottsford Rd & Medical Center Dr",
+ "yardstick": "data/day_spread_fall2026.json",
+ "sd_floor": {},
+ "margins": "data/final_read_margins.json",
+ "signal_measures": [
+  "median green s",
+  "served in % of cycles"
+ ],
+ "response_measures": [
+  "green occupancy",
+  "start of red occupancy",
+  "split failure %",
+  "greens occupied throughout %",
+  "occupied seconds of the green, median",
+  "served in % of cycles"
+ ],
+ "moved_by": 2,
+ "sets": {
+  "new_days": {
+   "what": "ten weekdays the model was never tuned on, signal as it is",
+   "view": [
+    "2026-11-30",
+    "2026-12-11"
+   ],
+   "days": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11"
+   ],
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+   ],
+   "tables": [
+    "measures"
+   ]
+  },
+  "fixed_times": {
+   "what": "July 13 to 24, when the signal ran fixed green times: the model with the pedestrian interval in every cycle on the four main phases",
+   "view": [
+    "2026-07-13",
+    "2026-07-24"
+   ],
+   "days": [
+    "2026-07-13",
+    "2026-07-14",
+    "2026-07-15",
+    "2026-07-16",
+    "2026-07-17",
+    "2026-07-18",
+    "2026-07-19",
+    "2026-07-20",
+    "2026-07-21",
+    "2026-07-22",
+    "2026-07-23",
+    "2026-07-24"
+   ],
+   "seeds": [
+    42,
+    43,
+    44
+   ],
+   "change": {
+    "ring": {
+     "ped_service": {
+      "recall": [
+       "1",
+       "2",
+       "4",
+       "8"
+      ],
+      "time": {
+       "1": 30,
+       "8": 34
+      }
+     }
+    }
+   },
+   "positions": true,
+   "cut_s": 28800,
+   "measure_days": [
+    "2026-07-17",
+    "2026-07-20",
+    "2026-07-21",
+    "2026-07-22",
+    "2026-07-23",
+    "2026-07-24"
+   ],
+   "tables": [
+    "measures",
+    "near_misses"
+   ]
+  },
+  "normal_august": {
+   "what": "August 10 to 13, signal back to normal, the comparison period of the July test",
+   "view": [
+    "2026-08-10",
+    "2026-08-13"
+   ],
+   "days": [
+    "2026-08-10",
+    "2026-08-11",
+    "2026-08-12",
+    "2026-08-13"
+   ],
+   "seeds": [
+    42,
+    43,
+    44
+   ],
+   "tables": [
+    "measures"
+   ]
+  },
+  "spring": {
+   "what": "ten spring weekdays and one weekend inside the near miss window, signal as it is, positions saved",
+   "view": [
+    "2026-05-04",
+    "2026-06-12"
+   ],
+   "days": [
+    "2026-05-04",
+    "2026-05-05",
+    "2026-05-06",
+    "2026-05-07",
+    "2026-05-08",
+    "2026-06-06",
+    "2026-06-07",
+    "2026-06-08",
+    "2026-06-09",
+    "2026-06-10",
+    "2026-06-11",
+    "2026-06-12"
+   ],
+   "seeds": [
+    42,
+    43,
+    44
+   ],
+   "positions": true,
+   "cut_s": 32400,
+   "tables": [
+    "near_misses",
+    "red_entries"
+   ]
+  },
+  "spring_option_1": {
+   "what": "the same ten weekdays with option 1: northbound left arrow up to 15 s",
+   "view": [
+    "2026-05-04",
+    "2026-06-12"
+   ],
+   "days": [
+    "2026-05-04",
+    "2026-05-05",
+    "2026-05-06",
+    "2026-05-07",
+    "2026-05-08",
+    "2026-06-08",
+    "2026-06-09",
+    "2026-06-10",
+    "2026-06-11",
+    "2026-06-12"
+   ],
+   "seeds": [
+    42,
+    43,
+    44
+   ],
+   "change": {
+    "ring": {
+     "max": {
+      "3": 15
+     }
+    }
+   },
+   "positions": true,
+   "tables": [
+    "near_misses",
+    "red_entries"
+   ]
+  },
+  "spring_option_2": {
+   "what": "the same ten weekdays with option 2: northbound left on its arrow only, arrow up to 20 s. June 9 to 12 have one run each, as in the talk",
+   "view": [
+    "2026-05-04",
+    "2026-06-12"
+   ],
+   "days": [
+    "2026-05-04",
+    "2026-05-05",
+    "2026-05-06",
+    "2026-05-07",
+    "2026-05-08",
+    "2026-06-08",
+    "2026-06-09",
+    "2026-06-10",
+    "2026-06-11",
+    "2026-06-12"
+   ],
+   "seeds": [
+    42,
+    43,
+    44
+   ],
+   "seeds_of_day": {
+    "2026-06-09": [
+     42
+    ],
+    "2026-06-10": [
+     42
+    ],
+    "2026-06-11": [
+     42
+    ],
+    "2026-06-12": [
+     42
+    ]
+   },
+   "change": {
+    "ring": {
+     "protected_only": [
+      "3"
+     ],
+     "left_delay": {
+      "3": 0,
+      "7": 10
+     },
+     "max": {
+      "3": 20
+     }
+    }
+   },
+   "positions": true,
+   "tables": [
+    "near_misses",
+    "red_entries"
+   ]
+  },
+  "january": {
+   "what": "January 12 to 16, the week kept aside for red light running, with the pedestrian call rate measured in January",
+   "view": [
+    "2026-01-12",
+    "2026-01-16"
+   ],
+   "days": [
+    "2026-01-12",
+    "2026-01-13",
+    "2026-01-14",
+    "2026-01-15",
+    "2026-01-16"
+   ],
+   "seeds": [
+    42,
+    43,
+    44
+   ],
+   "change": {
+    "ring": {
+     "ped_service": {
+      "per_crossing": {
+       "W": 0.33,
+       "E": 0.12
+      }
+     }
+    }
+   },
+   "tables": [
+    "red_entries"
+   ],
+   "field_red_entries": true
+  },
+  "october": {
+   "what": "eight October weekdays, signal as it is, one record per vehicle kept for delay",
+   "view": [
+    "2026-10-05",
+    "2026-10-23"
+   ],
+   "days": [
+    "2026-10-05",
+    "2026-10-06",
+    "2026-10-07",
+    "2026-10-08",
+    "2026-10-20",
+    "2026-10-21",
+    "2026-10-22",
+    "2026-10-23"
+   ],
+   "seeds": [
+    42,
+    43,
+    44
+   ],
+   "trips": true,
+   "tables": [
+    "what_if"
+   ]
+  },
+  "october_option_1": {
+   "what": "the same October days with option 1",
+   "view": [
+    "2026-10-05",
+    "2026-10-23"
+   ],
+   "days": [
+    "2026-10-05",
+    "2026-10-06",
+    "2026-10-07",
+    "2026-10-08",
+    "2026-10-20",
+    "2026-10-21",
+    "2026-10-22",
+    "2026-10-23"
+   ],
+   "seeds": [
+    42,
+    43,
+    44
+   ],
+   "change": {
+    "ring": {
+     "max": {
+      "3": 15
+     }
+    }
+   },
+   "trips": true,
+   "tables": [
+    "what_if"
+   ]
+  },
+  "october_option_2": {
+   "what": "the same October days with option 2",
+   "view": [
+    "2026-10-05",
+    "2026-10-23"
+   ],
+   "days": [
+    "2026-10-05",
+    "2026-10-06",
+    "2026-10-07",
+    "2026-10-08",
+    "2026-10-20",
+    "2026-10-21",
+    "2026-10-22",
+    "2026-10-23"
+   ],
+   "seeds": [
+    42,
+    43,
+    44
+   ],
+   "change": {
+    "ring": {
+     "protected_only": [
+      "3"
+     ],
+     "left_delay": {
+      "3": 0,
+      "7": 10
+     },
+     "max": {
+      "3": 20
+     }
+    }
+   },
+   "trips": true,
+   "tables": [
+    "what_if"
+   ]
+  }
+ },
+ "results": {
+  "new_days": {
+   "test": "match",
+   "question": "1. Can the model reproduce the signal and the traffic on days it was never tuned on?",
+   "set": "new_days"
+  },
+  "signal_change": {
+   "test": "change",
+   "question": "2. Does the model react to a real signal change the way the road did?",
+   "changed": "fixed_times",
+   "usual": "normal_august"
+  },
+  "near_misses": {
+   "test": "near_miss_change",
+   "question": "3. Does it reproduce near misses, before and after that change?",
+   "normal": "spring",
+   "changed": "fixed_times",
+   "window": [
+    "2026-04-23",
+    "2026-06-30"
+   ],
+   "field_until": "2026-07-26",
+   "faulty_days": [
+    "2026-06-17",
+    "2026-06-18",
+    "2026-06-19",
+    "2026-06-20",
+    "2026-06-21",
+    "2026-06-22"
+   ],
+   "turn": "SW",
+   "turn_name": "northbound left",
+   "pairs": {
+    "SW,NS": "northbound left behind an oncoming vehicle",
+    "NE,SN": "southbound left behind an oncoming vehicle"
+   },
+   "both_orders": [
+    "SW,NS",
+    "NS,SW"
+   ],
+   "weekdays": [
+    "2026-05-04",
+    "2026-05-05",
+    "2026-05-06",
+    "2026-05-07",
+    "2026-05-08",
+    "2026-06-08",
+    "2026-06-09",
+    "2026-06-10",
+    "2026-06-11",
+    "2026-06-12"
+   ],
+   "weekend": [
+    "2026-06-06",
+    "2026-06-07"
+   ],
+   "changed_week": [
+    "2026-07-13",
+    "2026-07-19"
+   ],
+   "changed_weekdays": {
+    "piece": "2026-07-20",
+    "whole_days": [
+     "2026-07-20",
+     "2026-07-23"
+    ],
+    "part_day": "2026-07-24"
+   }
+  },
+  "red_light": {
+   "test": "red_entries",
+   "question": "3. Does it reproduce vehicles entering on red?",
+   "set": "january",
+   "turn": "SW",
+   "turn_name": "northbound left"
+  },
+  "options": {
+   "test": "options",
+   "question": "4. What would each option for the northbound left turn do to safety and delay?",
+   "near_miss_base": "spring",
+   "delay_base": "october",
+   "red_entry_seeds": [
+    42
+   ],
+   "pair": "SW,NS",
+   "pair_name": "northbound left behind an oncoming vehicle",
+   "delay_group": "northbound left arrow",
+   "options": {
+    "option 1": {
+     "near_misses": "spring_option_1",
+     "delay": "october_option_1"
+    },
+    "option 2": {
+     "near_misses": "spring_option_2",
+     "delay": "october_option_2"
+    }
+   }
+  }
+ },
+ "expected": {
+  "new_days": {
+   "measures inside BlueCity's normal range": "21 of 30",
+   "signal measures inside": "9 of 11",
+   "signal measures, typical error %": 2,
+   "traffic measures inside": "12 of 19",
+   "traffic measures, typical error %": 12,
+   "all measures, typical error %": 5,
+   "measures on which two real days match each other": 25,
+   "measures on which the model matches a real day": 20
+  },
+  "signal_change": {
+   "measures that moved on the road": 21,
+   "model moved the same way": "21 of 21",
+   "model's change between half and double the road's": 20,
+   "model's change within a quarter of the road's": 14,
+   "typical size of the model's change, % of the road's": 99,
+   "wait of the first car, eastbound: road change s / model change s": "+39 / +34",
+   "wait of the first car, northbound left arrow: road change s / model change s": "+18 / +21",
+   "wait of the first car, northbound through: road change s / model change s": "+23 / +27",
+   "wait of the first car, southbound left arrow: road change s / model change s": "+15 / +17",
+   "wait of the first car, southbound through: road change s / model change s": "+20 / +27",
+   "wait of the first car, westbound: road change s / model change s": "+16 / +34"
+  },
+  "near_misses": {
+   "BlueCity near misses a day, all": 258,
+   "of them with the northbound left turn": 196,
+   "of them the northbound left against oncoming traffic": 190,
+   "northbound left behind an oncoming vehicle, normal signal: BlueCity a weekday / model a weekday": "176 / 189",
+   "northbound left behind an oncoming vehicle, weekdays of the changed period: BlueCity change % / model change %": "+15.9 / +0.2",
+   "northbound left behind an oncoming vehicle, first week of the changed period: BlueCity change % / model change %": "+18.3 / +10.9",
+   "southbound left behind an oncoming vehicle, normal signal: BlueCity a weekday / model a weekday": "64 / 69",
+   "southbound left behind an oncoming vehicle, weekdays of the changed period: BlueCity change % / model change %": "+4.2 / -20.2",
+   "southbound left behind an oncoming vehicle, first week of the changed period: BlueCity change % / model change %": "+13.3 / -18.5",
+   "every pair, first week of the changed period: BlueCity change % / model change %": "+17.8 / +1.2"
+  },
+  "red_light": {
+   "vehicles entering on red a day, BlueCity": 237.4,
+   "vehicles entering on red a day, model": 212.1,
+   "model against BlueCity %": -10.7,
+   "northbound left, BlueCity / model": "42.4 / 33.8",
+   "northbound left, model against BlueCity %": -20.3
+  },
+  "options": {
+   "option 1, near misses, 30 pairs of runs: effect % (95% interval)": "-17.0 (-20.4 to -13.6)",
+   "option 1, vehicles entering on red: effect % (95% interval)": "-1.3 (-5.2 to +2.7)",
+   "option 1, delay per vehicle, northbound left arrow: effect s": "-2.9",
+   "option 1, delay per vehicle, whole intersection: effect s": "+0.1",
+   "option 2, near misses, 22 pairs of runs: effect % (95% interval)": "-73.8 (-79.4 to -68.2)",
+   "option 2, vehicles entering on red: effect % (95% interval)": "-9.9 (-13.1 to -6.6)",
+   "option 2, delay per vehicle, northbound left arrow: effect s": "+11.5",
+   "option 2, delay per vehicle, whole intersection: effect s": "+2.1"
+  }
+ }
+}

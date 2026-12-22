@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-09-25T00:20:51.802788-05:00 by Eclipse SUMO netconvert 1.27.1
+<netconvertConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
+
+    <input>
+        <sumo-net-file value="net/lottsford_raw.net.xml"/>
+    </input>
+
+    <output>
+        <plain-output-prefix value="net/plain/osm_baseline"/>
+        <output.street-names value="true"/>
+    </output>
+
+    <processing>
+        <geometry.min-radius.fix.railways value="false"/>
+        <geometry.avoid-overlap value="false"/>
+        <geometry.max-grade.fix value="false"/>
+        <offset.disable-normalization value="true"/>
+    </processing>
+
+    <junctions>
+        <no-turnarounds value="true"/>
+    </junctions>
+
+</netconvertConfiguration>
+-->
+
+<nodes version="1.20" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/nodes_file.xsd">
+    <location netOffset="-339882.31,-4307007.24" convBoundary="0.00,0.00,817.08,1244.05" origBoundary="-76.846606,38.897423,-76.837143,38.908596" projParameter="+proj=utm +zone=18 +ellps=WGS84 +datum=WGS84 +units=m +no_defs"/>
+
+    <node id="10053972670" x="231.55" y="679.90" type="right_before_left"/>
+    <node id="10053972671" x="231.53" y="687.64" type="dead_end"/>
+    <node id="10053972672" x="235.45" y="686.44" type="dead_end"/>
+    <node id="10053972674" x="351.55" y="649.94" type="right_before_left"/>
+    <node id="10053972679" x="364.23" y="683.91" type="right_before_left"/>
+    <node id="10053972683" x="360.37" y="695.38" type="priority"/>
+    <node id="10315611464" x="464.15" y="1019.25" type="dead_end"/>
+    <node id="10315611469" x="478.93" y="927.39" type="dead_end"/>
+    <node id="10315611478" x="480.19" y="904.51" type="dead_end"/>
+    <node id="10315611481" x="545.08" y="921.29" type="priority"/>
+    <node id="10315611484" x="622.66" y="895.09" type="priority"/>
+    <node id="10315611490" x="720.23" y="862.32" type="dead_end"/>
+    <node id="10315611493" x="725.48" y="869.10" type="dead_end"/>
+    <node id="10315611495" x="716.66" y="850.49" type="priority"/>
+    <node id="10315611496" x="713.13" y="840.15" type="dead_end"/>
+    <node id="10321741254" x="748.98" y="528.24" type="dead_end"/>
+    <node id="10321741269" x="432.49" y="684.64" type="dead_end"/>
+    <node id="10321741289" x="528.82" y="497.67" type="dead_end"/>
+    <node id="10321741291" x="444.51" y="718.16" type="dead_end"/>
+    <node id="10321741292" x="448.48" y="719.73" type="dead_end"/>
+    <node id="10321741293" x="537.42" y="685.23" type="dead_end"/>
+    <node id="10321741315" x="532.79" y="901.58" type="dead_end"/>
+    <node id="10466828524" x="429.17" y="1086.77" type="dead_end"/>
+    <node id="10466828549" x="409.63" y="736.20" type="dead_end"/>
+    <node id="10466828550" x="407.34" y="735.09" type="dead_end"/>
+    <node id="10466828553" x="91.67" y="842.94" type="dead_end"/>
+    <node id="10466828555" x="394.63" y="695.78" type="dead_end"/>
+    <node id="10466828559" x="216.71" y="757.93" type="dead_end"/>
+    <node id="10466828564" x="388.51" y="642.55" type="dead_end"/>
+    <node id="10466828566" x="356.29" y="641.80" type="dead_end"/>
+    <node id="10466828567" x="388.42" y="625.76" type="dead_end"/>
+    <node id="10466828575" x="344.14" y="642.76" type="dead_end"/>
+    <node id="10466828579" x="234.78" y="485.40" type="priority"/>
+    <node id="10466828600" x="232.50" y="489.18" type="dead_end"/>
+    <node id="10467379911" x="101.25" y="435.74" type="dead_end"/>
+    <node id="10467379914" x="90.94" y="611.85" type="dead_end"/>
+    <node id="10711512484" x="378.47" y="203.23" type="dead_end"/>
+    <node id="10804063564" x="392.76" y="586.87" type="priority"/>
+    <node id="10804063568" x="379.08" y="559.14" type="priority"/>
+    <node id="11134876478" x="114.44" y="508.18" type="dead_end"/>
+    <node id="11134876479" x="114.97" y="505.13" type="dead_end"/>
+    <node id="11134876497" x="97.26" y="598.89" type="dead_end"/>
+    <node id="11134904515" x="124.71" y="453.68" type="dead_end"/>
+    <node id="11134904516" x="140.29" y="458.16" type="dead_end"/>
+    <node id="11134904519" x="163.62" y="477.64" type="dead_end"/>
+    <node id="11134904520" x="106.75" y="460.28" type="dead_end"/>
+    <node id="11134904538" x="112.34" y="479.16" type="dead_end"/>
+    <node id="11134904553" x="162.57" y="474.59" type="dead_end"/>
+    <node id="11134904555" x="144.18" y="475.94" type="dead_end"/>
+    <node id="11135032258" x="237.43" y="749.01" type="dead_end"/>
+    <node id="11135032264" x="218.43" y="683.47" type="dead_end"/>
+    <node id="11135032265" x="220.79" y="681.24" type="dead_end"/>
+    <node id="11135032285" x="214.34" y="759.40" type="dead_end"/>
+    <node id="11135034517" x="224.44" y="701.49" type="dead_end"/>
+    <node id="11135034518" x="223.66" y="689.02" type="dead_end"/>
+    <node id="11135034529" x="221.48" y="705.67" type="dead_end"/>
+    <node id="11135034532" x="277.38" y="663.27" type="dead_end"/>
+    <node id="11135034533" x="279.15" y="669.13" type="dead_end"/>
+    <node id="11135034534" x="338.45" y="644.52" type="dead_end"/>
+    <node id="11135034535" x="340.06" y="650.21" type="dead_end"/>
+    <node id="11135034536" x="345.38" y="625.37" type="dead_end"/>
+    <node id="11135034548" x="192.65" y="673.23" type="dead_end"/>
+    <node id="11135034551" x="134.93" y="691.14" type="dead_end"/>
+    <node id="11135034552" x="201.62" y="670.45" type="priority"/>
+    <node id="11135034554" x="286.13" y="644.25" type="priority"/>
+    <node id="11135034560" x="321.19" y="633.38" type="dead_end"/>
+    <node id="11135034561" x="326.13" y="648.30" type="dead_end"/>
+    <node id="11135034564" x="323.60" y="640.64" type="priority"/>
+    <node id="11135034565" x="274.70" y="664.09" type="dead_end"/>
+    <node id="11135034566" x="270.06" y="649.23" type="dead_end"/>
+    <node id="11135034569" x="272.33" y="656.51" type="priority"/>
+    <node id="11135034571" x="197.82" y="688.00" type="dead_end"/>
+    <node id="11135034572" x="196.57" y="690.75" type="dead_end"/>
+    <node id="11135034575" x="139.53" y="706.15" type="dead_end"/>
+    <node id="11135034577" x="137.28" y="698.79" type="priority"/>
+    <node id="11135106166" x="189.33" y="580.77" type="dead_end"/>
+    <node id="11135106169" x="197.33" y="574.59" type="dead_end"/>
+    <node id="11135106173" x="213.71" y="568.90" type="dead_end"/>
+    <node id="11135106180" x="219.95" y="559.46" type="dead_end"/>
+    <node id="11135106192" x="206.15" y="569.53" type="dead_end"/>
+    <node id="11135122172" x="221.52" y="552.82" type="dead_end"/>
+    <node id="11135122187" x="252.28" y="494.31" type="right_before_left"/>
+    <node id="11135122189" x="247.92" y="534.23" type="priority"/>
+    <node id="11135122191" x="217.29" y="497.61" type="dead_end"/>
+    <node id="11135135115" x="251.81" y="785.25" type="dead_end"/>
+    <node id="11135135118" x="225.52" y="794.45" type="dead_end"/>
+    <node id="11135135124" x="239.94" y="749.81" type="dead_end"/>
+    <node id="11998746464" x="145.44" y="687.88" type="priority"/>
+    <node id="11998746465" x="141.59" y="675.00" type="right_before_left"/>
+    <node id="11998746466" x="186.02" y="662.42" type="priority"/>
+    <node id="11998746467" x="134.39" y="673.57" type="right_before_left"/>
+    <node id="11998768281" x="124.22" y="660.87" type="priority"/>
+    <node id="13233906034" x="419.74" y="585.59" type="priority"/>
+    <node id="13261237213" x="366.43" y="127.83" type="dead_end"/>
+    <node id="13592540060" x="350.08" y="915.68" type="right_before_left"/>
+    <node id="13592540061" x="349.52" y="901.71" type="priority"/>
+    <node id="2348103211" x="56.56" y="719.67" type="priority"/>
+    <node id="2348744054" x="410.64" y="533.94" type="priority"/>
+    <node id="2348744055" x="402.41" y="521.48" type="priority"/>
+    <node id="2354334936" x="817.08" y="788.48" type="priority"/>
+    <node id="2354334938" x="686.15" y="716.27" type="right_before_left"/>
+    <node id="2354334940" x="620.52" y="742.00" type="right_before_left"/>
+    <node id="2354334945" x="792.00" y="770.92" type="right_before_left"/>
+    <node id="2354334949" x="626.43" y="759.15" type="right_before_left"/>
+    <node id="2354334952" x="705.82" y="726.24" type="right_before_left"/>
+    <node id="2354334953" x="632.39" y="776.47" type="right_before_left"/>
+    <node id="2354334955" x="726.89" y="736.90" type="right_before_left"/>
+    <node id="2354334956" x="648.85" y="770.60" type="right_before_left"/>
+    <node id="2354334963" x="774.39" y="760.95" type="right_before_left"/>
+    <node id="325167509" x="765.76" y="579.56" type="dead_end"/>
+    <node id="3644980725" x="401.28" y="587.92" type="priority"/>
+    <node id="4385189832" x="94.27" y="816.45" type="dead_end"/>
+    <node id="4633505333" x="531.11" y="679.31" type="priority"/>
+    <node id="4633505335" x="170.37" y="804.85" type="priority"/>
+    <node id="50184557" x="527.52" y="588.91" type="right_before_left"/>
+    <node id="50184578" x="537.75" y="519.53" type="right_before_left"/>
+    <node id="50184582" x="629.77" y="488.14" type="right_before_left"/>
+    <node id="50199708" x="534.95" y="488.17" type="priority"/>
+    <node id="50199736" x="665.50" y="586.57" type="right_before_left"/>
+    <node id="50199738" x="737.97" y="562.12" type="priority"/>
+    <node id="50203649" x="628.75" y="854.77" type="right_before_left"/>
+    <node id="50203654" x="535.62" y="887.07" type="right_before_left"/>
+    <node id="50203669" x="482.95" y="787.66" type="right_before_left"/>
+    <node id="50203689" x="551.75" y="701.78" type="right_before_left"/>
+    <node id="50203697" x="586.64" y="754.14" type="right_before_left"/>
+    <node id="50203698" x="569.50" y="760.26" type="right_before_left"/>
+    <node id="50203708" x="638.75" y="878.25" type="priority"/>
+    <node id="50203710" x="602.13" y="773.81" type="priority"/>
+    <node id="50225014" x="761.79" y="445.83" type="priority"/>
+    <node id="50250959" x="542.37" y="675.54" type="priority"/>
+    <node id="50251032" x="760.11" y="941.50" type="priority"/>
+    <node id="50251034" x="734.98" y="951.78" type="right_before_left"/>
+    <node id="50251040" x="670.24" y="975.48" type="right_before_left"/>
+    <node id="50251050" x="583.84" y="1032.51" type="right_before_left"/>
+    <node id="50281883" x="618.94" y="884.96" type="priority"/>
+    <node id="50281884" x="629.09" y="912.69" type="right_before_left"/>
+    <node id="50281888" x="549.05" y="940.12" type="right_before_left"/>
+    <node id="50281905" x="562.79" y="990.38" type="right_before_left"/>
+    <node id="50281920" x="765.87" y="1042.31" type="right_before_left"/>
+    <node id="50281922" x="792.82" y="1032.44" type="priority"/>
+    <node id="50293470" x="26.26" y="940.89" type="right_before_left"/>
+    <node id="50293472" x="59.27" y="998.40" type="right_before_left"/>
+    <node id="50293503" x="298.20" y="969.25" type="right_before_left"/>
+    <node id="50293504" x="278.82" y="924.90" type="right_before_left"/>
+    <node id="50320324" x="542.80" y="910.42" type="priority"/>
+    <node id="50422733" x="701.61" y="699.20" type="priority"/>
+    <node id="50422738" x="683.22" y="652.16" type="priority"/>
+    <node id="50513853" x="526.16" y="358.11" type="priority"/>
+    <node id="50513862" x="512.20" y="410.15" type="priority"/>
+    <node id="50513864" x="530.90" y="408.87" type="priority"/>
+    <node id="50513872" x="580.12" y="375.12" type="priority"/>
+    <node id="50571264" x="774.59" y="595.98" type="dead_end"/>
+    <node id="50575779" x="330.58" y="0.00" type="dead_end"/>
+    <node id="50630609" x="453.98" y="362.34" type="priority"/>
+    <node id="50630611" x="469.60" y="362.47" type="priority"/>
+    <node id="50630627" x="621.31" y="429.69" type="priority"/>
+    <node id="50630629" x="633.56" y="452.31" type="priority"/>
+    <node id="50678441" x="450.19" y="1188.90" type="dead_end"/>
+    <node id="50678448" x="154.98" y="1244.05" type="priority"/>
+    <node id="50689662" x="728.69" y="846.21" type="priority"/>
+    <node id="50731405" x="580.17" y="291.51" type="priority"/>
+    <node id="50731422" x="681.98" y="422.69" type="priority"/>
+    <node id="50746600" x="718.45" y="419.85" type="priority"/>
+    <node id="50777434" x="416.42" y="631.44" type="priority"/>
+    <node id="50798876" x="97.98" y="833.67" type="dead_end"/>
+    <node id="5460604595" x="251.16" y="835.65" type="right_before_left"/>
+    <node id="5460604597" x="255.95" y="821.67" type="right_before_left"/>
+    <node id="5460604602" x="250.74" y="857.47" type="right_before_left"/>
+    <node id="5460604610" x="402.85" y="917.66" type="priority"/>
+    <node id="5460604615" x="636.81" y="1013.34" type="right_before_left"/>
+    <node id="5460606852" x="533.31" y="708.22" type="right_before_left"/>
+    <node id="5460606853" x="553.14" y="765.44" type="right_before_left"/>
+    <node id="5460606854" x="516.21" y="713.87" type="right_before_left"/>
+    <node id="5460606855" x="535.83" y="770.92" type="right_before_left"/>
+    <node id="5460606856" x="480.14" y="727.10" type="right_before_left"/>
+    <node id="5460606860" x="473.35" y="752.36" type="right_before_left"/>
+    <node id="5460606861" x="651.96" y="698.97" type="priority"/>
+    <node id="5460606864" x="703.36" y="804.37" type="right_before_left"/>
+    <node id="5460606865" x="708.92" y="821.26" type="right_before_left"/>
+    <node id="5460606874" x="473.73" y="656.73" type="right_before_left"/>
+    <node id="5460606875" x="446.76" y="655.02" type="priority"/>
+    <node id="5460606883" x="551.13" y="610.72" type="right_before_left"/>
+    <node id="5579954619" x="229.34" y="375.15" type="dead_end"/>
+    <node id="7792568854" x="144.08" y="346.73" type="priority"/>
+    <node id="7792568855" x="153.77" y="336.03" type="priority"/>
+    <node id="7797158533" x="373.97" y="657.90" type="priority"/>
+    <node id="7797158534" x="392.19" y="832.74" type="priority" fringe="inner">
+        <param key="buffer_stop" value="true"/>
+    </node>
+    <node id="7797158535" x="398.87" y="832.02" type="priority" fringe="inner">
+        <param key="buffer_stop" value="true"/>
+    </node>
+    <node id="7797158536" x="376.14" y="614.62" type="priority"/>
+    <node id="7797158537" x="362.96" y="616.30" type="priority"/>
+    <node id="7797158538" x="385.52" y="833.46" type="priority" fringe="inner">
+        <param key="buffer_stop" value="true"/>
+    </node>
+    <node id="8246973743" x="477.62" y="1013.11" type="right_before_left"/>
+    <node id="8246973756" x="478.72" y="1111.16" type="right_before_left"/>
+    <node id="8246973757" x="458.01" y="1112.43" type="priority"/>
+    <node id="8332355402" x="103.54" y="515.22" type="dead_end"/>
+    <node id="8332369323" x="88.52" y="588.51" type="dead_end"/>
+    <node id="8383517569" x="139.98" y="765.55" type="right_before_left"/>
+    <node id="8383517570" x="129.39" y="729.97" type="right_before_left"/>
+    <node id="8383517571" x="157.09" y="760.41" type="right_before_left"/>
+    <node id="8383517573" x="175.57" y="754.86" type="right_before_left"/>
+    <node id="8383517574" x="164.51" y="719.37" type="right_before_left"/>
+    <node id="8383517616" x="288.45" y="651.60" type="priority"/>
+    <node id="8383540331" x="81.87" y="432.02" type="priority"/>
+    <node id="8731638269" x="410.15" y="491.62" type="dead_end"/>
+    <node id="8731638270" x="406.32" y="511.71" type="dead_end"/>
+    <node id="8731662812" x="395.24" y="501.23" type="dead_end"/>
+    <node id="8731666025" x="234.95" y="368.92" type="dead_end"/>
+    <node id="8819218117" x="259.96" y="561.40" type="priority"/>
+    <node id="9488824325" x="441.56" y="800.89" type="priority"/>
+    <node id="9570645355" x="466.25" y="870.04" type="priority"/>
+    <node id="9620168243" x="667.81" y="610.14" type="priority"/>
+    <node id="9665369501" x="716.01" y="486.17" type="priority"/>
+    <node id="9748225114" x="444.04" y="967.86" type="priority"/>
+    <node id="9769604128" x="460.53" y="1140.08" type="dead_end"/>
+    <node id="cluster_10053972669_11135032268" x="229.81" y="673.85" type="priority"/>
+    <node id="cluster_10053972673_10466828574_11135034539_8383540341" x="342.32" y="635.62" type="priority"/>
+    <node id="cluster_10315611465_50777419" x="460.40" y="1011.64" type="priority"/>
+    <node id="cluster_10315611476_10466828536_10466828537_50777241_#1more" x="455.33" y="915.20" type="priority"/>
+    <node id="cluster_10321741301_50203702" x="460.95" y="793.56" type="priority"/>
+    <node id="cluster_11135032257_11135135119_11135135120_11135135122_#6more" x="234.63" y="776.08" type="traffic_light" tl="cluster_11135032257_11135135119_11135135120_11135135122_#6more"/>
+    <node id="cluster_11135032286_8383517576" x="149.00" y="699.21" type="priority"/>
+    <node id="cluster_11135034553_8839921385" x="258.92" y="656.65" type="priority"/>
+    <node id="cluster_11135034573_11135034574_8383517559" x="201.88" y="681.17" type="priority"/>
+    <node id="cluster_3809458395_3809458396_3809458397_3809458398_#8more" x="420.64" y="708.52" type="traffic_light" tl="cluster_3809458395_3809458396_3809458397_3809458398_#8more"/>
+    <node id="cluster_50293485_50293527" x="141.44" y="1023.16" type="priority"/>
+    <node id="cluster_50695935_50695938" x="430.13" y="476.79" type="priority"/>
+    <node id="cluster_8383517572_8383517575" x="151.14" y="723.40" type="right_before_left"/>
+    <node id="cluster_8383527518_8731638276" x="394.46" y="632.61" type="priority"/>
+</nodes>
