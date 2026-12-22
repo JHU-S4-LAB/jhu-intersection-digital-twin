@@ -9,10 +9,10 @@ These are concrete and need no new data.
 
 | Task | Why it is open | Where to start |
 |---|---|---|
-| Rerun every key result from a clean checkout | All 323 runs were not repeated in one pass for lack of disk space. What was tested is in [REPRODUCE.md](REPRODUCE.md), section 4 | `python -m twin --site lottsford reproduce all` needs about 6 GB and 3 hours |
+| Rerun every key result from a clean checkout | All 323 runs were not repeated in one pass for lack of disk space. What was tested is in [reproduce.md](reproduce.md), section 4 | `python -m twin --site lottsford reproduce all` needs about 6 GB and 3 hours |
 | Find out why 15% of the northbound left arrows come on with no one waiting | It explains 5 of the 8 seconds by which the model's first vehicle waits too long. It never happens in the model | Compare the arrow's greens with the wait records of the same cycles |
 | Split failures on the eastbound approach | The model almost never produces them (0.04% of greens against 0.9%) | Queue discharge and lane use on that approach |
-| Give the second intersection a full test | Its test days were also used to read the signal's time limits and the yardstick. Near misses, red light running and options were not tested there | New days for Marlboro Pike, then the tests `near_miss_change` and `red_entries` with a results file of its own ([SITES.md](SITES.md)) |
+| Give the second intersection a full test | Its test days were also used to read the signal's time limits and the yardstick. Near misses, red light running and options were not tested there | New days for Marlboro Pike, then the tests `near_miss_change` and `red_entries` with a results file of its own ([sites.md](sites.md)) |
 | Use the days that were never read | They are a clean test for the next version of the model: August 14, August 17 to September 4, November 6, November 27 and the weekdays from December 14, 2026 | `python -m twin view`, then `run` and `score`, once |
 | Make the update automatic | A person pulls new days and reruns today | A scheduled pull by the pipeline, followed by `view`, `run` and `score` |
 | Two items of the proposal | Pedestrian crossings outside the crosswalks and a comparison with crash records were not done | New work |
@@ -44,10 +44,10 @@ are estimated.
 
 ## 3. For whoever continues
 
-- Start with [REPRODUCE.md](REPRODUCE.md) and reproduce one result before changing anything.
+- Start with [reproduce.md](reproduce.md) and reproduce one result before changing anything.
 - A site's `data/model.json` is its model of record. Keep it as it is and write a changed model to a file of its own
   (`TWIN_MODEL` names the file a command uses). At Lottsford `data/model_candidate8.json` is the model before it.
 - Decide the role of every day before it is read: tuning or test. A test day is read once for each frozen model.
 - A new intersection gets its own folder under `sites/` with its own `data/model.json`, network and
-  `data/key_results.json` ([SITES.md](SITES.md), section 5). No value of a site belongs in the code.
+  `data/key_results.json` ([sites.md](sites.md), section 5). No value of a site belongs in the code.
   `tests/test_site_file.py` checks this.

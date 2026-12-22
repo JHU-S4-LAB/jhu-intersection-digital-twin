@@ -10,7 +10,7 @@ File paths such as `data/model.json`, `net/` and `reports/` are inside the folde
 
 | Step | What happens | Needs from the sensor | Code |
 |---|---|---|---|
-| 1. Network | Road layout from OpenStreetMap, lanes corrected against the sensor's lane zones and an aerial image, then an automatic audit and a drive test of every movement | lane zone outlines | `twin/network/`, [NETWORK.md](NETWORK.md) |
+| 1. Network | Road layout from OpenStreetMap, lanes corrected against the sensor's lane zones and an aerial image, then an automatic audit and a drive test of every movement | lane zone outlines | `twin/network/`, [network.md](network.md) |
 | 2. Traffic | Each day's vehicles are generated from the counts by movement and hour. Lane choice follows the sensor's lane entries. | counts by movement, hour and vehicle class, lane zone entries | `twin/demand/build.py`, `twin/demand/lane_use.py` |
 | 3. Signal structure | Which movement runs on which phase, which phases run together, which lefts are protected or permitted | the phase table | `twin/loaders/phase_table.py`, `twin/signal/programs.py` |
 | 4. Signal timers | Minimum green, maximum green and pedestrian interval are read from where green lengths pile up in the signal records | per cycle signal records | `python -m twin timers`, `twin/calibration/signal_settings.py` |
@@ -183,7 +183,7 @@ start of red occupancy 1 of 4, split failure 1 of 4, wait of the first in line 1
 ## 6. Limits
 
 The full list, with the assumptions behind the model, is in
-[ASSUMPTIONS_AND_LIMITATIONS.md](ASSUMPTIONS_AND_LIMITATIONS.md). The main ones:
+[assumptions_and_limitations.md](assumptions_and_limitations.md). The main ones:
 
 - One sensor is the input and the reference. An independent count or travel time study would be the stronger check.
 - The margins were set by judgment before the test days were read. Scored against the field's own day to day spread

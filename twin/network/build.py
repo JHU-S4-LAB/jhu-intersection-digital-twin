@@ -1,6 +1,6 @@
 """netconvert wrappers: raw OSM import and the corrected rebuild from net/plain/.
 
-The command lines are also listed in docs/NETWORK.md, so the network can be rebuilt without this module. Requires SUMO_HOME or netconvert on PATH.
+The command lines are also listed in docs/network.md, so the network can be rebuilt without this module. Requires SUMO_HOME or netconvert on PATH.
 """
 from __future__ import annotations
 

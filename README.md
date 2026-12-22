@@ -90,7 +90,7 @@ which days each test reads.
 | `red_entries` | 3 | vehicles entering on red, road and model |
 | `options` | 4 | each option against the signal as it is: near misses, entries on red, delay |
 
-Full description: [docs/METHOD.md](docs/METHOD.md).
+Full description: [docs/method.md](docs/method.md).
 
 ## 4. Results
 
@@ -128,8 +128,8 @@ arrow to 15 s. Option 2 lets the turn go on its arrow only.
 The model can estimate how traffic reacts to a signal change. It still has issues with near misses. Vehicle paths
 from the lab's edge server could help address them, because driver behavior would be measured and no longer assumed.
 
-Assumptions and limits: [docs/ASSUMPTIONS_AND_LIMITATIONS.md](docs/ASSUMPTIONS_AND_LIMITATIONS.md).
-Open tasks: [docs/NEXT_STEPS.md](docs/NEXT_STEPS.md).
+Assumptions and limits: [docs/assumptions_and_limitations.md](docs/assumptions_and_limitations.md).
+Open tasks: [docs/next_steps.md](docs/next_steps.md).
 
 ## 5. Installation
 
@@ -168,7 +168,7 @@ The zone outlines, the phase table and the applied configuration of a site are r
 wrote for it. Its name under the pipeline folder is `site.evidence_folder` in the site's `data/model.json`. If your run
 wrote it somewhere else, name it with `set TWIN_EVIDENCE_DIR=C:\path\to\that\folder`.
 
-The date ranges behind each result are listed in [docs/REPRODUCE.md](docs/REPRODUCE.md).
+The date ranges behind each result are listed in [docs/reproduce.md](docs/reproduce.md).
 
 ## 7. Usage
 
@@ -199,7 +199,7 @@ To look at a network without any BlueCity data, open `sites/lottsford/net/lottsf
 shows the lanes, the detectors and 16 test vehicles, one from every approach to every exit.
 
 Every command is listed by `python -m twin --help`. Settings a what-if can change are in
-[docs/METHOD.md](docs/METHOD.md), section 3.
+[docs/method.md](docs/method.md), section 3.
 
 ## 8. Reproducing the results
 
@@ -212,19 +212,19 @@ python -m twin --site marlboro  reproduce all
 
 Each command builds the views it needs from the store, runs the model, works the numbers out again and prints every
 number beside the expected one. It ends with an error when a number differs. `python scripts/reproduce.py` does the
-same. Steps, run times and how the reproduction was tested: [docs/REPRODUCE.md](docs/REPRODUCE.md).
+same. Steps, run times and how the reproduction was tested: [docs/reproduce.md](docs/reproduce.md).
 
 ## 9. Documents
 
 | Document | Content |
 |---|---|
-| [docs/METHOD.md](docs/METHOD.md) | the steps, how a setting is chosen, the settings file, what the score means, how days are chosen |
-| [docs/SITES.md](docs/SITES.md) | the two intersections side by side, what a site folder holds, how to add an intersection |
-| [docs/REPRODUCE.md](docs/REPRODUCE.md) | how to reproduce each key result, the numbers to expect, how the reproduction was tested |
-| [docs/ASSUMPTIONS_AND_LIMITATIONS.md](docs/ASSUMPTIONS_AND_LIMITATIONS.md) | what the model assumes and where it is known to be wrong |
-| [docs/NEXT_STEPS.md](docs/NEXT_STEPS.md) | outstanding tasks and proposed next steps |
-| [docs/NETWORK.md](docs/NETWORK.md) | the network procedure |
-| [docs/SOURCES.md](docs/SOURCES.md) | the published value and source behind each driver and controller setting, and the statistical standards used |
+| [docs/method.md](docs/method.md) | the steps, how a setting is chosen, the settings file, what the score means, how days are chosen |
+| [docs/sites.md](docs/sites.md) | the two intersections side by side, what a site folder holds, how to add an intersection |
+| [docs/reproduce.md](docs/reproduce.md) | how to reproduce each key result, the numbers to expect, how the reproduction was tested |
+| [docs/assumptions_and_limitations.md](docs/assumptions_and_limitations.md) | what the model assumes and where it is known to be wrong |
+| [docs/next_steps.md](docs/next_steps.md) | outstanding tasks and proposed next steps |
+| [docs/network.md](docs/network.md) | the network procedure |
+| [docs/sources.md](docs/sources.md) | the published value and source behind each driver and controller setting, and the statistical standards used |
 
 ## 10. Citation and credits
 
@@ -232,4 +232,4 @@ To cite this work, use [CITATION.cff](CITATION.cff).
 
 Map data under `sites/*/data/osm/` and `sites/*/net/` is from OpenStreetMap contributors, under the Open Database
 License. BlueCity data belongs to its owner and is not part of this repository. The traffic simulator is Eclipse SUMO.
-The published values the settings rest on are listed in [docs/SOURCES.md](docs/SOURCES.md).
+The published values the settings rest on are listed in [docs/sources.md](docs/sources.md).

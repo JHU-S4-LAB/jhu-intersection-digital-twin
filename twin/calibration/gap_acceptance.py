@@ -6,7 +6,7 @@ standing at its stop line. A gap is the time between two successive priority veh
 OFFERED when a turner has stood at the line for some seconds at its start, and ACCEPTED when at least one turner leaves the line during it.
 
 Published values to compare with (Highway Capacity Manual, permitted left turn at a signal): critical headway 4.5 s,
-follow-up headway 2.5 s (sources in `docs/SOURCES.md`).
+follow-up headway 2.5 s (sources in `docs/sources.md`).
 
 Limits: the two stop lines are not the conflict point. The travel times from each line to it differ by a constant of
 about a second, which shifts every gap alike and leaves the shape of the acceptance curve. Lags (the time from the start

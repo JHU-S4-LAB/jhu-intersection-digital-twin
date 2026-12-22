@@ -13,7 +13,7 @@ day. model: one value per day and seed, column seed).
 Why these: FHWA Traffic Analysis Toolbox Volume III (2019) judges a calibration against the variation of the field
 days. Hollander and Liu (2008) and Toledo and Koutsopoulos (2004) recommend tests on distributions next to tests on
 means. With few days the paired tests are nonparametric (Wilcoxon signed-rank, sign test) and the interval is a
-bootstrap over days. Sources and quotes: docs/SOURCES.md.
+bootstrap over days. Sources and quotes: docs/sources.md.
 """
 from __future__ import annotations
 

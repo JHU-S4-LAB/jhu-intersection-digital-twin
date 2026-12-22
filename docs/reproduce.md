@@ -93,7 +93,7 @@ They are stored in each site's `data/key_results.json` under `expected`, and the
 | | option 1, the same two delays | -2.9 s and +0.1 s |
 
 Option 1's near miss number is reproduced here for the record. It is not used as a prediction, because the model did
-not pass the near miss test after a real signal change ([ASSUMPTIONS_AND_LIMITATIONS.md](ASSUMPTIONS_AND_LIMITATIONS.md)).
+not pass the near miss test after a real signal change ([assumptions_and_limitations.md](assumptions_and_limitations.md)).
 
 Two sets carry a change that is easy to miss:
 
@@ -151,6 +151,6 @@ A site's yardstick (`data/day_spread_*.json`) is BlueCity's normal range. It is 
 weekdays (September 8 to November 13, 2026), Marlboro Pike's from 8 January weekdays.
 
 The calibration that led to Lottsford's `data/model.json` ran over many weeks by the rules of
-[METHOD.md](METHOD.md), section 2, and is not repeated by this command. At Marlboro Pike the calibration is one
+[method.md](method.md), section 2, and is not repeated by this command. At Marlboro Pike the calibration is one
 command: `python -m twin --site marlboro calibrate --view <view> --plan sites/marlboro/data/calibration_plan_no_loss.json`.
 It writes its result to a model file of its own and does not touch the model of record.

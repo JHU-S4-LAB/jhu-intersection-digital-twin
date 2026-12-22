@@ -51,7 +51,7 @@ That reproduces the green lengths the road showed. Why the signal ran that way i
 
 | Setting | Value | Basis |
 |---|---|---|
-| Acceleration, following headway, start-up delay | 1.35 m/s², 0.9 s, 0.5 s | Fitted on tuning days. Admissible only while queue discharge stays inside published ranges ([SOURCES.md](SOURCES.md)) |
+| Acceleration, following headway, start-up delay | 1.35 m/s², 0.9 s, 0.5 s | Fitted on tuning days. Admissible only while queue discharge stays inside published ranges ([sources.md](sources.md)) |
 | Gap a driver needs for a permitted left turn | 4.5 s on average with a spread of 0.8 s over drivers | Highway Capacity Manual value as quoted in the literature. Drawn once for each driver. It does not change with how long the driver has waited |
 | Stop or go at the yellow | A go probability by travel time to the stop line, per movement (`data/stop_or_go_fit.json`) | Fitted to the red light records of nine January weekdays |
 | Sight distance of the permitted left turns | 40 m, with no waiting position inside the junction | Fitted on tuning days for near misses |

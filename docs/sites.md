@@ -30,7 +30,7 @@ python -m twin --site marlboro run --view <view> --days 2026-01-20
 |---|---|---|---|
 | Days: which are usable, which are for tuning and which for testing | `python -m twin days` | Roles were fixed by hand during the semester, before this command existed (`data/validation_register.json`). Run afterwards on the ten test days, the rule accepts all ten. Run on July 13 to 24, it finds the fixed green times and keeps the six weekdays the July test used | By the rule: four tuning days, four check days, and the weekends under each plan |
 | Yardstick: BlueCity's normal range | `python -m twin field`, `python -m twin spread` | 46 fall weekdays | 8 weekdays of January |
-| Calibration | `python -m twin calibrate` | Done step by step over the semester, by the rules of [METHOD.md](METHOD.md), section 2 | One run of the command from `data/calibration_plan_no_loss.json` |
+| Calibration | `python -m twin calibrate` | Done step by step over the semester, by the rules of [method.md](method.md), section 2 | One run of the command from `data/calibration_plan_no_loss.json` |
 | Test on days not used for tuning | `python -m twin reproduce`, test `match` | ten new weekdays | four check weekdays |
 | Test on a real change of the signal | test `change` | fixed green times in July against the normal signal in August | a weekend with both side street phases in every cycle against a normal weekend |
 | Near misses, red light running, options | tests `near_miss_change`, `red_entries`, `options` | done | not done |
@@ -75,7 +75,7 @@ drivers choose their own lanes in the model.
 1. Pull the site's data with the lab's JHU lidar analytics pipeline.
 2. Make `sites/<name>/data/model.json` from a copy of another site's file. Replace the `site` part: the site id, the
    phase ids, the folder the pipeline wrote, which movement runs on which phase. Keep the driver values.
-3. Build and check the network: [NETWORK.md](NETWORK.md).
+3. Build and check the network: [network.md](network.md).
 4. `python -m twin --site <name> view`, then `days`, then `timers`.
 5. Run and score the first pass with the other site's driver values. This is the transfer test.
 6. Write the yardstick and a calibration plan, then `python -m twin --site <name> calibrate`.
@@ -83,4 +83,4 @@ drivers choose their own lanes in the model.
    `python -m twin --site <name> reproduce all` gives the site's results and stores nothing by itself. Copy the numbers
    into `expected` once they are final.
 
-The time each step took at Marlboro Pike is in [METHOD.md](METHOD.md), section 5.
+The time each step took at Marlboro Pike is in [method.md](method.md), section 5.
