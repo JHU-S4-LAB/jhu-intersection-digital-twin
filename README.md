@@ -21,7 +21,7 @@ Oscar Munoz, S4 Lab, Johns Hopkins University, fall 2026.
 7. [Usage](#7-usage)
 8. [Reproducing the results](#8-reproducing-the-results)
 9. [Documents](#9-documents)
-10. [Citation and credits](#10-citation-and-credits)
+10. [Credits](#10-credits)
 
 ## 1. Research questions
 
@@ -226,9 +226,7 @@ same. Steps, run times and how the reproduction was tested: [docs/reproduce.md](
 | [docs/network.md](docs/network.md) | the network procedure |
 | [docs/sources.md](docs/sources.md) | the published value and source behind each driver and controller setting, and the statistical standards used |
 
-## 10. Citation and credits
-
-To cite this work, use [CITATION.cff](CITATION.cff).
+## 10. Credits
 
 Map data under `sites/*/data/osm/` and `sites/*/net/` is from OpenStreetMap contributors, under the Open Database
 License. BlueCity data belongs to its owner and is not part of this repository. The traffic simulator is Eclipse SUMO.
